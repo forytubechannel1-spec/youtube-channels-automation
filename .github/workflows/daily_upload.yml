@@ -45,12 +45,30 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
-        run: python -u pipeline/cloud_generate.py
+        run: |
+          set -o pipefail
+          python -u pipeline/cloud_generate.py 2>&1 | tee -a pipeline_run.log
 
       - name: Upload next 6 Shorts (3 per channel) and send email
-        run: python -u pipeline/upload_next_batch.py --per-channel 3 --privacy private
+        run: |
+          set -o pipefail
+          python -u pipeline/upload_next_batch.py --per-channel 3 --privacy private 2>&1 | tee -a pipeline_run.log
+
+      - name: Send failure email with logs on hiccup
+        if: failure()
+        run: python -u pipeline/notify_failure.py
+
+      - name: Archive run log artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pipeline-run-log
+          path: pipeline_run.log
+          retention-days: 30
+          if-no-files-found: ignore
 
       - name: Commit updated backlog and uploaded_log.json
+        if: success()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"

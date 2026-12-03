@@ -1,7 +1,9 @@
 """
-Cloud-ready YouTube Shorts generator using the Gemini API + render_short.py.
-Generates and renders new Shorts whenever a channel's un-uploaded backlog drops
-below 3 videos (up to 50+ total videos per channel).
+Cloud-ready YouTube Shorts generator using:
+- Wikipedia "On This Day" + Met Museum public-domain art APIs (The Fact Ledger)
+- Hacker News Algolia AI news API (Neural Brief)
+- Gemini API (gemini-2.5-flash) for high-retention scripts
+- render_short.py (edge-tts + Pillow + ffmpeg)
 """
 
 from __future__ import annotations
@@ -10,6 +12,8 @@ import asyncio
 import datetime as dt
 import json
 import os
+import tempfile
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -37,6 +41,66 @@ CHANNEL_CONFIG = {
         "default_tags": ["ai news", "artificial intelligence", "ai tools", "future tech", "shorts"],
     },
 }
+
+
+def fetch_json(url: str, timeout: int = 20) -> dict | None:
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "YouTubeAutomationBot/1.0"})
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except Exception as exc:
+        print(f"Warning: failed to fetch {url}: {exc}", flush=True)
+        return None
+
+
+def fetch_history_context() -> list[str]:
+    """Pull real historical events for today's date from Wikipedia On This Day API."""
+    now = dt.date.today()
+    url = f"https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/{now.month:02d}/{now.day:02d}"
+    data = fetch_json(url)
+    if not data:
+        return []
+    events = []
+    for item in data.get("selected", [])[:12]:
+        year = item.get("year", "")
+        text = item.get("text", "")
+        if year and text:
+            events.append(f"{year}: {text}")
+    return events
+
+
+def fetch_met_art_image(query: str, out_path: Path) -> Path | None:
+    """Download a public-domain historical artwork image from The Met Museum API."""
+    q = urllib.parse.quote(query)
+    search_data = fetch_json(f"https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&q={q}")
+    if not search_data or not search_data.get("objectIDs"):
+        return None
+    for obj_id in search_data["objectIDs"][:5]:
+        obj = fetch_json(f"https://collectionapi.metmuseum.org/public/collection/v1/objects/{obj_id}")
+        img_url = (obj or {}).get("primaryImageSmall") or (obj or {}).get("primaryImage")
+        if img_url and (obj or {}).get("isPublicDomain"):
+            try:
+                req = urllib.request.Request(img_url, headers={"User-Agent": "YouTubeAutomationBot/1.0"})
+                with urllib.request.urlopen(req, timeout=20) as r:
+                    out_path.write_bytes(r.read())
+                return out_path
+            except Exception:
+                continue
+    return None
+
+
+def fetch_ai_news_context() -> list[str]:
+    """Pull recent trending AI stories from Hacker News Algolia API."""
+    url = "https://hn.algolia.com/api/v1/search_by_date?query=AI%20OR%20LLM%20OR%20OpenAI%20OR%20Gemini&tags=story&hitsPerPage=15"
+    data = fetch_json(url)
+    if not data:
+        return []
+    stories = []
+    for hit in data.get("hits", []):
+        title = hit.get("title", "").strip()
+        if title:
+            stories.append(title)
+    return stories
 
 
 def call_gemini(api_key: str, prompt: str) -> dict:
@@ -68,14 +132,25 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
     existing_topics = json.loads(topics_log_path.read_text(encoding="utf-8")) if topics_log_path.exists() else []
     used_titles = [t.get("topic", "") for t in existing_topics] + [p.stem for p in vid_dir.glob("*.mp4")]
 
+    if channel_key == "history-facts":
+        live_context = fetch_history_context()
+        context_label = "Real historical events from Wikipedia On This Day (use or inspire from these where interesting)"
+    else:
+        live_context = fetch_ai_news_context()
+        context_label = "Recent trending AI & tech headlines from Hacker News (use or inspire from these where interesting)"
+
+    context_block = "\n".join(f"- {c}" for c in live_context[:12]) if live_context else "None"
+
     prompt = (
         f"Generate {count} distinct, high-retention YouTube Shorts scripts for the channel '{cfg['channel_title']}' "
         f"about {cfg['niche']}.\n"
+        f"{context_label}:\n{context_block}\n\n"
         f"Do NOT repeat any of these existing topics: {used_titles[-30:]}.\n"
         "Return strict JSON with key 'shorts' containing a list of objects, each with:\n"
         "- 'slug': short lowercase underscore slug (e.g. 'ancient_baghdad_battery')\n"
         "- 'title': catchy YouTube Short title under 85 chars ending with #shorts\n"
         "- 'description': 1-2 sentence description with 3 hashtags\n"
+        "- 'art_query': 2-3 word museum/historical search query for background art (e.g. 'ancient roman armor', 'neural network' or 'astronomical clock')\n"
         "- 'segments': list of 4 objects, each with 'header' (2-4 uppercase words), "
         "'caption' (1 short punchy sentence <= 14 words), and 'narration' (1-2 spoken sentences, ~35-55s total across 4 segments, ending with Subscribe to "
         f"{cfg['channel_title']})."
@@ -87,54 +162,65 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
     banner_rel = str((BASE_DIR / cfg["banner"]).resolve())
 
     rendered = 0
-    for idx, item in enumerate(shorts[:count]):
-        slug = "".join(c if c.isalnum() or c == "_" else "_" for c in item["slug"].lower()).strip("_")[:40]
-        stem = f"{today}_{idx+1:02d}_{slug}"
-        sb_path = sb_dir / f"{stem}.json"
-        mp4_path = vid_dir / f"{stem}.mp4"
-        meta_path = vid_dir / f"{stem}.metadata.json"
+    with tempfile.TemporaryDirectory() as art_tmp:
+        art_tmp_dir = Path(art_tmp)
+        for idx, item in enumerate(shorts[:count]):
+            slug = "".join(c if c.isalnum() or c == "_" else "_" for c in item["slug"].lower()).strip("_")[:40]
+            stem = f"{today}_{idx+1:02d}_{slug}"
+            sb_path = sb_dir / f"{stem}.json"
+            mp4_path = vid_dir / f"{stem}.mp4"
+            meta_path = vid_dir / f"{stem}.metadata.json"
 
-        segments = []
-        for s_idx, seg in enumerate(item["segments"][:4]):
-            segments.append(
-                {
-                    "header": seg["header"],
-                    "caption": seg["caption"],
-                    "narration": seg["narration"],
-                    "image": banner_rel if s_idx in (0, 3) else "",
-                }
+            art_path = None
+            if channel_key == "history-facts" and item.get("art_query"):
+                art_path = fetch_met_art_image(item["art_query"], art_tmp_dir / f"{stem}.jpg")
+
+            segments = []
+            for s_idx, seg in enumerate(item["segments"][:4]):
+                img = ""
+                if s_idx == 1 and art_path:
+                    img = str(art_path)
+                elif s_idx in (0, 3):
+                    img = banner_rel
+                segments.append(
+                    {
+                        "header": seg["header"],
+                        "caption": seg["caption"],
+                        "narration": seg["narration"],
+                        "image": img,
+                    }
+                )
+
+            sb_path.write_text(
+                json.dumps(
+                    {
+                        "channel_title": cfg["channel_title"],
+                        "voice": cfg["voice"],
+                        "accent_rgb": cfg["accent_rgb"],
+                        "segments": segments,
+                    },
+                    indent=2,
+                ),
+                encoding="utf-8",
+            )
+            meta_path.write_text(
+                json.dumps(
+                    {
+                        "channel_key": channel_key,
+                        "title": item["title"],
+                        "description": item["description"],
+                        "tags": cfg["default_tags"],
+                        "video_file": str(mp4_path),
+                    },
+                    indent=2,
+                ),
+                encoding="utf-8",
             )
 
-        sb_path.write_text(
-            json.dumps(
-                {
-                    "channel_title": cfg["channel_title"],
-                    "voice": cfg["voice"],
-                    "accent_rgb": cfg["accent_rgb"],
-                    "segments": segments,
-                },
-                indent=2,
-            ),
-            encoding="utf-8",
-        )
-        meta_path.write_text(
-            json.dumps(
-                {
-                    "channel_key": channel_key,
-                    "title": item["title"],
-                    "description": item["description"],
-                    "tags": cfg["default_tags"],
-                    "video_file": str(mp4_path),
-                },
-                indent=2,
-            ),
-            encoding="utf-8",
-        )
-
-        print(f"Rendering cloud Short: {channel_key}/{stem}.mp4", flush=True)
-        await build_short(sb_path, mp4_path)
-        existing_topics.append({"date": today, "format": "short", "topic": item["title"], "file": mp4_path.name})
-        rendered += 1
+            print(f"Rendering cloud Short: {channel_key}/{stem}.mp4", flush=True)
+            await build_short(sb_path, mp4_path)
+            existing_topics.append({"date": today, "format": "short", "topic": item["title"], "file": mp4_path.name})
+            rendered += 1
 
     topics_log_path.write_text(json.dumps(existing_topics, indent=2), encoding="utf-8")
     return rendered

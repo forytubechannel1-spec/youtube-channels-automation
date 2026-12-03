@@ -23,7 +23,9 @@ jobs:
           python-version: '3.11'
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: |
+          sudo apt-get update && sudo apt-get install -y fonts-dejavu-core
+          pip install -r requirements.txt
 
       - name: Restore credentials from GitHub Secrets
         env:
@@ -38,13 +40,18 @@ jobs:
           printf '%s' "$TOKEN_AI_JSON" > pipeline/tokens/ai-news.json
           printf '%s' "$EMAIL_CONFIG_JSON" > pipeline/email_config.json
 
+      - name: Generate new Shorts in cloud if backlog is low
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -u pipeline/cloud_generate.py
+
       - name: Upload next 6 Shorts (3 per channel) and send email
         run: python -u pipeline/upload_next_batch.py --per-channel 3 --privacy private
 
-      - name: Commit updated uploaded_log.json
+      - name: Commit updated backlog and uploaded_log.json
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add pipeline/uploaded_log.json
-          git diff --staged --quiet || git commit -m "Update uploaded_log.json after daily batch"
+          git add pipeline/uploaded_log.json history-facts/ ai-news/
+          git diff --staged --quiet || git commit -m "Daily cloud Shorts batch and uploaded_log update"
           git push

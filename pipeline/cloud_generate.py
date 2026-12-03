@@ -89,6 +89,51 @@ def fetch_met_art_image(query: str, out_path: Path) -> Path | None:
     return None
 
 
+def fetch_pexels_video(api_key: str, query: str, out_path: Path) -> Path | None:
+    """Download a vertical HD stock video clip from Pexels Video API."""
+    if not api_key:
+        return None
+    q = urllib.parse.quote(query)
+    url = f"https://api.pexels.com/videos/search?query={q}&orientation=portrait&per_page=3"
+    try:
+        req = urllib.request.Request(url, headers={"Authorization": api_key, "User-Agent": "YouTubeAutomationBot/1.0"})
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        for vid in data.get("videos", []):
+            files = sorted(vid.get("video_files", []), key=lambda f: f.get("width", 0))
+            for vf in files:
+                if vf.get("file_type") == "video/mp4" and 480 <= vf.get("width", 0) <= 1080:
+                    vreq = urllib.request.Request(vf["link"], headers={"User-Agent": "YouTubeAutomationBot/1.0"})
+                    with urllib.request.urlopen(vreq, timeout=30) as vr:
+                        out_path.write_bytes(vr.read())
+                    return out_path
+    except Exception as exc:
+        print(f"Warning: Pexels video fetch failed for '{query}': {exc}", flush=True)
+    return None
+
+
+def fetch_pixabay_video(api_key: str, query: str, out_path: Path) -> Path | None:
+    """Download a stock video clip from Pixabay Video API."""
+    if not api_key:
+        return None
+    q = urllib.parse.quote(query)
+    url = f"https://pixabay.com/api/videos/?key={api_key}&q={q}&per_page=3"
+    data = fetch_json(url)
+    if not data:
+        return None
+    for hit in data.get("hits", []):
+        vurl = (hit.get("videos", {}).get("medium") or {}).get("url")
+        if vurl:
+            try:
+                req = urllib.request.Request(vurl, headers={"User-Agent": "YouTubeAutomationBot/1.0"})
+                with urllib.request.urlopen(req, timeout=30) as vr:
+                    out_path.write_bytes(vr.read())
+                return out_path
+            except Exception:
+                continue
+    return None
+
+
 def fetch_ai_news_context() -> list[str]:
     """Pull recent trending AI stories from Hacker News Algolia API."""
     url = "https://hn.algolia.com/api/v1/search_by_date?query=AI%20OR%20LLM%20OR%20OpenAI%20OR%20Gemini&tags=story&hitsPerPage=15"
@@ -150,8 +195,9 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
         "- 'slug': short lowercase underscore slug (e.g. 'ancient_baghdad_battery')\n"
         "- 'title': catchy YouTube Short title under 85 chars ending with #shorts\n"
         "- 'description': 1-2 sentence description with 3 hashtags\n"
-        "- 'art_query': 2-3 word museum/historical search query for background art (e.g. 'ancient roman armor', 'neural network' or 'astronomical clock')\n"
+        "- 'art_query': 2-3 word museum/historical search query for background art (e.g. 'ancient roman armor', 'astronomical clock')\n"
         "- 'segments': list of 4 objects, each with 'header' (2-4 uppercase words), "
+        "'broll_query' (2-3 word stock video search query like 'burning fire', 'circuit board', 'ancient ruins'), "
         "'caption' (1 short punchy sentence <= 14 words), and 'narration' (1-2 spoken sentences, ~35-55s total across 4 segments, ending with Subscribe to "
         f"{cfg['channel_title']})."
     )
@@ -160,6 +206,9 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
     shorts = result.get("shorts", [])
     today = dt.date.today().isoformat()
     banner_rel = str((BASE_DIR / cfg["banner"]).resolve())
+    bg_music_path = BASE_DIR / channel_key / "assets" / "bg_music.mp3"
+    pexels_key = os.environ.get("PEXELS_API_KEY", "").strip()
+    pixabay_key = os.environ.get("PIXABAY_API_KEY", "").strip()
 
     rendered = 0
     with tempfile.TemporaryDirectory() as art_tmp:
@@ -177,6 +226,12 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
 
             segments = []
             for s_idx, seg in enumerate(item["segments"][:4]):
+                broll_path = None
+                broll_q = seg.get("broll_query", "")
+                if broll_q and (pexels_key or pixabay_key):
+                    clip_out = art_tmp_dir / f"{stem}_s{s_idx}.mp4"
+                    broll_path = fetch_pexels_video(pexels_key, broll_q, clip_out) or fetch_pixabay_video(pixabay_key, broll_q, clip_out)
+
                 img = ""
                 if s_idx == 1 and art_path:
                     img = str(art_path)
@@ -188,21 +243,20 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
                         "caption": seg["caption"],
                         "narration": seg["narration"],
                         "image": img,
+                        "video": str(broll_path) if broll_path else "",
                     }
                 )
 
-            sb_path.write_text(
-                json.dumps(
-                    {
-                        "channel_title": cfg["channel_title"],
-                        "voice": cfg["voice"],
-                        "accent_rgb": cfg["accent_rgb"],
-                        "segments": segments,
-                    },
-                    indent=2,
-                ),
-                encoding="utf-8",
-            )
+            sb_payload = {
+                "channel_title": cfg["channel_title"],
+                "voice": cfg["voice"],
+                "accent_rgb": cfg["accent_rgb"],
+                "segments": segments,
+            }
+            if bg_music_path.exists():
+                sb_payload["bg_music"] = str(bg_music_path.resolve())
+
+            sb_path.write_text(json.dumps(sb_payload, indent=2), encoding="utf-8")
             meta_path.write_text(
                 json.dumps(
                     {

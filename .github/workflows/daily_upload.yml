@@ -43,6 +43,8 @@ jobs:
       - name: Generate new Shorts in cloud if backlog is low
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: python -u pipeline/cloud_generate.py
 
       - name: Upload next 6 Shorts (3 per channel) and send email

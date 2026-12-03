@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "WEIRD HISTORY",
+      "caption": "Napoleon conquered empires\u2014but lost a battle to rabbits.",
+      "narration": "Napoleon Bonaparte conquered half of Europe, yet one of his most humiliating defeats came from a swarm of rabbits.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\alexandria_scene2_fire_1796323732472.jpg"
+    },
+    {
+      "header": "THE HUNT",
+      "caption": "In 1807, his chief of staff gathered hundreds of rabbits for a celebration hunt.",
+      "narration": "In 1807, after signing a peace treaty, his chief of staff gathered hundreds\u2014maybe thousands\u2014of rabbits for a celebratory hunt.",
+      "image": ""
+    },
+    {
+      "header": "THE TWIST",
+      "caption": "They used tame farm rabbits that charged straight at Napoleon.",
+      "narration": "Instead of running away, the tame farm rabbits saw Napoleon as the guy bringing food\u2014and charged straight at his legs.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\alexandria_scene1_hook_1796323723648.jpg"
+    },
+    {
+      "header": "THE RETREAT",
+      "caption": "Napoleon had to retreat to his carriage as they swarmed him.",
+      "narration": "Overwhelmed, the French emperor literally had to retreat to his carriage. Subscribe to The Fact Ledger for more strange history.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

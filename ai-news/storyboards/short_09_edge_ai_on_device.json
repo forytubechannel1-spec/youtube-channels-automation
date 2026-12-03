@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "ON-DEVICE AI",
+      "caption": "Why are phone and laptop makers putting AI chips in everything?",
+      "narration": "Cloud AI is powerful, but sending every photo and voice note to a remote server has limits.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\scene_1_hook_ai_agent_vs_chatbot_1796323722010.jpg"
+    },
+    {
+      "header": "THE NPU",
+      "caption": "Dedicated Neural Processing Units run compact models locally.",
+      "narration": "Modern phones and laptops now include dedicated NPUs built to run compact AI models right on your device.",
+      "image": ""
+    },
+    {
+      "header": "THE BENEFITS",
+      "caption": "Zero internet needed, instant speed, and your data stays private.",
+      "narration": "That means instant responses with zero cloud delay, offline reliability, and total privacy for your personal files.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "HYBRID FUTURE",
+      "caption": "Small tasks run locally\u2014heavy reasoning taps the cloud.",
+      "narration": "The future is hybrid: fast local AI on your device, backed by giant cloud models when needed. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\scene_1_hook_ai_agent_vs_chatbot_1796323722010.jpg"
+    }
+  ]
+}

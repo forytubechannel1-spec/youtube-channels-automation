@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "TIMELINE SHOCK",
+      "caption": "Cleopatra lived closer to the iPhone than to the Great Pyramids.",
+      "narration": "Cleopatra lived closer in time to the invention of the iPhone than to the building of the Great Pyramid of Giza.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\alexandria_scene1_hook_1796323723648.jpg"
+    },
+    {
+      "header": "THE PYRAMIDS",
+      "caption": "The Great Pyramid was built around 2560 BC.",
+      "narration": "The Great Pyramid was completed around 2560 BC, over four thousand five hundred years ago.",
+      "image": ""
+    },
+    {
+      "header": "CLEOPATRA",
+      "caption": "Cleopatra ruled Egypt around 30 BC\u20142,500 years later.",
+      "narration": "Cleopatra ruled Egypt around 30 BC. That is roughly two thousand five hundred years after the pyramids were built.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\alexandria_scene2_fire_1796323732472.jpg"
+    },
+    {
+      "header": "MODERN DAY",
+      "caption": "From Cleopatra to the first iPhone in 2007 was only ~2,037 years.",
+      "narration": "From Cleopatra to the first iPhone in 2007 was only two thousand thirty-seven years. Subscribe to The Fact Ledger for more mind-bending history.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

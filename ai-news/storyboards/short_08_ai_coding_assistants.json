@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "CODING SHIFT",
+      "caption": "AI coding just jumped from autocomplete to autonomous debugging.",
+      "narration": "Two years ago, AI coding meant finishing the next line of code. Today it's completely different.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\scene_1_hook_ai_agent_vs_chatbot_1796323722010.jpg"
+    },
+    {
+      "header": "AGENTIC CODING",
+      "caption": "Modern coding agents read entire repos, run tests, and fix bugs.",
+      "narration": "Agentic coding tools can search your whole codebase, edit multiple files, run your test suite, and fix failing errors on their own.",
+      "image": ""
+    },
+    {
+      "header": "YOUR NEW ROLE",
+      "caption": "Developers focus on architecture, edge cases, and code review.",
+      "narration": "That shifts the developer's job from typing boilerplate to architecture, security, and reviewing the final diff.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "STAY SHARP",
+      "caption": "Small teams can now ship software faster than ever before.",
+      "narration": "Small teams are shipping faster than ever. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\scene_1_hook_ai_agent_vs_chatbot_1796323722010.jpg"
+    }
+  ]
+}

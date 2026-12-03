@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "THINKING AI",
+      "caption": "Why do newer AI models pause to 'think' before answering?",
+      "narration": "Older AI models answered instantly\u2014even when they were wrong. Newer reasoning models pause first.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\scene_1_hook_ai_agent_vs_chatbot_1796323722010.jpg"
+    },
+    {
+      "header": "TEST-TIME COMPUTE",
+      "caption": "They generate hidden chain-of-thought steps to test ideas.",
+      "narration": "This is called test-time compute. Before replying to you, the model writes out private reasoning steps, checks for errors, and backtracks.",
+      "image": ""
+    },
+    {
+      "header": "WHERE IT SHINES",
+      "caption": "Math, coding, debugging, and multi-step planning jump in accuracy.",
+      "narration": "On hard math, coding, and logic puzzles, letting a model think for ten seconds beats guessing in half a second.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "THE FUTURE",
+      "caption": "Smarter answers come from thinking longer, not just bigger training.",
+      "narration": "AI isn't just getting bigger\u2014it's learning to double-check itself. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\scene_1_hook_ai_agent_vs_chatbot_1796323722010.jpg"
+    }
+  ]
+}

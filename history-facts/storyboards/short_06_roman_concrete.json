@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "ANCIENT SECRET",
+      "caption": "Roman harbors still stand after 2,000 years of ocean waves.",
+      "narration": "Modern concrete starts crumbling within decades, yet Roman sea walls have survived two thousand years of pounding waves.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\alexandria_scene2_fire_1796323732472.jpg"
+    },
+    {
+      "header": "THE INGREDIENTS",
+      "caption": "Romans mixed volcanic ash with hot quicklime.",
+      "narration": "Scientists recently discovered Romans didn't just use volcanic ash\u2014they used hot mixing with quicklime.",
+      "image": ""
+    },
+    {
+      "header": "SELF-HEALING",
+      "caption": "Tiny lime clasts react with water to seal new cracks automatically.",
+      "narration": "That left tiny white lime pockets inside the concrete. When cracks form and water enters, the lime reacts and seals the crack itself.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\alexandria_scene1_hook_1796323723648.jpg"
+    },
+    {
+      "header": "LOST & FOUND",
+      "caption": "Ancient engineers solved durability before modern chemistry existed.",
+      "narration": "Ancient engineers built self-healing concrete two millennia ago. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

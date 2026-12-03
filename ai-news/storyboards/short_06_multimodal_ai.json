@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "BEYOND TEXT",
+      "caption": "AI isn't just reading text anymore\u2014it's watching and listening.",
+      "narration": "First-generation AI only understood text. Native multimodal AI processes text, images, audio, and video together.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\scene_1_hook_ai_agent_vs_chatbot_1796323722010.jpg"
+    },
+    {
+      "header": "HOW IT USED TO WORK",
+      "caption": "Old systems stitched separate speech, vision, and text models together.",
+      "narration": "Old pipelines had to transcribe audio to text, send it to a language model, and send it to a separate voice synthesizer\u2014slow and clunky.",
+      "image": ""
+    },
+    {
+      "header": "NATIVE MULTIMODAL",
+      "caption": "One unified model understands tone, visuals, and context directly.",
+      "narration": "Native multimodal models see your screen, hear tone of voice, and respond in real time from a single neural network.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "WHAT'S NEXT",
+      "caption": "Real-time voice and vision assistants are becoming everyday tools.",
+      "narration": "Real-time voice and vision assistants are here. Subscribe to Neural Brief for daily AI updates.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\scene_1_hook_ai_agent_vs_chatbot_1796323722010.jpg"
+    }
+  ]
+}

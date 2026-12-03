@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "TIMELINE TWIST",
+      "caption": "Oxford University is older than the Aztec Empire.",
+      "narration": "Oxford University was already teaching students more than two hundred years before the Aztec Empire even existed.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\alexandria_scene1_hook_1796323723648.jpg"
+    },
+    {
+      "header": "OXFORD 1096",
+      "caption": "Teaching at Oxford began around 1096 AD.",
+      "narration": "Historians trace teaching at Oxford back to 1096, and it grew rapidly in the 1100s.",
+      "image": ""
+    },
+    {
+      "header": "AZTECS 1428",
+      "caption": "The Aztec Triple Alliance didn't form until 1428.",
+      "narration": "Meanwhile, the Aztec capital Tenochtitlan was founded in 1325, and the Aztec Empire formed in 1428.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\alexandria_scene2_fire_1796323732472.jpg"
+    },
+    {
+      "header": "PERSPECTIVE",
+      "caption": "History overlaps in ways we rarely picture.",
+      "narration": "History overlaps in ways we rarely picture. Subscribe to The Fact Ledger for more surprising timelines.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

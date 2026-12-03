@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "MEMORY LIMIT",
+      "caption": "Why can one AI forget your prompt while another reads a whole book?",
+      "narration": "Ever wonder why one AI forgets what you said ten minutes ago while another can analyze an entire codebase?",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\scene_1_hook_ai_agent_vs_chatbot_1796323722010.jpg"
+    },
+    {
+      "header": "CONTEXT WINDOW",
+      "caption": "The secret is the context window\u2014AI's working memory.",
+      "narration": "That limit is called the context window. Think of it as the AI's short-term desk space measured in tokens.",
+      "image": ""
+    },
+    {
+      "header": "WHY IT MATTERS",
+      "caption": "Millions of tokens let models reason across huge projects at once.",
+      "narration": "Today's frontier models hold hundreds of thousands\u2014even millions\u2014of tokens, letting them cross-reference whole repositories and documents.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "THE TAKEAWAY",
+      "caption": "Bigger context means fewer hallucinations and smarter workflows.",
+      "narration": "More working memory means fewer mistakes and way smarter workflows. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\scene_1_hook_ai_agent_vs_chatbot_1796323722010.jpg"
+    }
+  ]
+}

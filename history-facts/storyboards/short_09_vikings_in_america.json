@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "BEFORE COLUMBUS",
+      "caption": "Vikings reached North America 500 years before Columbus.",
+      "narration": "Christopher Columbus wasn't the first European to reach North America\u2014Norse explorers beat him by nearly five centuries.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\alexandria_scene2_fire_1796323732472.jpg"
+    },
+    {
+      "header": "LEIF ERIKSON",
+      "caption": "Around 1000 AD, Leif Erikson sailed west from Greenland.",
+      "narration": "Around the year 1000 AD, Leif Erikson sailed from Greenland and landed in a region he called Vinland.",
+      "image": ""
+    },
+    {
+      "header": "THE PROOF",
+      "caption": "In 1960, archaeologists found a Norse settlement in Newfoundland.",
+      "narration": "For centuries people thought it was just a legend\u2014until 1960, when archaeologists uncovered a real Norse site at L'Anse aux Meadows in Canada.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\alexandria_scene1_hook_1796323723648.jpg"
+    },
+    {
+      "header": "THE RECORD",
+      "caption": "Tree-ring dating proved Vikings were there in 1021 AD.",
+      "narration": "Tree-ring analysis even proved Vikings were cutting wood there in 1021 AD. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

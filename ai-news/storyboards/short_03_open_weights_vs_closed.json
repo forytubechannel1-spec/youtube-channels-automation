@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "OPEN VS CLOSED",
+      "caption": "Why are tech giants giving away billion-dollar AI weights?",
+      "narration": "You've probably heard about open-weight AI models\u2014but what does that actually mean for you?",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\scene_1_hook_ai_agent_vs_chatbot_1796323722010.jpg"
+    },
+    {
+      "header": "CLOSED MODELS",
+      "caption": "Closed models run only on a company's cloud servers.",
+      "narration": "Closed models live behind an API. You send a prompt to their servers and pay per token.",
+      "image": ""
+    },
+    {
+      "header": "OPEN WEIGHTS",
+      "caption": "Open-weight models can be downloaded and run privately on your own GPU.",
+      "narration": "Open-weight models let developers download the model weights, customize them, and run them privately with zero data leaving your machine.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "THE SHIFT",
+      "caption": "Competition is making both cloud and local AI faster and cheaper.",
+      "narration": "That competition is pushing prices down and intelligence up for everyone. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\scene_1_hook_ai_agent_vs_chatbot_1796323722010.jpg"
+    }
+  ]
+}

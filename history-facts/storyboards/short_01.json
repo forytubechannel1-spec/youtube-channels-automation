@@ -1,0 +1,37 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [212, 175, 55],
+  "segments": [
+    {
+      "header": "THE LIBRARY OF ALEXANDRIA",
+      "caption": "Everything you heard about how it burned down is probably wrong.",
+      "narration": "Everything you heard about how the Library of Alexandria burned down is probably wrong.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\alexandria_scene1_hook_1796323723648.jpg"
+    },
+    {
+      "header": "THE MYTH",
+      "caption": "Most people think one giant fire wiped out all human knowledge overnight.",
+      "narration": "Most people think one giant fire wiped out all of human knowledge overnight. In reality, the Library didn't die in a single day.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\alexandria_scene1_hook_1796323723648.jpg"
+    },
+    {
+      "header": "48 BC — CAESAR'S FIRE",
+      "caption": "Julius Caesar burned ships in the harbor—but the Library kept running for centuries.",
+      "narration": "Julius Caesar did accidentally burn part of the harbor in 48 BC, and some scrolls were lost. But the Library kept running for centuries afterward.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\alexandria_scene2_fire_1796323732472.jpg"
+    },
+    {
+      "header": "THE REAL CAUSE",
+      "caption": "What actually killed it was budget cuts, political chaos, and rival libraries.",
+      "narration": "What actually killed it was budget cuts, political chaos, and rival libraries. By the third century AD, funding dried up and scholars simply left.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "THE LESSON",
+      "caption": "Subscribe to The Fact Ledger for more history myths debunked.",
+      "narration": "History's greatest loss wasn't one dramatic fire. It was centuries of slow neglect. Subscribe to The Fact Ledger for more history myths debunked.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\alexandria_scene1_hook_1796323723648.jpg"
+    }
+  ]
+}

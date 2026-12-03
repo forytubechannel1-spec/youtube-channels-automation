@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "USB-C FOR AI",
+      "caption": "Everyone in AI is talking about MCP\u2014here's what it actually is.",
+      "narration": "If you build with AI agents, you've probably heard of MCP, or Model Context Protocol.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\scene_1_hook_ai_agent_vs_chatbot_1796323722010.jpg"
+    },
+    {
+      "header": "THE PROBLEM",
+      "caption": "Before MCP, every AI app needed custom glue code for every tool.",
+      "narration": "Previously, connecting an AI model to Slack, GitHub, or your database meant writing custom integrations for every single app.",
+      "image": ""
+    },
+    {
+      "header": "THE SOLUTION",
+      "caption": "MCP is one standard protocol so any agent can plug into any tool.",
+      "narration": "MCP acts like USB-C for AI. Build one MCP server for a tool, and any compatible AI agent can discover and use it safely.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "WHY IT MATTERS",
+      "caption": "Standardized tool access is making AI agents way more capable.",
+      "narration": "Universal plugs are turning isolated chatbots into connected assistants. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\scene_1_hook_ai_agent_vs_chatbot_1796323722010.jpg"
+    }
+  ]
+}

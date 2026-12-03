@@ -1,0 +1,5 @@
+google-api-python-client
+google-auth-oauthlib
+edge-tts
+imageio-ffmpeg
+Pillow

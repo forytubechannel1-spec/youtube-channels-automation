@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "STRANGE MYSTERY",
+      "caption": "In 1518, hundreds of people couldn't stop dancing for weeks.",
+      "narration": "In July 1518, a woman in Strasbourg stepped into the street and began dancing\u2014and she couldn't stop.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\alexandria_scene1_hook_1796323723648.jpg"
+    },
+    {
+      "header": "IT SPREAD",
+      "caption": "Within a month, around 400 people joined in.",
+      "narration": "Within days dozens joined her, and within a month around four hundred people were dancing nonstop, some until they collapsed.",
+      "image": ""
+    },
+    {
+      "header": "THEORIES",
+      "caption": "Historians blame mass psychogenic illness or toxic ergot mold.",
+      "narration": "City leaders even hired musicians thinking it would help, which only made it worse. Modern scholars point to stress-induced mass hysteria.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\alexandria_scene2_fire_1796323732472.jpg"
+    },
+    {
+      "header": "UNSOLVED",
+      "caption": "Five centuries later, it's still one of history's weirdest events.",
+      "narration": "Five hundred years later, it remains one of history's strangest episodes. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

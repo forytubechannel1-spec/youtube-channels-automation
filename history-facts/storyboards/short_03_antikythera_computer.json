@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "LOST TECH",
+      "caption": "In 1901, divers found a 2,000-year-old analog computer.",
+      "narration": "In 1901, sponge divers off a Greek island pulled up a corroded lump of bronze that rewrote history.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\alexandria_scene1_hook_1796323723648.jpg"
+    },
+    {
+      "header": "THE GEARS",
+      "caption": "The Antikythera Mechanism had at least 30 precision bronze gears.",
+      "narration": "Known as the Antikythera Mechanism, it contained at least thirty interlocking bronze gears built around 100 BC.",
+      "image": ""
+    },
+    {
+      "header": "WHAT IT DID",
+      "caption": "It predicted eclipses, moon phases, and Olympic Games dates.",
+      "narration": "By turning a hand crank, ancient astronomers could predict solar eclipses, moon phases, and even the dates of the Olympic Games.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\alexandria_scene2_fire_1796323732472.jpg"
+    },
+    {
+      "header": "THE MYSTERY",
+      "caption": "Nothing that complex appeared again for over 1,000 years.",
+      "narration": "Nothing this mechanically complex appeared again for over a thousand years. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

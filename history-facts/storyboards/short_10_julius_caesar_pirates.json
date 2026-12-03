@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "BOLD PRISONER",
+      "caption": "When pirates kidnapped Julius Caesar, he insulted their ransom.",
+      "narration": "At age twenty-five, Julius Caesar was kidnapped by Cilician pirates\u2014and he acted like he owned the ship.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\alexandria_scene2_fire_1796323732472.jpg"
+    },
+    {
+      "header": "HIGHER RANSOM",
+      "caption": "He told them 20 talents of silver was insulting\u2014ask for 50.",
+      "narration": "When they demanded twenty talents of silver, Caesar laughed and told them he was worth at least fifty.",
+      "image": ""
+    },
+    {
+      "header": "THE PROMISE",
+      "caption": "He joked he would come back and crucify all of them.",
+      "narration": "He wrote poetry, bossed them around, and casually promised that once freed, he would hunt them down and crucify them.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\alexandria_scene1_hook_1796323723648.jpg"
+    },
+    {
+      "header": "NO JOKE",
+      "caption": "They laughed\u2014until he actually came back and did it.",
+      "narration": "They thought he was joking. As soon as his ransom was paid, Caesar raised a fleet, captured them, and kept his word. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

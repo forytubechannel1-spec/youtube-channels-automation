@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "38 MINUTES",
+      "caption": "The shortest war in recorded history lasted under 40 minutes.",
+      "narration": "Most wars drag on for years, but the shortest war in recorded history was over in about thirty-eight minutes.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\alexandria_scene2_fire_1796323732472.jpg"
+    },
+    {
+      "header": "AUGUST 1896",
+      "caption": "In 1896, a succession dispute broke out in Zanzibar.",
+      "narration": "On August 27, 1896, a new Sultan took power in Zanzibar without British approval, and refused to step down.",
+      "image": ""
+    },
+    {
+      "header": "THE ULTIMATUM",
+      "caption": "British warships opened fire at 9:02 AM.",
+      "narration": "When the 9:00 AM ultimatum expired, British warships opened fire at 9:02. By 9:40 AM, the palace flag was lowered.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\alexandria_scene1_hook_1796323723648.jpg"
+    },
+    {
+      "header": "RECORD BOOK",
+      "caption": "It remains the shortest war ever fought between two nations.",
+      "narration": "By 9:40 AM it was all over. Subscribe to The Fact Ledger for more unbelievable history.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

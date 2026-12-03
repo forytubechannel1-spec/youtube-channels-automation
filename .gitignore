@@ -1,0 +1,7 @@
+# Never commit credentials, OAuth tokens, or email passwords
+pipeline/client_secret.json
+pipeline/email_config.json
+pipeline/tokens/
+__pycache__/
+*.pyc
+.env

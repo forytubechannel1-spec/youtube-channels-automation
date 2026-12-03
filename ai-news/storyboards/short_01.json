@@ -1,0 +1,37 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [0, 212, 255],
+  "segments": [
+    {
+      "header": "AI AGENTS VS CHATBOTS",
+      "caption": "Chatbots are already yesterday's news. Here's why AI agents are taking over.",
+      "narration": "Chatbots are already yesterday's news. Here is why AI agents are taking over.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\scene_1_hook_ai_agent_vs_chatbot_1796323722010.jpg"
+    },
+    {
+      "header": "THE OLD WAY",
+      "caption": "A chatbot waits for a prompt, answers, and stops. You still do all the clicking.",
+      "narration": "A chatbot waits for you to type a prompt, gives you an answer, and stops. You still have to do all the clicking, copying, and organizing.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "THE AGENT LOOP",
+      "caption": "Give an AI agent a goal—it plans, uses tools, checks its work, and finishes.",
+      "narration": "An AI agent is different. You give it a goal, and it breaks the task into steps, uses tools, checks its own work, and finishes the job.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\brain\\f7da2986-174b-4893-8b5e-07fd9b5ae1f6\\scene_1_hook_ai_agent_vs_chatbot_1796323722010.jpg"
+    },
+    {
+      "header": "REAL WORKFLOWS",
+      "caption": "Research 10 leads, draft personalized emails, and schedule the follow-ups.",
+      "narration": "Instead of asking write me an email, you say research these ten leads, draft personalized emails, and schedule the follow-ups.",
+      "image": ""
+    },
+    {
+      "header": "STAY AHEAD",
+      "caption": "Subscribe to Neural Brief to keep up with every major shift in AI.",
+      "narration": "Subscribe to Neural Brief to keep up with every major shift in artificial intelligence.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

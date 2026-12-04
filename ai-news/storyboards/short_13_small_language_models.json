@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "SIZE ISN'T ALL",
+      "caption": "Bigger isn't always better in AI\u2014small models are taking over.",
+      "narration": "For years, the race in AI was simple: build the biggest model possible. Now, small models are stealing the spotlight.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "DISTILLATION",
+      "caption": "Small models learn distilled reasoning from giant frontier teachers.",
+      "narration": "Using a technique called distillation, compact models learn high-quality reasoning from giant teacher models.",
+      "image": ""
+    },
+    {
+      "header": "SPEED & COST",
+      "caption": "They run up to 10x cheaper and fast enough for laptops and phones.",
+      "narration": "Because they have far fewer parameters, they respond in milliseconds, cost pennies to run, and fit right on a laptop.",
+      "image": ""
+    },
+    {
+      "header": "SMART ROUTING",
+      "caption": "Top AI apps route easy tasks to small models and hard ones to giants.",
+      "narration": "The smartest apps use small models for speed and save giant models for heavy reasoning. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

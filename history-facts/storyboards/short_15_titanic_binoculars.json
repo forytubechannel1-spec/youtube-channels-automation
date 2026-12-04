@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "LOCKED AWAY",
+      "caption": "The Titanic's lookouts had no binoculars on the night it sank.",
+      "narration": "On the night the Titanic struck an iceberg, the lookouts in the crow's nest had no binoculars.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "THE CREW SWAP",
+      "caption": "An officer named David Blair was reassigned right before sailing.",
+      "narration": "Just before departure, Second Officer David Blair was replaced\u2014and he accidentally took the key to the binoculars locker with him.",
+      "image": ""
+    },
+    {
+      "header": "THE CABINET",
+      "caption": "The binoculars sat locked inside a cabinet on board the ship.",
+      "narration": "So the binoculars stayed locked inside a cabinet while lookouts scanned the freezing dark ocean with bare eyes.",
+      "image": ""
+    },
+    {
+      "header": "THE DEBATE",
+      "caption": "Historians still debate if binoculars would have spotted the iceberg in time.",
+      "narration": "Experts still debate whether they would have spotted the iceberg earlier, but that tiny key became famous. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

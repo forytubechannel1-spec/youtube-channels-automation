@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "ANCIENT TECH",
+      "caption": "In 1936, archaeologists found a 2,000-year-old clay jar with a copper cylinder.",
+      "narration": "In 1936, workers near Baghdad uncovered a two-thousand-year-old clay jar containing a copper cylinder and an iron rod.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "THE TEST",
+      "caption": "When filled with vinegar or lemon juice, replicas produce about 1 volt.",
+      "narration": "When modern researchers filled replicas with vinegar or lemon juice, the jar actually produced roughly one volt of electricity.",
+      "image": ""
+    },
+    {
+      "header": "THE DEBATE",
+      "caption": "Some think it electroplated gold\u2014others say it just held sacred scrolls.",
+      "narration": "Some historians think it was used for electroplating jewelry, while skeptics argue it was simply a sealed container for scrolls.",
+      "image": ""
+    },
+    {
+      "header": "THE VERDICT",
+      "caption": "Whether battery or scroll jar, ancient craft still surprises us.",
+      "narration": "Either way, ancient engineering keeps surprising us. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

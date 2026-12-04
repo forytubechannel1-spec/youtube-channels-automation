@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "TEST VS REALITY",
+      "caption": "How can an AI ace medical exams and still fail a simple puzzle?",
+      "narration": "Ever wonder how an AI scores in the 99th percentile on bar exams, yet stumbles on a basic everyday task?",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "SATURATION",
+      "caption": "Public benchmarks leak into training data and get memorized.",
+      "narration": "It's called benchmark saturation. When test questions sit on the public web, models can memorize patterns instead of reasoning.",
+      "image": ""
+    },
+    {
+      "header": "REAL EVALS",
+      "caption": "Labs now use private, real-world coding and agent tasks instead.",
+      "narration": "That's why top labs are switching to private, hands-on evaluations\u2014like fixing real GitHub bugs from scratch.",
+      "image": ""
+    },
+    {
+      "header": "THE LESSON",
+      "caption": "Judge AI by how it performs on your actual workflow, not hype charts.",
+      "narration": "Always test AI on your own real tasks instead of trusting hype charts. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

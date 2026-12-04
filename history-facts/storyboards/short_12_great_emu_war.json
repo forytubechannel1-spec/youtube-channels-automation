@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "WEIRD HISTORY",
+      "caption": "In 1932, the Australian military went to war against emus\u2014and lost.",
+      "narration": "In 1932, Australia deployed soldiers armed with machine guns against twenty thousand emus\u2014and the birds won.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "THE PROBLEM",
+      "caption": "Twenty thousand emus were destroying wheat crops in Western Australia.",
+      "narration": "After World War One, migrating emus trampled fences and devoured wheat farms across Western Australia.",
+      "image": ""
+    },
+    {
+      "header": "THE BATTLE",
+      "caption": "Emus scattered into small groups and outran the trucks.",
+      "narration": "Whenever soldiers opened fire, the emus split into tiny flocks, dodged bullets, and sprinted faster than military trucks.",
+      "image": ""
+    },
+    {
+      "header": "THE RESULT",
+      "caption": "After weeks of embarrassment, the army withdrew and built better fences.",
+      "narration": "The military eventually gave up and built stronger fences instead. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

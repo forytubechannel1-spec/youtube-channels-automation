@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "WOODEN CITY",
+      "caption": "In 1600s Tokyo, fires were so common they were called 'Flowers of Edo.'",
+      "narration": "In 1600s Tokyo\u2014then called Edo\u2014almost every building was made of wood and paper, making fires constant.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "NO HOSES",
+      "caption": "Without pressurized water hoses, firefighters couldn't spray tall flames.",
+      "narration": "Without modern fire hydrants or pressurized hoses, throwing buckets of water barely slowed a major blaze.",
+      "image": ""
+    },
+    {
+      "header": "TEARING DOWN",
+      "caption": "Instead, crews used hooks and axes to demolish nearby houses.",
+      "narration": "So Edo firefighters became demolition experts\u2014climbing roofs to pull down surrounding wooden houses and starve the fire.",
+      "image": ""
+    },
+    {
+      "header": "HEROIC STATUS",
+      "caption": "They wore thick quilted coats soaked in water and became folk heroes.",
+      "narration": "Soaked in water-logged coats, they risked everything to save neighborhoods. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

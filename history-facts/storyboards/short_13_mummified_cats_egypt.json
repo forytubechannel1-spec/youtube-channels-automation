@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "SACRED CATS",
+      "caption": "In ancient Egypt, harming a cat could carry the death penalty.",
+      "narration": "In ancient Egypt, cats weren't just pets\u2014harming one could literally carry the death penalty.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "MOURNING RITUAL",
+      "caption": "Greek historian Herodotus wrote that families shaved their eyebrows when a cat died.",
+      "narration": "According to the Greek historian Herodotus, when a household cat died, the entire family shaved their eyebrows in mourning.",
+      "image": ""
+    },
+    {
+      "header": "MUMMIFICATION",
+      "caption": "Wealthy Egyptians mummified their cats and buried them with tiny mice.",
+      "narration": "Wealthy families even mummified their cats in linen and buried them in pet cemeteries alongside mummified mice.",
+      "image": ""
+    },
+    {
+      "header": "WHY?",
+      "caption": "Cats protected grain stores from rats and symbolized the goddess Bastet.",
+      "narration": "They protected vital grain supplies and represented the goddess Bastet. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

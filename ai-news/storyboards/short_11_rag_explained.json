@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "HALLUCINATIONS",
+      "caption": "Why do AI chatbots sometimes invent confident-sounding nonsense?",
+      "narration": "Ever ask an AI a question and get a super confident answer that's completely made up?",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "WHAT IS RAG?",
+      "caption": "RAG stands for Retrieval-Augmented Generation\u2014giving AI a live library.",
+      "narration": "That's where RAG comes in: Retrieval-Augmented Generation. Instead of guessing from memory, the AI searches your real documents first.",
+      "image": ""
+    },
+    {
+      "header": "HOW IT WORKS",
+      "caption": "It pulls exact paragraphs from PDFs or databases before writing the answer.",
+      "narration": "First it retrieves the relevant pages from your files, then it hands those facts to the model to summarize with citations.",
+      "image": ""
+    },
+    {
+      "header": "WHY IT MATTERS",
+      "caption": "RAG powers almost every accurate company AI assistant today.",
+      "narration": "That's how businesses keep AI accurate and up to date. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

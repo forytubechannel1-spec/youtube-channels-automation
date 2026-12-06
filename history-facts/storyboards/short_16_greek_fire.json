@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "LOST WEAPON",
+      "caption": "The Byzantine Empire had a weapon that burned even on water.",
+      "narration": "For centuries, the Byzantine Empire guarded a terrifying secret weapon called Greek Fire\u2014flames that burned right on top of ocean water.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "HOW IT WORKED",
+      "caption": "Ships sprayed pressurized liquid fire from bronze tubes.",
+      "narration": "Mounted on warships, pressurized bronze siphons blasted a sticky liquid that ignited on contact and resisted normal water.",
+      "image": ""
+    },
+    {
+      "header": "STATE SECRET",
+      "caption": "The recipe was split among families so no one person knew it all.",
+      "narration": "To keep enemies from copying it, the empire kept the formula a strict state secret, dividing steps among different specialists.",
+      "image": ""
+    },
+    {
+      "header": "STILL LOST",
+      "caption": "When the empire fell, the exact formula vanished forever.",
+      "narration": "When the empire declined, the exact recipe vanished\u2014and historians still haven't replicated it with 100 percent certainty. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

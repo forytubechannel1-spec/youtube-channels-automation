@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "SPARTAN LAW",
+      "caption": "In ancient Sparta, almost nobody was allowed a marked gravestone.",
+      "narration": "In ancient Sparta, even kings rarely got elaborate monuments\u2014almost every grave was completely unmarked.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "ONLY TWO GROUPS",
+      "caption": "Only soldiers who died in battle and women who died in childbirth.",
+      "narration": "According to ancient accounts, Spartan law allowed engraved names for only two groups: men killed in battle, and women who died in childbirth.",
+      "image": ""
+    },
+    {
+      "header": "WHY BOTH?",
+      "caption": "Spartans viewed both as sacrificing their lives for the city.",
+      "narration": "To Sparta, both risked everything to give the city its next generation of defenders.",
+      "image": ""
+    },
+    {
+      "header": "HARSH HONOR",
+      "caption": "It shows how deeply duty shaped every part of Spartan life.",
+      "narration": "That rare honor reveals just how fiercely duty shaped Spartan society. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

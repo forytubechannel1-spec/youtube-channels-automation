@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "STOP LIES",
+      "caption": "AI still makes things up\u2014here are 3 fast ways to stop it.",
+      "narration": "Even the smartest AI models still hallucinate facts occasionally\u2014here are three habits that cut errors fast.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "TIP 1 & 2",
+      "caption": "Give it your source text, and tell it 'say I don't know if unsure.'",
+      "narration": "First, paste or attach your real source documents. Second, explicitly tell the model: if it's not in the text, say you don't know.",
+      "image": ""
+    },
+    {
+      "header": "TIP 3",
+      "caption": "Use web-grounded search or code execution to verify claims.",
+      "narration": "Third, use tools\u2014let the AI run Python for math or search live sources for current facts instead of guessing from memory.",
+      "image": ""
+    },
+    {
+      "header": "TRUST BUT VERIFY",
+      "caption": "Grounding + tool verification turns AI into a reliable partner.",
+      "narration": "Grounding and verification turn AI from a guesser into a real assistant. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

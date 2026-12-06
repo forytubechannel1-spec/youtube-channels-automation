@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "FROZEN JUNE",
+      "caption": "In 1816, snow fell in June and lakes froze in July.",
+      "narration": "In the summer of 1816, frost killed crops across North America and snow fell in Europe in the middle of June.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "THE CAUSE",
+      "caption": "A year earlier, Mount Tambora erupted in Indonesia.",
+      "narration": "The culprit was half a world away: in 1815, Mount Tambora in Indonesia erupted in the largest volcanic explosion in recorded history.",
+      "image": ""
+    },
+    {
+      "header": "GLOBAL ASH",
+      "caption": "Volcanic ash blocked sunlight and dropped global temperatures.",
+      "narration": "Massive clouds of ash and sulfur circled the globe, dimming the sun and triggering severe food shortages.",
+      "image": ""
+    },
+    {
+      "header": "SURPRISING ART",
+      "caption": "Trapped indoors by storms, Mary Shelley wrote Frankenstein.",
+      "narration": "Even literature changed: stuck indoors during that gloomy summer in Switzerland, Mary Shelley wrote Frankenstein. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

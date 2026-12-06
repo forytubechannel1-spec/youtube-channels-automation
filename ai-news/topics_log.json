@@ -28,5 +28,35 @@
     "format": "short",
     "topic": "Why AI Keeps Acing Tests\u2014Yet Still Makes Silly Mistakes #ai #ainews #shorts",
     "file": "short_15_ai_benchmarks_saturation.mp4"
+  },
+  {
+    "date": "2026-12-07",
+    "format": "short",
+    "topic": "How LoRA Lets You Customize Giant AI Models on a Laptop #ai #lora #shorts",
+    "file": "short_16_lora_fine_tuning.mp4"
+  },
+  {
+    "date": "2026-12-07",
+    "format": "short",
+    "topic": "What 4-Bit Quantization Does to AI Models (Explained Simply) #ai #localai #shorts",
+    "file": "short_17_quantization_4bit.mp4"
+  },
+  {
+    "date": "2026-12-07",
+    "format": "short",
+    "topic": "Mixture of Experts (MoE): Why Top AI Models Don't Use Their Whole Brain #ai #moe #shorts",
+    "file": "short_18_mixture_of_experts.mp4"
+  },
+  {
+    "date": "2026-12-07",
+    "format": "short",
+    "topic": "3 Ways to Stop AI From Lying to You #ai #aitips #ainews #shorts",
+    "file": "short_19_ai_hallucination_citations.mp4"
+  },
+  {
+    "date": "2026-12-07",
+    "format": "short",
+    "topic": "Why Humanoid Robots Suddenly Got Smarter in 2026 #ai #robotics #shorts",
+    "file": "short_20_ai_robotics_foundation.mp4"
   }
 ]

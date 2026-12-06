@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "GROWING TOWER",
+      "caption": "The Eiffel Tower actually grows up to 6 inches taller in summer.",
+      "narration": "Believe it or not, the Eiffel Tower isn't always the same height\u2014it grows up to fifteen centimeters taller every summer.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "IRON EXPANSION",
+      "caption": "Built in 1889 from puddle iron, it expands in hot weather.",
+      "narration": "Completed in 1889 out of over eighteen thousand iron pieces, the metal expands when heated by the summer sun.",
+      "image": ""
+    },
+    {
+      "header": "IT LEANS TOO",
+      "caption": "The sun even makes the top tilt slightly away from the heat.",
+      "narration": "Because one side heats up faster than the shaded side, the tip even leans slightly away from the sun during the day.",
+      "image": ""
+    },
+    {
+      "header": "WINTER SHRINK",
+      "caption": "When winter cold returns, it shrinks right back down.",
+      "narration": "Once winter temperatures return, the iron contracts back to normal. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

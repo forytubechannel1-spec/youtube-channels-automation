@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "CUSTOM AI",
+      "caption": "How do developers customize a 70-billion-parameter AI without a supercomputer?",
+      "narration": "Training a giant AI model from scratch costs millions\u2014so how do indie developers customize one on a single GPU?",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "THE SECRET",
+      "caption": "LoRA freezes the main model and trains tiny adapter layers.",
+      "narration": "The trick is called LoRA, or Low-Rank Adaptation. Instead of updating billions of weights, it freezes the base model.",
+      "image": ""
+    },
+    {
+      "header": "TINY ADAPTERS",
+      "caption": "Adapters are often under 100 MB and snap on like cartridges.",
+      "narration": "It only trains tiny mathematical adapter matrices alongside the model\u2014often smaller than a single video file.",
+      "image": ""
+    },
+    {
+      "header": "PLUG & PLAY",
+      "caption": "You can swap LoRA adapters for coding, art styles, or tone in seconds.",
+      "narration": "That means one base model can wear dozens of specialized hats in seconds. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

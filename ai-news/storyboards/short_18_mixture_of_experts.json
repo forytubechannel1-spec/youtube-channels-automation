@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "SMART ROUTING",
+      "caption": "Today's biggest AI models only use a fraction of their brain per word.",
+      "narration": "When you ask a frontier AI a question, it doesn't actually wake up its entire neural network for every word.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "EXPERTS",
+      "caption": "Mixture of Experts splits the model into specialized sub-networks.",
+      "narration": "Using Mixture of Experts\u2014or MoE\u2014the model is divided into dozens of smaller specialist sub-networks.",
+      "image": ""
+    },
+    {
+      "header": "THE ROUTER",
+      "caption": "A router picks just 2 or 4 experts for each token.",
+      "narration": "A lightweight router looks at each token and sends it to only the top two or four experts needed\u2014skipping the rest.",
+      "image": ""
+    },
+    {
+      "header": "FAST & HUGE",
+      "caption": "You get giant-model knowledge at small-model speed.",
+      "narration": "That gives you massive knowledge capacity while running fast and cheap. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "UNMATCHED WEALTH",
+      "caption": "The richest person in history once crashed a country's economy by being generous.",
+      "narration": "In 1324, Mansa Musa\u2014ruler of the Mali Empire\u2014traveled across the Sahara with a caravan of tens of thousands of people.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "RIVER OF GOLD",
+      "caption": "Caravans carried tons of pure gold across North Africa.",
+      "narration": "His entourage carried tons of pure gold, and wherever he stopped, he handed it out freely to the poor and built mosques.",
+      "image": ""
+    },
+    {
+      "header": "CAIRO CRASH",
+      "caption": "In Cairo, he spent so much gold that its value collapsed.",
+      "narration": "In Cairo, he flooded the market with so much gold that its value plummeted\u2014and prices stayed inflated for over a decade.",
+      "image": ""
+    },
+    {
+      "header": "LEGACY",
+      "caption": "He even tried borrowing gold back to fix the local economy.",
+      "narration": "On his return trip, he actually borrowed gold back at high interest to help stabilize Cairo's market. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

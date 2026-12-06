@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "ROBOT LEAP",
+      "caption": "Why are humanoid robots suddenly folding laundry and sorting boxes?",
+      "narration": "For decades, robots could only repeat one rigid factory motion over and over\u2014until AI changed the rules.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "VLA MODELS",
+      "caption": "Vision-Language-Action models connect sight and speech directly to motion.",
+      "narration": "New Vision-Language-Action models let a robot see a messy table, understand a spoken request, and plan hand movements directly.",
+      "image": ""
+    },
+    {
+      "header": "SIMULATION",
+      "caption": "Robots practice millions of hours in physics simulators overnight.",
+      "narration": "Instead of programming every joint by hand, engineers train robots across millions of virtual hours in physics simulators.",
+      "image": ""
+    },
+    {
+      "header": "NEXT FRONTIER",
+      "caption": "Physical AI is moving from labs into real warehouses and homes.",
+      "narration": "Physical AI is finally stepping out of the lab. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

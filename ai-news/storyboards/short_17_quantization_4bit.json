@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "SHRINKING AI",
+      "caption": "How can a massive AI model shrink 4x smaller and still stay smart?",
+      "narration": "Ever wonder how a huge AI model that needed a server rack suddenly runs on a gaming laptop?",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "PRECISION",
+      "caption": "Standard weights use 16-bit decimals\u2014quantization rounds them to 4-bit.",
+      "narration": "Normally, each number inside an AI uses 16 or 32 bits of precision. Four-bit quantization rounds those numbers into compact buckets.",
+      "image": ""
+    },
+    {
+      "header": "THE PAYOFF",
+      "caption": "Memory usage drops up to 75% with minimal accuracy loss.",
+      "narration": "That cuts VRAM usage by roughly seventy-five percent and speeds up token generation\u2014while keeping most of the intelligence intact.",
+      "image": ""
+    },
+    {
+      "header": "LOCAL POWER",
+      "caption": "Quantization is why local AI runs on everyday hardware today.",
+      "narration": "Without quantization, running strong open-weight models at home would be impossible. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

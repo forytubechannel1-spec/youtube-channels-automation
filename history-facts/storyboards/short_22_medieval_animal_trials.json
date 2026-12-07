@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "BIZARRE LAW",
+      "caption": "In medieval Europe, animals could be sued and given real defense lawyers.",
+      "narration": "Believe it or not, between the 13th and 18th centuries, European courts regularly put animals on trial.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "THE DEFENDANTS",
+      "caption": "Pigs, cows, and even swarms of beetles were summoned to court.",
+      "narration": "Farm pigs accused of hurting people, or rats and weevils destroying crops, received official court summonses.",
+      "image": ""
+    },
+    {
+      "header": "REAL LAWYERS",
+      "caption": "A famous lawyer once defended rats by arguing the roads were too dangerous.",
+      "narration": "In 1522, French lawyer Bartholomew Chassen\u00e9e defended local rats by arguing they couldn't attend court safely because of cats along the roads.",
+      "image": ""
+    },
+    {
+      "header": "STRANGE JUSTICE",
+      "caption": "Courts treated animal trials with total legal seriousness.",
+      "narration": "Judges demanded strict legal procedure even for pests. Subscribe to The Fact Ledger for more weird history.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

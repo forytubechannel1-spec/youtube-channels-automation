@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "GOLDFISH AI",
+      "caption": "Most AI chats forget everything about you the moment you open a new tab.",
+      "narration": "Right now, most AI tools have amnesia\u2014every new chat starts from scratch.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "THREE MEMORIES",
+      "caption": "Next-gen agents use working, episodic, and long-term memory.",
+      "narration": "Modern AI agents are adding three layers: short-term context, episodic logs of past tasks, and long-term user preferences.",
+      "image": ""
+    },
+    {
+      "header": "WHY IT CLICKS",
+      "caption": "An AI that remembers your style saves you from repeating prompts.",
+      "narration": "When an agent remembers your tone, file paths, and schedule, it stops feeling like a tool and starts acting like a teammate.",
+      "image": ""
+    },
+    {
+      "header": "CONTROL MATTERS",
+      "caption": "The best systems let you view, edit, and delete what they remember.",
+      "narration": "With transparent memory controls, personal AI is leveling up fast. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

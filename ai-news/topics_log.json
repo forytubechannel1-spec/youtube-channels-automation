@@ -58,5 +58,35 @@
     "format": "short",
     "topic": "Why Humanoid Robots Suddenly Got Smarter in 2026 #ai #robotics #shorts",
     "file": "short_20_ai_robotics_foundation.mp4"
+  },
+  {
+    "date": "2026-12-07",
+    "format": "short",
+    "topic": "How AI Turns Words Into Coordinates (Embeddings Explained) #ai #embeddings #shorts",
+    "file": "short_21_ai_embeddings_explained.mp4"
+  },
+  {
+    "date": "2026-12-07",
+    "format": "short",
+    "topic": "Why AI Doesn't Read Words\u2014It Reads Tokens #ai #llm #ainews #shorts",
+    "file": "short_22_tokens_explained.mp4"
+  },
+  {
+    "date": "2026-12-07",
+    "format": "short",
+    "topic": "The Clever Trick That Makes AI Answer 2x Faster #ai #speed #ainews #shorts",
+    "file": "short_23_ai_speculative_decoding.mp4"
+  },
+  {
+    "date": "2026-12-07",
+    "format": "short",
+    "topic": "How AI Learns Good Manners (RLHF Explained in 45s) #ai #rlhf #shorts",
+    "file": "short_24_rlhf_vs_rlaif.mp4"
+  },
+  {
+    "date": "2026-12-07",
+    "format": "short",
+    "topic": "Why Memory Is the Missing Piece for Personal AI Assistants #ai #aiagents #shorts",
+    "file": "short_25_ai_agents_memory.mp4"
   }
 ]

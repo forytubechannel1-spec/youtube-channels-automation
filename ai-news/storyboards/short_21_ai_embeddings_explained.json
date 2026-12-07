@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "WORD MATH",
+      "caption": "How does AI know 'king minus man plus woman' equals 'queen'?",
+      "narration": "How does an AI know that puppy and dog are close in meaning, even though they share zero letters?",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "EMBEDDINGS",
+      "caption": "Embeddings turn words and sentences into lists of numbers called vectors.",
+      "narration": "The secret is embeddings. AI converts words, images, and paragraphs into coordinates on a giant multi-dimensional map.",
+      "image": ""
+    },
+    {
+      "header": "MEANING MAP",
+      "caption": "Similar ideas sit close together\u2014different ideas sit far apart.",
+      "narration": "On that map, coffee and espresso sit right next to each other, while bicycle sits miles away.",
+      "image": ""
+    },
+    {
+      "header": "SEARCH MAGIC",
+      "caption": "That's how AI search finds answers by meaning, not exact words.",
+      "narration": "That math powers semantic search, recommendations, and RAG systems. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

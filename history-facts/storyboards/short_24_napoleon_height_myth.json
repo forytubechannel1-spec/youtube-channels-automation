@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "HEIGHT MYTH",
+      "caption": "Napoleon wasn't actually short\u2014he was average height for his time.",
+      "narration": "Everyone pictures Napoleon Bonaparte as tiny, yet at around five foot six, he was actually average\u2014or slightly above average\u2014for a Frenchman in 1800.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "FRENCH INCHES",
+      "caption": "His height was recorded as 5'2 in French inches\u2014which equals ~5'6 today.",
+      "narration": "French inches were longer than British inches. His autopsy read five-foot-two in French units, which translates to roughly five-foot-six.",
+      "image": ""
+    },
+    {
+      "header": "THE NICKNAME",
+      "caption": "His tall Imperial Guard made him look small by comparison.",
+      "narration": "He also surrounded himself with towering Imperial Guards, earning the affectionate nickname Le Petit Caporal.",
+      "image": ""
+    },
+    {
+      "header": "PROPAGANDA",
+      "caption": "British cartoonists turned the confusion into mocking propaganda.",
+      "narration": "British cartoonists ran with the joke, and the myth stuck for two centuries. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

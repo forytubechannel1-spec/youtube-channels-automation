@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "2X FASTER AI",
+      "caption": "How are AI labs making giant models type twice as fast without losing smarts?",
+      "narration": "Generating one word at a time from a giant AI model is slow\u2014so engineers invented speculative decoding.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "DRAFT & VERIFY",
+      "caption": "A tiny fast model guesses the next 5 words\u2014the big model checks them at once.",
+      "narration": "A tiny, super-fast draft model guesses the next five tokens, and the giant model verifies all five in a single pass.",
+      "image": ""
+    },
+    {
+      "header": "ZERO QUALITY LOSS",
+      "caption": "If the big model agrees, all 5 words appear instantly.",
+      "narration": "Whenever the big model agrees, you get five tokens for the price of one step\u2014with mathematically identical quality.",
+      "image": ""
+    },
+    {
+      "header": "SILENT SPEEDUP",
+      "caption": "You've probably already felt this speedup in modern chatbots.",
+      "narration": "It's one of the smartest speed tricks behind modern AI. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "RAW VS HELPFUL",
+      "caption": "A raw AI trained on the internet doesn't know how to be an assistant.",
+      "narration": "When an AI finishes pre-training on internet text, it's great at predicting words\u2014but terrible at following instructions.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "HUMAN FEEDBACK",
+      "caption": "Human trainers rank two answers and reward the safer, clearer one.",
+      "narration": "That's where RLHF comes in: Reinforcement Learning from Human Feedback. Trainers compare two AI replies and pick the better one.",
+      "image": ""
+    },
+    {
+      "header": "REWARD MODEL",
+      "caption": "A reward model learns human preferences and guides thousands of updates.",
+      "narration": "A reward model learns those preferences and trains the AI to be helpful, clear, and honest.",
+      "image": ""
+    },
+    {
+      "header": "THE TRANSFORMATION",
+      "caption": "RLHF is what turned raw predictors into ChatGPT and Gemini.",
+      "narration": "It's the bridge between autocomplete and a real assistant. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

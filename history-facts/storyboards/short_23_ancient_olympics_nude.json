@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "OLYMPIC FACT",
+      "caption": "Ancient Greek Olympians didn't wear jerseys\u2014they competed completely naked.",
+      "narration": "At the first ancient Olympic Games in 776 BC, athletes wore loincloths\u2014until one runner's slipped off mid-race.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "THE ORIGIN",
+      "caption": "The word 'gymnasium' comes from 'gymnos,' meaning naked.",
+      "narration": "Soon after, competing nude became standard\u2014and that's why the word gymnasium comes from the Greek word gymnos, meaning naked.",
+      "image": ""
+    },
+    {
+      "header": "FAIR PLAY",
+      "caption": "No clothes meant no hidden weapons and equal footing for every athlete.",
+      "narration": "Historians say it also prevented anyone from hiding weapons or disguising their identity, while celebrating athletic form.",
+      "image": ""
+    },
+    {
+      "header": "ONLY AT FIRST",
+      "caption": "Modern Olympics brought clothes back in 1896.",
+      "narration": "When the modern Olympics launched in 1896, uniforms returned\u2014thankfully for TV viewers. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

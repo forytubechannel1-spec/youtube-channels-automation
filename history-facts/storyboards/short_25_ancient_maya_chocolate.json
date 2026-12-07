@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "SWEET MONEY",
+      "caption": "For centuries in Mesoamerica, chocolate literally grew on trees as cash.",
+      "narration": "Long before chocolate bars existed, cacao beans were so valuable in ancient Mesoamerica that people used them as money.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "PRICE LIST",
+      "caption": "Aztec records show 100 cacao beans could buy a turkey or daily wages.",
+      "narration": "Historical records show you could buy a fresh avocado for three cacao beans, or a whole turkey for one hundred.",
+      "image": ""
+    },
+    {
+      "header": "COUNTERFEITS",
+      "caption": "People even made fake cacao beans out of clay and wax.",
+      "narration": "Cacao was so trusted as currency that counterfeiters hollowed out bean shells and stuffed them with mud or wax.",
+      "image": ""
+    },
+    {
+      "header": "ROYAL DRINK",
+      "caption": "Rulers drank it bitter and spiced\u2014not sweet.",
+      "narration": "Back then it was served bitter, frothy, and spiced with chili\u2014not sugar. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "IMPOSSIBLE KNOT",
+      "caption": "An ancient prophecy said whoever untied the Gordian Knot would rule Asia.",
+      "narration": "In 333 BC, Alexander the Great reached a city with a legendary wagon tied by an impossible knot\u2014the Gordian Knot.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "THE PROPHECY",
+      "caption": "For centuries, kings and scholars tried\u2014and failed\u2014to find the ends.",
+      "narration": "Prophecy promised that whoever untied it would conquer all of Asia, yet no one could even find where the rope began or ended.",
+      "image": ""
+    },
+    {
+      "header": "THE SHORTCUT",
+      "caption": "Alexander studied it for a moment, drew his sword, and sliced it in half.",
+      "narration": "Legend says Alexander stared at the tangled rope, drew his sword, and sliced it clean through\u2014or pulled out the central pin.",
+      "image": ""
+    },
+    {
+      "header": "THE LESSON",
+      "caption": "Sometimes winning means changing how you look at the problem.",
+      "narration": "He didn't follow the rules of the puzzle\u2014and went on to build a massive empire. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

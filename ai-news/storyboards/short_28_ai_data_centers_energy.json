@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "POWER HUNGRY",
+      "caption": "Why are tech giants signing giant power deals just to run AI?",
+      "narration": "Training and running frontier AI models takes so much electricity that tech companies are locking in entire power plants.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "GPU CLUSTERS",
+      "caption": "Tens of thousands of GPUs running 24/7 generate massive heat.",
+      "narration": "A single large AI data center packs tens of thousands of specialized chips running nonstop\u2014requiring megawatts of power and liquid cooling.",
+      "image": ""
+    },
+    {
+      "header": "CLEAN BASELOAD",
+      "caption": "Nuclear, geothermal, and solar-plus-battery deals are surging.",
+      "narration": "Because AI clusters run day and night, tech firms are investing heavily in nuclear restarts, geothermal, and battery-backed renewables.",
+      "image": ""
+    },
+    {
+      "header": "EFFICIENCY RACE",
+      "caption": "Smaller, faster chips and models are cutting energy per query too.",
+      "narration": "At the same time, smarter chips and quantization are slashing energy per answer. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

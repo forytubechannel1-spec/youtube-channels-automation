@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "ANCIENT HYGIENE",
+      "caption": "Ancient Egyptians invented breath-freshening toothpaste 5,000 years ago.",
+      "narration": "Long before modern mint tubes, ancient Egyptians were mixing their own toothpowder from crushed minerals and herbs.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "THE RECIPE",
+      "caption": "A surviving papyrus lists rock salt, dried iris flowers, mint, and pepper.",
+      "narration": "A fourth-century papyrus describes a recipe using rock salt, mint, dried iris flowers, and grains of pepper.",
+      "image": ""
+    },
+    {
+      "header": "THE DOWNSIDE",
+      "caption": "Sand in their bread and harsh powders wore down tooth enamel.",
+      "narration": "While it freshened breath, stone-ground flour left grit in bread that\u2014mixed with abrasive salt\u2014wore down teeth fast.",
+      "image": ""
+    },
+    {
+      "header": "MODERN STUDY",
+      "caption": "Dentists who recreated the formula said it actually cleaned surprisingly well.",
+      "narration": "Modern dentists who tested the ancient formula noted it cleaned teeth effectively\u2014even if it stung a bit. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

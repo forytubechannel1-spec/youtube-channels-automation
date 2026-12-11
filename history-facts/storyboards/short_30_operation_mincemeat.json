@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "GENIUS DECEPTION",
+      "caption": "In 1943, the Allies fooled the Axis using a fictional British officer.",
+      "narration": "In 1943, British intelligence pulled off one of the boldest deceptions in military history\u2014called Operation Mincemeat.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "THE BRIEFCASE",
+      "caption": "They planted fake invasion plans on a body washed ashore in Spain.",
+      "narration": "They created a complete fake identity\u2014Major William Martin\u2014complete with love letters, theater stubs, and a chained briefcase.",
+      "image": ""
+    },
+    {
+      "header": "THE BAIT",
+      "caption": "German spies copied the fake letters saying Allies would invade Greece.",
+      "narration": "When the body washed ashore in Spain, Axis agents photographed the secret letters claiming Allies would skip Sicily and hit Greece.",
+      "image": ""
+    },
+    {
+      "header": "THE PAYOFF",
+      "caption": "Axis forces shifted troops away from Sicily right before the real landing.",
+      "narration": "Axis commanders moved troops away from Sicily\u2014saving thousands of Allied lives when the real invasion began. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

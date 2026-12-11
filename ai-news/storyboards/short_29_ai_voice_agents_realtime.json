@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "ZERO LAG",
+      "caption": "How do new voice AIs interrupt and reply in under 300 milliseconds?",
+      "narration": "Old voice assistants made you wait two full seconds after speaking\u2014so what changed?",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "OLD PIPELINE",
+      "caption": "Old assistants chained speech-to-text, an LLM, and text-to-speech.",
+      "narration": "Previously, your voice had to be transcribed to text, processed by a language model, and then converted back to audio\u2014three separate delays.",
+      "image": ""
+    },
+    {
+      "header": "NATIVE AUDIO",
+      "caption": "New streaming models listen and speak audio tokens directly.",
+      "narration": "Native audio models skip text in the middle. They stream audio in and audio out continuously, picking up tone and interruptions naturally.",
+      "image": ""
+    },
+    {
+      "header": "EVERYDAY USE",
+      "caption": "Customer support, language tutors, and hands-free assistants are transforming.",
+      "narration": "That sub-second speed makes voice AI feel like a real conversation. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

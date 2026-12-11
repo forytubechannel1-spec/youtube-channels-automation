@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "HIDDEN DIAL",
+      "caption": "There's a single AI setting that controls creativity vs accuracy.",
+      "narration": "If you've ever used an AI playground or API, you've seen a slider called temperature\u2014usually between zero and two.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "PROBABILITY",
+      "caption": "AI predicts a probability list for the next word\u2014not just one answer.",
+      "narration": "At every word, an AI calculates probabilities for thousands of possible next tokens.",
+      "image": ""
+    },
+    {
+      "header": "LOW VS HIGH",
+      "caption": "Temperature 0 picks the safest word; higher values take wilder risks.",
+      "narration": "At temperature zero, it almost always picks the top, safest choice\u2014great for coding and facts. Turn it up, and it samples surprising words for brainstorming.",
+      "image": ""
+    },
+    {
+      "header": "PRO TIP",
+      "caption": "Use low temperature for code and data, medium for writing.",
+      "narration": "Tune temperature to match your task instead of leaving it on default. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

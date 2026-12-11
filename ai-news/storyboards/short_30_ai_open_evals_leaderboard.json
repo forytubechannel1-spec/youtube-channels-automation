@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "BLIND TASTE TEST",
+      "caption": "How do researchers figure out which AI model is actually the best?",
+      "narration": "With new AI models launching every week, marketing charts can get confusing\u2014so researchers use blind head-to-head battles.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "HOW IT WORKS",
+      "caption": "You type one prompt, get two anonymous answers, and vote.",
+      "narration": "In blind arenas, you type one prompt and see two replies side by side from mystery models\u2014then vote on which one is better.",
+      "image": ""
+    },
+    {
+      "header": "ELO RATINGS",
+      "caption": "Just like chess, winning against tough models boosts a model's Elo score.",
+      "narration": "Only after you vote are the model names revealed, updating a chess-style Elo rating across hundreds of thousands of real prompts.",
+      "image": ""
+    },
+    {
+      "header": "HONEST SIGNAL",
+      "caption": "Real human preference beats cherry-picked demos every time.",
+      "narration": "Blind testing keeps everyone honest about what actually works. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

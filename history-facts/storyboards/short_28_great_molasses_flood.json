@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "STICKY DISASTER",
+      "caption": "In 1919, a 25-foot wave of molasses tore through downtown Boston.",
+      "narration": "It sounds like a cartoon, yet on January 15, 1919, a giant steel tank in Boston burst\u2014releasing over two million gallons of molasses.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "35 MPH WAVE",
+      "caption": "The dark syrupy wave rushed at 35 miles per hour, crushing buildings.",
+      "narration": "Moving at thirty-five miles per hour, the heavy wave snapped steel elevated-train pillars and swept houses off their foundations.",
+      "image": ""
+    },
+    {
+      "header": "WHY IT HAPPENED",
+      "caption": "The tank was poorly built and warmed up on an unseasonably mild day.",
+      "narration": "Investigators later found the tank was rushed during World War One with steel too thin to hold the fermenting syrup.",
+      "image": ""
+    },
+    {
+      "header": "LINGERING SCENT",
+      "caption": "Locals claimed you could still smell molasses on hot summer days for decades.",
+      "narration": "Cleanup took weeks using seawater\u2014and locals said the streets smelled sweet on hot days for decades. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

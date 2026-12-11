@@ -48,18 +48,28 @@ def format_ass_time(seconds: float) -> str:
 
 
 async def synth_segment_with_words(text: str, voice: str, out_mp3: Path) -> tuple[float, list[dict]]:
-    """Synthesize speech and capture WordBoundary timings from edge-tts."""
-    communicate = edge_tts.Communicate(text, voice)
+    """Synthesize speech and capture WordBoundary timings from edge-tts (with retries)."""
     words: list[dict] = []
     audio_chunks: list[bytes] = []
 
-    async for chunk in communicate.stream():
-        if chunk["type"] == "audio":
-            audio_chunks.append(chunk["data"])
-        elif chunk["type"] == "WordBoundary":
-            start = chunk["offset"] / 10_000_000.0
-            dur = chunk["duration"] / 10_000_000.0
-            words.append({"text": chunk["text"], "start": start, "end": start + dur})
+    for attempt in range(3):
+        try:
+            words = []
+            audio_chunks = []
+            communicate = edge_tts.Communicate(text, voice)
+            async for chunk in communicate.stream():
+                if chunk["type"] == "audio":
+                    audio_chunks.append(chunk["data"])
+                elif chunk["type"] == "WordBoundary":
+                    start = chunk["offset"] / 10_000_000.0
+                    dur = chunk["duration"] / 10_000_000.0
+                    words.append({"text": chunk["text"], "start": start, "end": start + dur})
+            break
+        except Exception as exc:
+            if attempt == 2:
+                raise
+            print(f"TTS retry {attempt+1}/2 after error: {exc}", flush=True)
+            await asyncio.sleep(2 * (attempt + 1))
 
     out_mp3.write_bytes(b"".join(audio_chunks))
 

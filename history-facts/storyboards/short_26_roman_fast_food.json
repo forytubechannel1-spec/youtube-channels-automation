@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "ANCIENT FAST FOOD",
+      "caption": "Ancient Romans didn't cook at home\u2014they ate at street-food counters.",
+      "narration": "If you walked through ancient Pompeii, you wouldn't just find temples and villas\u2014you'd find fast food on almost every corner.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "THERMOPOLIA",
+      "caption": "Called 'thermopolia,' they had clay jars built right into stone counters.",
+      "narration": "Called thermopolia, these bustling shops had large clay pots sunk into marble counters to keep hot stews and spiced wine ready to serve.",
+      "image": ""
+    },
+    {
+      "header": "NO KITCHENS",
+      "caption": "Most working-class Roman apartments didn't even have kitchens.",
+      "narration": "Most city apartments had no kitchens at all, so grabbing hot lentils, salted fish, or roasted duck on the street was daily life.",
+      "image": ""
+    },
+    {
+      "header": "FROZEN IN TIME",
+      "caption": "Archaeologists even found painted menus and leftovers in Pompeii.",
+      "narration": "In Pompeii, volcanic ash preserved painted counter menus and actual food scraps inside the jars. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

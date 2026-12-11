@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "ANCIENT ALARM",
+      "caption": "Over 2,400 years ago, the philosopher Plato built a water-powered alarm clock.",
+      "narration": "Before smartphones or mechanical bells, the Greek philosopher Plato had a clever way to wake his students on time.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "WATER PRESSURE",
+      "caption": "Water dripped slowly from a top vessel into a sealed lower chamber.",
+      "narration": "Water dripped steadily through the night from an upper jar into a lower sealed container.",
+      "image": ""
+    },
+    {
+      "header": "THE WHISTLE",
+      "caption": "When the water filled up, trapped air blasted through a whistle.",
+      "narration": "Once the water hit a certain level at dawn, it forced trapped air out through a small whistle\u2014making a loud whistling sound.",
+      "image": ""
+    },
+    {
+      "header": "EARLY RISER",
+      "caption": "Engineers still admire its simple physics today.",
+      "narration": "It was essentially a kettle-whistle alarm powered only by gravity and water. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

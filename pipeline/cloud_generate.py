@@ -148,22 +148,48 @@ def fetch_ai_news_context() -> list[str]:
     return stories
 
 
+def list_gemini_models(api_key: str) -> list[str]:
+    """Return available Gemini model names that support generateContent, preferring flash models."""
+    data = fetch_json(f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}")
+    if not data:
+        return ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-flash-latest"]
+    candidates = []
+    for m in data.get("models", []):
+        if "generateContent" in m.get("supportedGenerationMethods", []):
+            name = m.get("name", "").replace("models/", "")
+            if "gemini" in name and "embedding" not in name:
+                candidates.append(name)
+    # Prefer flash models first, then anything else
+    flash = [c for c in candidates if "flash" in c and "lite" not in c]
+    other = [c for c in candidates if c not in flash]
+    return (flash + other) or ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-flash-latest"]
+
+
 def call_gemini(api_key: str, prompt: str) -> dict:
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json"},
     }
-    req = urllib.request.Request(
-        url,
-        data=json.dumps(payload).encode("utf-8"),
-        headers={"Content-Type": "application/json"},
-        method="POST",
-    )
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
-    text = data["candidates"][0]["content"]["parts"][0]["text"]
-    return json.loads(text)
+    models = list_gemini_models(api_key)
+    last_err: Exception | None = None
+    for model in models[:5]:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+        req = urllib.request.Request(
+            url,
+            data=json.dumps(payload).encode("utf-8"),
+            headers={"Content-Type": "application/json"},
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            print(f"Using Gemini model: {model}", flush=True)
+            text = data["candidates"][0]["content"]["parts"][0]["text"]
+            return json.loads(text)
+        except Exception as exc:
+            print(f"Model {model} failed ({exc}), trying next...", flush=True)
+            last_err = exc
+    raise RuntimeError(f"All Gemini models failed: {last_err}")
 
 
 async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -> int:

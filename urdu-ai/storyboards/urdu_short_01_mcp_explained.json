@@ -1,0 +1,35 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "AI KA USB-C",
+      "caption": "Aaj kal har koi MCP ki baat kar raha hai—aakhir yeh hai kya?",
+      "narration": "آج کل ٹیک کی دنیا میں ہر کوئی ایم سی پی یعنی ماڈل کانٹیکسٹ پروٹوکول کی بات کر رہا ہے۔",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-ai\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "PURANA MASLA",
+      "caption": "Pehle har AI app ko har tool se jorne ke liye alag code likhna parta tha.",
+      "narration": "پہلے کسی بھی اے آئی ماڈل کو آپ کے گوگل ڈرائیو، گٹ ہب یا ڈیٹا بیس سے جوڑنے کے لیے الگ الگ کسٹم کوڈ لکھنا پڑتا تھا۔",
+      "image": ""
+    },
+    {
+      "header": "MCP KA HAL",
+      "caption": "MCP bilkul USB-C ki tarah ek universal plug hai har AI agent ke liye.",
+      "narration": "ایم سی پی بالکل یو ایس بی سی کی طرح ایک یونیورسل پلگ ہے۔ ایک بار سرور بنائیں اور ہر اے آئی ایجنٹ اسے آسانی سے استعمال کر سکتا ہے۔",
+      "image": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "AI ki har nayi update ke liye like, comment aur subscribe zaroor karein!",
+      "narration": "اے آئی کی ہر نئی اپڈیٹ آسان اردو میں جاننے کے لیے ویڈیو کو لائک، کمنٹ اور سبسکرائب ضرور کریں۔",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-ai\\assets\\channel_banner.jpg"
+    }
+  ]
+}

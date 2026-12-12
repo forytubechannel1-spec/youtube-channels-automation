@@ -1,0 +1,35 @@
+{
+  "channel_title": "Anjani Tareekh",
+  "voice": "ur-PK-AsadNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "WAQT KA JADU",
+      "caption": "Cleopatra Pyramids se zyada iPhone ke zamane ke qareeb thi!",
+      "narration": "کیا آپ جانتے ہیں کہ ملکہ قلوپطرہ، اہرامِ مصر کے بننے سے زیادہ آئی فون کی ایجاد کے قریب تھی؟",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-history\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "GREAT PYRAMID",
+      "caption": "Great Pyramid of Giza taqreeban 2560 BC mein bana tha.",
+      "narration": "اہرامِ مصر تقریباً دو ہزار پانچ سو ساٹھ قبل مسیح میں تعمیر ہوئے تھے، یعنی آج سے ساڑھے چار ہزار سال پہلے۔",
+      "image": ""
+    },
+    {
+      "header": "CLEOPATRA",
+      "caption": "Cleopatra 30 BC mein hukumat karti thi—2,500 saal baad!",
+      "narration": "جبکہ قلوپطرہ نے تیس قبل مسیح میں حکومت کی، یعنی اہرام بننے کے تقریباً ڈھائی ہزار سال بعد۔",
+      "image": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "iPhone aur Cleopatra mein sirf 2,037 saal ka farq tha! Like & subscribe karein.",
+      "narration": "اور قلوپطرہ سے پہلے آئی فون تک صرف دو ہزار سینتیس سال کا فرق ہے۔ مزید معلومات کے لیے لائک، کمنٹ اور سبسکرائب کریں۔",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-history\\assets\\channel_banner.jpg"
+    }
+  ]
+}

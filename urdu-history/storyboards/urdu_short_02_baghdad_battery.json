@@ -1,0 +1,35 @@
+{
+  "channel_title": "Anjani Tareekh",
+  "voice": "ur-PK-AsadNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "QADEEM TECH",
+      "caption": "1936 mein Baghdad ke qareeb 2,000 saal purani mitti ki handi mili.",
+      "narration": "انیس سو چھتیس میں بغداد کے قریب مزدوروں کو دو ہزار سال پرانی مitti کی ایک عجیب ہانڈی ملی۔",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-history\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "HAIRAAN KUN TEST",
+      "caption": "Is mein tanbay ka cylinder aur lohe ki rod thi—jo sirke se 1 volt bijli banati hai.",
+      "narration": "اس کے اندر تانبے کا سلنڈر اور لوہے کی سلاخ تھی۔ سائنسدانوں نے جب اس میں سرکہ ڈالا تو اس نے تقریباً ایک وولٹ بجلی پیدا کی۔",
+      "image": ""
+    },
+    {
+      "header": "ASAL RAAZ",
+      "caption": "Kuch mahireen kehte hain yeh zewarat par sona charhane ke kaam aati thi.",
+      "narration": "کچھ ماہرین کا ماننا ہے کہ یہ زیورات پر سونا چڑھانے کے کام آتی تھی، جبکہ کچھ اسے محض تحریریں محفوظ رکھنے کا برتن کہتے ہیں۔",
+      "image": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "Aap kya samajhte hain? Like, comment aur subscribe zaroor karein!",
+      "narration": "آپ کے خیال میں یہ واقعی بیٹری تھی؟ ویڈیو کو لائک، کمنٹ اور سبسکرائب ضرور کریں۔",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-history\\assets\\channel_banner.jpg"
+    }
+  ]
+}

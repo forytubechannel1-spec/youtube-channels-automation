@@ -1,0 +1,35 @@
+{
+  "channel_title": "Anjani Tareekh",
+  "voice": "ur-PK-AsadNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "SPARTA KA QANOON",
+      "caption": "Qadeem Sparta mein har kisi ki qabar par naam nahi likha jata tha.",
+      "narration": "قدیم اسپارٹا میں عام لوگوں، حتیٰ کہ بادشاہوں کی قبروں پر بھی نام نہیں لکھا جاتا تھا۔",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-history\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "SIRF DO LOG",
+      "caption": "Sirf jang mein shaheed sipahi aur bacha paida karte waqt wafat pane wali maa.",
+      "narration": "اسپارٹا کے قانون کے مطابق صرف دو لوگوں کی قبر پر نام لکھنے کی اجازت تھی: جنگ میں مرنے والا سپاہی، اور بچے کی پیدائش کے دوران وفات پانے والی ماں۔",
+      "image": ""
+    },
+    {
+      "header": "IS KI WAJAH",
+      "caption": "Sparta dono ko shehar ke liye sab se bari qurbani samajhta tha.",
+      "narration": "کیونکہ اسپارٹا دونوں کو شہر کے دفاع کے لیے سب سے بڑی قربانی سمجھتا تھا۔",
+      "image": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "Video ko like, comment aur Anjani Tareekh ko subscribe zaroor karein!",
+      "narration": "آپ کو یہ تاریخی حقیقت کیسی لگی؟ ویڈیو کو لائک، کمنٹ اور انجانی تاریخ کو سبسکرائب ضرور کریں۔",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-history\\assets\\channel_banner.jpg"
+    }
+  ]
+}

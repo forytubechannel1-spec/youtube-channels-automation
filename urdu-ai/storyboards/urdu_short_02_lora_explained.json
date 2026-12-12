@@ -1,0 +1,35 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "APNA AI MODEL",
+      "caption": "Bina supercomputer ke giant AI model ko customize kaise karein?",
+      "narration": "بڑے اے آئی ماڈل کو شروع سے ٹرین کرنے میں کروڑوں لگتے ہیں، تو پھر لوگ اپنے لیپ ٹاپ پر انہیں کسٹمائز کیسے کر لیتے ہیں؟",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-ai\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "LORA KA RAAZ",
+      "caption": "LoRA asal model ko freeze kar ke sirf chote adapter layers train karta hai.",
+      "narration": "اس کا راز ہے لورا یعنی لو رینک ایڈاپٹیشن۔ یہ پورے ماڈل کو چھیڑنے کے بجائے اسے فریز کر کے صرف چھوٹے ایڈاپٹر ٹرین کرتا ہے۔",
+      "image": ""
+    },
+    {
+      "header": "CHOTA SIZE",
+      "caption": "Yeh adapters aksar 100 MB se bhi kam hote hain aur seconds mein swap ho jate hain.",
+      "narration": "یہ ایڈاپٹرز اکثر سو ایم بی سے بھی کم ہوتے ہیں اور آپ کوڈنگ، آرٹ یا اردو کے لیے الگ الگ ایڈاپٹر پلگ کر سکتے ہیں۔",
+      "image": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "Kya aap apna AI model banana chahenge? Like, comment aur subscribe karein!",
+      "narration": "کیا آپ بھی اپنا اے آئی ماڈل بنانا چاہیں گے؟ کمنٹ میں بتائیں اور چینل کو سبسکرائب ضرور کریں۔",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-ai\\assets\\channel_banner.jpg"
+    }
+  ]
+}

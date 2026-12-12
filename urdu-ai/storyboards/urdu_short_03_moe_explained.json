@@ -1,0 +1,35 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "SMART AI",
+      "caption": "Top AI models har lafz par apna poora dimagh kyun nahi chalate?",
+      "narration": "جب آپ کسی بڑے اے آئی ماڈل سے سوال پوچھتے ہیں تو وہ ہر لفظ پر اپنا پورا نیورل نیٹ ورک استعمال نہیں کرتا۔",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-ai\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "EXPERTS TEAM",
+      "caption": "MoE mein ek model ko kayi chote specialist hisson mein baant diya jata hai.",
+      "narration": "مکسچر آف ایکسپرٹس میں ایک بڑے ماڈل کو کئی چھوٹے ماہر حصوں میں تقسیم کر دیا جاتا ہے، جیسے کوڈنگ، میتھ یا زبان کا ماہر۔",
+      "image": ""
+    },
+    {
+      "header": "ROUTER KA KAAM",
+      "caption": "Ek router har sawal ke liye sirf 2 ya 4 best experts ko active karta hai.",
+      "narration": "ایک اسمارٹ راؤٹر سوال دیکھ کر صرف دو یا چار متعلقہ ایکسپرٹس کو جگاتا ہے اور باقی کو آرام کرنے دیتا ہے۔",
+      "image": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "Is se speed tez aur kharcha kam hota hai! Like, comment & subscribe karein.",
+      "narration": "اسی وجہ سے بڑے ماڈلز تیز اور سستے چلتے ہیں۔ مزید ویڈیوز کے لیے لائک، کمنٹ اور سبسکرائب کریں۔",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-ai\\assets\\channel_banner.jpg"
+    }
+  ]
+}

@@ -59,6 +59,15 @@ CHANNEL_CONFIG = {
         "default_tags": ["ai urdu", "ai news urdu", "artificial intelligence urdu", "tech urdu", "shorts"],
         "language": "Urdu",
     },
+    "multiverse": {
+        "channel_title": "E0 to 616 & Beyond",
+        "voice": "en-US-AndrewNeural",
+        "accent_rgb": [244, 63, 94],
+        "niche": "Marvel MCU (Avengers: Doomsday, Earth-616), DCU (Earth-0), comic book lore, Easter eggs, and pop culture breakdowns",
+        "banner": "multiverse/assets/channel_banner.jpg",
+        "default_tags": ["mcu", "avengers doomsday", "dcu", "marvel", "dc", "easter eggs", "shorts"],
+        "language": "English",
+    },
 }
 
 
@@ -249,6 +258,9 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
     if channel_key in ("history-facts", "urdu-history"):
         live_context = fetch_history_context()
         context_label = "Real historical events from Wikipedia On This Day (use or inspire from these where interesting)"
+    elif channel_key == "multiverse":
+        live_context = []
+        context_label = "Focus on Avengers: Doomsday, Doctor Doom, Secret Wars, DCU Superman/Gods and Monsters, and comic-book Easter eggs"
     else:
         live_context = fetch_ai_news_context()
         context_label = "Recent trending AI & tech headlines from Hacker News (use or inspire from these where interesting)"
@@ -266,7 +278,11 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
     winning_formula = (
         "PROVEN VIRAL FORMULA: Use 'The Only People...', 'Lost Ancient Tech', or 'Bizarre Ancient Laws/Mysteries' hooks."
         if channel_key in ("history-facts", "urdu-history")
-        else "PROVEN VIRAL FORMULA: Explain a hot AI buzzword in 45 seconds using one instant everyday analogy (e.g. 'USB-C for AI')."
+        else (
+            "PROVEN VIRAL FORMULA: Use '5 Things You Missed...', 'The Secret Comic Truth Behind...', or 'Why [Character] Changes Everything in Avengers: Doomsday/DCU' hooks."
+            if channel_key == "multiverse"
+            else "PROVEN VIRAL FORMULA: Explain a hot AI buzzword in 45 seconds using one instant everyday analogy (e.g. 'USB-C for AI')."
+        )
     )
 
     is_urdu = cfg.get("language") == "Urdu"
@@ -383,7 +399,7 @@ async def main() -> None:
 
     uploaded_log = json.loads(LOG_PATH.read_text(encoding="utf-8")) if LOG_PATH.exists() else {}
 
-    for channel_key in ["history-facts", "ai-news", "urdu-history", "urdu-ai"]:
+    for channel_key in ["history-facts", "ai-news", "urdu-history", "urdu-ai", "multiverse"]:
         vid_dir = BASE_DIR / channel_key / "videos"
         all_mp4s = list(vid_dir.glob("*.mp4"))
         unuploaded = [p for p in all_mp4s if f"{channel_key}/{p.name}" not in uploaded_log]

@@ -30,6 +30,7 @@ CATEGORY_IDS = {
     "ai-news": "28",        # Science & Technology
     "urdu-history": "27",   # Education
     "urdu-ai": "28",        # Science & Technology
+    "multiverse": "24",     # Entertainment
 }
 
 CLIENT_SECRETS_MAP = {
@@ -37,6 +38,7 @@ CLIENT_SECRETS_MAP = {
     "ai-news": PIPELINE_DIR / "client_secret.json",
     "urdu-history": PIPELINE_DIR / "client_secret_urdu.json",
     "urdu-ai": PIPELINE_DIR / "client_secret_urdu.json",
+    "multiverse": PIPELINE_DIR / "client_secret_multiverse.json",
 }
 
 

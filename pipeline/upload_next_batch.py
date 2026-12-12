@@ -76,6 +76,7 @@ def send_email_notification(uploaded_items: list[dict[str, str]]) -> None:
         "- Neural Brief: https://studio.youtube.com/channel/UCyU7EhR7GgUgMKYyyT1gaOQ/videos/short",
         "- Anjani Tareekh: https://studio.youtube.com/channel/UCS3WkN8BHRBXhE0pbqB7uVQ/videos/short",
         "- AI Urdu Brief: https://studio.youtube.com/channel/UC-RPcc4QTAs54Usfd9x0ktA/videos/short",
+        "- E0 to 616 & Beyond: https://studio.youtube.com/channel/UCz2dMXOfN2AWU-cVx1vkkkw/videos/short",
         "",
         "— Your YouTube Automation Pipeline",
     ])
@@ -104,7 +105,7 @@ def main() -> None:
     uploaded_items: list[dict[str, str | None]] = []
     now_utc = dt.datetime.now(dt.timezone.utc)
 
-    for channel_key in ["history-facts", "ai-news", "urdu-history", "urdu-ai"]:
+    for channel_key in ["history-facts", "ai-news", "urdu-history", "urdu-ai", "multiverse"]:
         vid_dir = BASE_DIR / channel_key / "videos"
         if not vid_dir.exists():
             continue

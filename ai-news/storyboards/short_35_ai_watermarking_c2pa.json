@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "REAL OR AI?",
+      "caption": "As AI video gets hyper-realistic, how will we tell what's real?",
+      "narration": "AI images and videos are getting so realistic that human eyes can barely spot the difference anymore.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "C2PA CREDENTIALS",
+      "caption": "Cameras and AI tools are adding tamper-evident cryptographic metadata.",
+      "narration": "Instead of relying on visible watermarks that can be cropped out, major tech firms are adopting C2PA\u2014cryptographic Content Credentials.",
+      "image": ""
+    },
+    {
+      "header": "INVISIBLE SIGNALS",
+      "caption": "Audio and pixel watermarks like SynthID survive compression and screenshots.",
+      "narration": "Alongside metadata, invisible pixel and audio watermarks embed patterns that survive cropping, compression, and screenshots.",
+      "image": ""
+    },
+    {
+      "header": "DIGITAL TRUST",
+      "caption": "Provenance labels are becoming standard across YouTube and social apps.",
+      "narration": "Verifying where media came from is becoming essential online. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

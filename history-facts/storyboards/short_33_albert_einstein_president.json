@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "SURPRISE OFFER",
+      "caption": "In 1952, Albert Einstein was asked to become president of a country.",
+      "narration": "Most people know Albert Einstein as the greatest physicist of the 20th century\u2014but he was almost a head of state too.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "THE LETTER",
+      "caption": "Israel's prime minister offered him the presidency after Chaim Weizmann died.",
+      "narration": "In 1952, after Israel's first president passed away, Prime Minister David Ben-Gurion officially offered the role to Einstein.",
+      "image": ""
+    },
+    {
+      "header": "HIS REPLY",
+      "caption": "Einstein politely declined, saying he lacked the people skills for politics.",
+      "narration": "Deeply moved, Einstein politely said no\u2014explaining that he had spent his life dealing with equations, not politics and people.",
+      "image": ""
+    },
+    {
+      "header": "FAMOUS QUOTE",
+      "caption": "He joked that politics is for the moment, while equations are for eternity.",
+      "narration": "He once remarked that equations are for eternity\u2014sticking to physics instead. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "STATIC TO ART",
+      "caption": "How does an AI turn pure TV static into a photorealistic image?",
+      "narration": "When you type a prompt into an AI image generator, it doesn't paint from left to right\u2014it starts with pure random static.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "FORWARD NOISE",
+      "caption": "During training, AI watches millions of photos get blurred into noise.",
+      "narration": "During training, engineers take real photos and gradually add static until nothing is recognizable, teaching the model to reverse each step.",
+      "image": ""
+    },
+    {
+      "header": "DENOISING",
+      "caption": "At generation time, it removes noise in 20 to 50 guided steps.",
+      "narration": "When you enter a prompt, the model predicts and subtracts tiny amounts of noise over dozens of steps\u2014sculpting your image out of static.",
+      "image": ""
+    },
+    {
+      "header": "BEYOND IMAGES",
+      "caption": "The same math now powers AI video, 3D assets, and even protein design.",
+      "narration": "Diffusion now powers AI video, music, and medical protein design too. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

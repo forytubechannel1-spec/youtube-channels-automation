@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "HIDDEN RULES",
+      "caption": "Before you type 'hi,' every AI app already gave the model secret instructions.",
+      "narration": "When you open a coding assistant or customer support bot, you're never starting with a blank slate.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "SYSTEM PROMPT",
+      "caption": "Developers put a hidden 'system prompt' at the very top of the conversation.",
+      "narration": "At the very top of the context sits a hidden system prompt\u2014defining the AI's persona, formatting rules, and safety boundaries.",
+      "image": ""
+    },
+    {
+      "header": "HOW TO USE IT",
+      "caption": "Writing your own custom instructions gives you way better answers.",
+      "narration": "When you set Custom Instructions in ChatGPT or Gemini, you're writing your own system prompt so you don't repeat preferences.",
+      "image": ""
+    },
+    {
+      "header": "PRO HABIT",
+      "caption": "Specify audience, tone, and output format once\u2014save hours later.",
+      "narration": "Define your role, format, and rules once in a system prompt. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

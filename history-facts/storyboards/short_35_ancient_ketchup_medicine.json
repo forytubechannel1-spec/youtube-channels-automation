@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "MEDICAL SAUCE",
+      "caption": "In the 1830s, tomato ketchup was sold in pharmacies as medicine.",
+      "narration": "Next time you dip fries in ketchup, remember: in 1834, Americans bought it as a cure for an upset stomach.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "DR. BENNETT",
+      "caption": "A physician named John Cook Bennett claimed tomatoes cured indigestion.",
+      "narration": "Doctor John Cook Bennett published papers praising tomatoes\u2014and soon entrepreneurs turned tomato ketchup into concentrated medicinal pills.",
+      "image": ""
+    },
+    {
+      "header": "PILL WARS",
+      "caption": "Rival companies fought 'tomato pill wars' in newspapers.",
+      "narration": "Copycats flooded drugstores with fake 'extract of tomato' pills, sparking wild newspaper ads until the craze collapsed around 1850.",
+      "image": ""
+    },
+    {
+      "header": "CONDIMENT ERA",
+      "caption": "Decades later, Henry Heinz popularized the sweet tomato ketchup we know.",
+      "narration": "Only decades later did sweet, vinegar-rich ketchup become the burger staple we know today. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

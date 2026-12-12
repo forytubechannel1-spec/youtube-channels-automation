@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "UNREADABLE BOOK",
+      "caption": "There's a 600-year-old book that top codebreakers still can't translate.",
+      "narration": "Carbon-dated to the early 1400s, the Voynich Manuscript is filled with looping handwriting that no linguist or cryptographer has ever cracked.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "STRANGE ART",
+      "caption": "Its pages show bizarre plants, zodiac charts, and tiny bathing figures.",
+      "narration": "Alongside the unknown alphabet are detailed drawings of plants that don't exist on Earth, astronomical diagrams, and mysterious recipes.",
+      "image": ""
+    },
+    {
+      "header": "WW2 CODEBREAKERS",
+      "caption": "Even World War II codebreakers and modern AI couldn't decode it.",
+      "narration": "World War Two codebreakers, medieval scholars, and even modern AI models have all tried\u2014and failed\u2014to read a single page.",
+      "image": ""
+    },
+    {
+      "header": "STILL A MYSTERY",
+      "caption": "Whether it's a lost language, a cipher, or an elaborate hoax remains unknown.",
+      "narration": "Is it a lost language, an unbreakable cipher, or a medieval hoax? Nobody knows yet. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

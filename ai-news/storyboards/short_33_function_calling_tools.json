@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "TALKING TO DOING",
+      "caption": "An AI is just text\u2014so how does it check weather or edit your files?",
+      "narration": "A language model only outputs text\u2014so how on Earth does an AI agent search the web, run Python, or send an email?",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "JSON SCHEMAS",
+      "caption": "The AI outputs a structured JSON request naming a tool and arguments.",
+      "narration": "The secret is tool calling. Instead of answering you directly, the model outputs a tiny structured JSON command\u2014like get_weather city Tokyo.",
+      "image": ""
+    },
+    {
+      "header": "THE RUNNER",
+      "caption": "Your app runs that real function and feeds the result back to the AI.",
+      "narration": "The host app executes that real code safely, gets the live result, and passes it right back into the AI's context.",
+      "image": ""
+    },
+    {
+      "header": "AGENT SUPERPOWER",
+      "caption": "Looping tool calls is what turns a chatbot into an autonomous agent.",
+      "narration": "Repeating that loop is what makes modern AI agents work. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

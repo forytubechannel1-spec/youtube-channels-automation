@@ -1,0 +1,35 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "CHAT SPEED",
+      "caption": "Why doesn't an AI slow to a crawl on message #20 of a long chat?",
+      "narration": "Every time you send a new message in a long AI chat, why doesn't the model take ten times longer to reply?",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "KV CACHE",
+      "caption": "The secret is KV Caching\u2014saving past attention math in memory.",
+      "narration": "The trick is called KV Caching. When the AI reads your earlier messages, it saves its Key and Value attention matrices in GPU memory.",
+      "image": ""
+    },
+    {
+      "header": "NO RE-WORK",
+      "caption": "On the next word, it only computes the new token and reuses the cache.",
+      "narration": "So when it generates the next word, it only computes math for that one new token and reuses everything already cached.",
+      "image": ""
+    },
+    {
+      "header": "THE TRADEOFF",
+      "caption": "That's why long chats use lots of GPU memory\u2014and why prompt caching saves money.",
+      "narration": "That cache eats GPU memory fast, which is why APIs charge less for cached prompts. Subscribe to Neural Brief.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

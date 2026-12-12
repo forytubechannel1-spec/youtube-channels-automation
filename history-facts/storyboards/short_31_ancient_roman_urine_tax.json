@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "WEIRD TAX",
+      "caption": "Ancient Rome actually taxed urine\u2014and it was big business.",
+      "narration": "In ancient Rome, Emperor Vespasian introduced a tax on something nobody expected: urine collected from public latrines.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "WHY URINE?",
+      "caption": "Ammonia in aged urine was used to bleach wool and tan leather.",
+      "narration": "Roman fullers\u2014the dry cleaners of the ancient world\u2014needed ammonia from aged urine to wash tunics bright white and soften leather.",
+      "image": ""
+    },
+    {
+      "header": "MONEY DOESN'T SMELL",
+      "caption": "When his son complained, Vespasian held a coin to his nose.",
+      "narration": "Legend says his son Titus complained about the gross tax, so Vespasian held a gold coin to Titus's nose and said: money doesn't smell.",
+      "image": ""
+    },
+    {
+      "header": "THE LEGACY",
+      "caption": "Public urinals in France and Italy are still nicknamed after Vespasian.",
+      "narration": "Even today, public street urinals in parts of Europe are still named after him. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

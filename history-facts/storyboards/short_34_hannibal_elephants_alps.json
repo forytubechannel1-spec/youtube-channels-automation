@@ -1,0 +1,35 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "IMPOSSIBLE MARCH",
+      "caption": "In 218 BC, a general marched war elephants over the snowy Alps.",
+      "narration": "Rome thought the towering, freezing Alps made Italy impossible to invade from the north\u2014until Hannibal proved them wrong.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "THE ARMY",
+      "caption": "Hannibal led tens of thousands of soldiers, horses, and 37 elephants.",
+      "narration": "Carthaginian general Hannibal set out with tens of thousands of troops, cavalry, and thirty-seven African war elephants.",
+      "image": ""
+    },
+    {
+      "header": "FIRE & VINEGAR",
+      "caption": "When boulders blocked the trail, soldiers cracked rock with fire and vinegar.",
+      "narration": "Facing sheer ice, rockslides, and mountain ambushes, his engineers heated boulders with bonfires and poured sour wine to crack the path.",
+      "image": ""
+    },
+    {
+      "header": "SHOCKING ROME",
+      "caption": "Though half his army was lost, he stunned Rome on its own soil.",
+      "narration": "He lost nearly half his forces in the snow, yet stunned Rome with years of victories. Subscribe to The Fact Ledger.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

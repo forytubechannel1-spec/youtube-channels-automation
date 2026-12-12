@@ -118,5 +118,35 @@
     "format": "short",
     "topic": "How Blind Head-to-Head Battles Rank the Best AI Models #ai #ainews #shorts",
     "file": "short_30_ai_open_evals_leaderboard.mp4"
+  },
+  {
+    "date": "2026-12-12",
+    "format": "short",
+    "topic": "The Hidden Trick That Stops AI From Re-Reading Your Whole Chat #ai #llm #shorts",
+    "file": "short_31_kv_cache_explained.mp4"
+  },
+  {
+    "date": "2026-12-12",
+    "format": "short",
+    "topic": "How AI Image Generators Turn Random Static Into Art #ai #diffusion #shorts",
+    "file": "short_32_diffusion_models_explained.mp4"
+  },
+  {
+    "date": "2026-12-12",
+    "format": "short",
+    "topic": "How AI Actually Clicks Buttons and Runs Code (Tool Calling) #ai #aiagents #shorts",
+    "file": "short_33_function_calling_tools.mp4"
+  },
+  {
+    "date": "2026-12-12",
+    "format": "short",
+    "topic": "The Secret Instruction Every AI App Hides Before Your Chat #ai #prompting #shorts",
+    "file": "short_34_system_prompts_explained.mp4"
+  },
+  {
+    "date": "2026-12-12",
+    "format": "short",
+    "topic": "How Tech Companies Are Watermarking AI Videos & Photos (C2PA) #ai #deepfakes #shorts",
+    "file": "short_35_ai_watermarking_c2pa.mp4"
   }
 ]

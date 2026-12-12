@@ -1,0 +1,152 @@
+[
+  {
+    "date": "2026-12-04",
+    "format": "short",
+    "topic": "How RAG Stops AI From Making Things Up #ai #rag #ainews #shorts",
+    "file": "short_11_rag_explained.mp4"
+  },
+  {
+    "date": "2026-12-04",
+    "format": "short",
+    "topic": "How AI Voice Models Sound Human in Under 3 Seconds #ai #aivoice #shorts",
+    "file": "short_12_ai_voice_cloning.mp4"
+  },
+  {
+    "date": "2026-12-04",
+    "format": "short",
+    "topic": "Why Small AI Models Are Beating Giant Models at Specific Jobs #ai #slm #shorts",
+    "file": "short_13_small_language_models.mp4"
+  },
+  {
+    "date": "2026-12-04",
+    "format": "short",
+    "topic": "The Sneaky Security Flaw Inside AI Agents (Prompt Injection) #ai #cybersecurity #shorts",
+    "file": "short_14_prompt_injection.mp4"
+  },
+  {
+    "date": "2026-12-04",
+    "format": "short",
+    "topic": "Why AI Keeps Acing Tests\u2014Yet Still Makes Silly Mistakes #ai #ainews #shorts",
+    "file": "short_15_ai_benchmarks_saturation.mp4"
+  },
+  {
+    "date": "2026-12-07",
+    "format": "short",
+    "topic": "How LoRA Lets You Customize Giant AI Models on a Laptop #ai #lora #shorts",
+    "file": "short_16_lora_fine_tuning.mp4"
+  },
+  {
+    "date": "2026-12-07",
+    "format": "short",
+    "topic": "What 4-Bit Quantization Does to AI Models (Explained Simply) #ai #localai #shorts",
+    "file": "short_17_quantization_4bit.mp4"
+  },
+  {
+    "date": "2026-12-07",
+    "format": "short",
+    "topic": "Mixture of Experts (MoE): Why Top AI Models Don't Use Their Whole Brain #ai #moe #shorts",
+    "file": "short_18_mixture_of_experts.mp4"
+  },
+  {
+    "date": "2026-12-07",
+    "format": "short",
+    "topic": "3 Ways to Stop AI From Lying to You #ai #aitips #ainews #shorts",
+    "file": "short_19_ai_hallucination_citations.mp4"
+  },
+  {
+    "date": "2026-12-07",
+    "format": "short",
+    "topic": "Why Humanoid Robots Suddenly Got Smarter in 2026 #ai #robotics #shorts",
+    "file": "short_20_ai_robotics_foundation.mp4"
+  },
+  {
+    "date": "2026-12-07",
+    "format": "short",
+    "topic": "How AI Turns Words Into Coordinates (Embeddings Explained) #ai #embeddings #shorts",
+    "file": "short_21_ai_embeddings_explained.mp4"
+  },
+  {
+    "date": "2026-12-07",
+    "format": "short",
+    "topic": "Why AI Doesn't Read Words\u2014It Reads Tokens #ai #llm #ainews #shorts",
+    "file": "short_22_tokens_explained.mp4"
+  },
+  {
+    "date": "2026-12-07",
+    "format": "short",
+    "topic": "The Clever Trick That Makes AI Answer 2x Faster #ai #speed #ainews #shorts",
+    "file": "short_23_ai_speculative_decoding.mp4"
+  },
+  {
+    "date": "2026-12-07",
+    "format": "short",
+    "topic": "How AI Learns Good Manners (RLHF Explained in 45s) #ai #rlhf #shorts",
+    "file": "short_24_rlhf_vs_rlaif.mp4"
+  },
+  {
+    "date": "2026-12-07",
+    "format": "short",
+    "topic": "Why Memory Is the Missing Piece for Personal AI Assistants #ai #aiagents #shorts",
+    "file": "short_25_ai_agents_memory.mp4"
+  },
+  {
+    "date": "2026-12-11",
+    "format": "short",
+    "topic": "The 'Attention' Mechanism That Sparked the Entire AI Boom #ai #transformers #shorts",
+    "file": "short_26_transformer_attention.mp4"
+  },
+  {
+    "date": "2026-12-11",
+    "format": "short",
+    "topic": "What 'Temperature' Actually Does in AI Models #ai #prompting #shorts",
+    "file": "short_27_ai_temperature_setting.mp4"
+  },
+  {
+    "date": "2026-12-11",
+    "format": "short",
+    "topic": "Why AI Companies Are Buying Nuclear & Solar Power Plants #ai #energy #shorts",
+    "file": "short_28_ai_data_centers_energy.mp4"
+  },
+  {
+    "date": "2026-12-11",
+    "format": "short",
+    "topic": "How Real-Time Voice AI Responds Without Awkward Pauses #ai #voiceai #shorts",
+    "file": "short_29_ai_voice_agents_realtime.mp4"
+  },
+  {
+    "date": "2026-12-11",
+    "format": "short",
+    "topic": "How Blind Head-to-Head Battles Rank the Best AI Models #ai #ainews #shorts",
+    "file": "short_30_ai_open_evals_leaderboard.mp4"
+  },
+  {
+    "date": "2026-12-12",
+    "format": "short",
+    "topic": "The Hidden Trick That Stops AI From Re-Reading Your Whole Chat #ai #llm #shorts",
+    "file": "short_31_kv_cache_explained.mp4"
+  },
+  {
+    "date": "2026-12-12",
+    "format": "short",
+    "topic": "How AI Image Generators Turn Random Static Into Art #ai #diffusion #shorts",
+    "file": "short_32_diffusion_models_explained.mp4"
+  },
+  {
+    "date": "2026-12-12",
+    "format": "short",
+    "topic": "How AI Actually Clicks Buttons and Runs Code (Tool Calling) #ai #aiagents #shorts",
+    "file": "short_33_function_calling_tools.mp4"
+  },
+  {
+    "date": "2026-12-12",
+    "format": "short",
+    "topic": "The Secret Instruction Every AI App Hides Before Your Chat #ai #prompting #shorts",
+    "file": "short_34_system_prompts_explained.mp4"
+  },
+  {
+    "date": "2026-12-12",
+    "format": "short",
+    "topic": "How Tech Companies Are Watermarking AI Videos & Photos (C2PA) #ai #deepfakes #shorts",
+    "file": "short_35_ai_watermarking_c2pa.mp4"
+  }
+]

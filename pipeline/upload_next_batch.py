@@ -125,7 +125,16 @@ def main() -> None:
                 continue
 
             publish_at = None
-            if args.stagger_hours > 0 and count > 0:
+            if channel_key == "multiverse":
+                # Sync with New Rockstars' US Pacific afternoon/evening window (12:30 PM PT = 20:30 UTC, 5:00 PM PT = 01:00 UTC next day)
+                if count == 0:
+                    target_dt = now_utc.replace(hour=20, minute=30, second=0, microsecond=0)
+                    if target_dt <= now_utc:
+                        target_dt += dt.timedelta(days=1)
+                else:
+                    target_dt = (now_utc + dt.timedelta(days=1)).replace(hour=1, minute=0, second=0, microsecond=0)
+                publish_at = target_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+            elif args.stagger_hours > 0 and count > 0:
                 target_dt = now_utc + dt.timedelta(hours=args.stagger_hours * count)
                 publish_at = target_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
 

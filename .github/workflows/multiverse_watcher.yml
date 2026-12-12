@@ -1,0 +1,61 @@
+name: Multiverse Trend Watcher
+
+on:
+  schedule:
+    # Checks New Rockstars, ScreenCrush, Heavy Spoilers, ComicVerse every 30 minutes
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  watch-and-post:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update && sudo apt-get install -y fonts-dejavu-core
+          pip install -r requirements.txt
+
+      - name: Restore credentials from GitHub Secrets
+        env:
+          CLIENT_SECRET_MULTIVERSE_JSON: ${{ secrets.YT_CLIENT_SECRET_MULTIVERSE_JSON }}
+          TOKEN_MULTIVERSE_JSON: ${{ secrets.YT_TOKEN_MULTIVERSE_JSON }}
+          EMAIL_CONFIG_JSON: ${{ secrets.YT_EMAIL_CONFIG_JSON }}
+        run: |
+          mkdir -p pipeline/tokens
+          printf '%s' "$CLIENT_SECRET_MULTIVERSE_JSON" > pipeline/client_secret_multiverse.json
+          printf '%s' "$TOKEN_MULTIVERSE_JSON" > pipeline/tokens/multiverse.json
+          printf '%s' "$EMAIL_CONFIG_JSON" > pipeline/email_config.json
+
+      - name: Check competitor feeds and post reactive Short if new drop
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          set -o pipefail
+          python -u pipeline/multiverse_watcher.py 2>&1 | tee -a pipeline_run.log
+
+      - name: Send failure email with logs on hiccup
+        if: failure()
+        run: python -u pipeline/notify_failure.py
+
+      - name: Commit updated watcher state and videos
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add pipeline/uploaded_log.json multiverse/
+          git diff --staged --quiet || git commit -m "Multiverse watcher update"
+          git push

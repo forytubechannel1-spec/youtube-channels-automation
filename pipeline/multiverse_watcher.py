@@ -1,0 +1,239 @@
+"""
+Watches New Rockstars, ScreenCrush, Heavy Spoilers, and ComicVerse RSS feeds.
+When a new video drops, generates and publishes an original E0 to 616 & Beyond
+Short on the same hot topic within ~30 minutes (max 2/day).
+"""
+
+from __future__ import annotations
+
+import asyncio
+import datetime as dt
+import json
+import os
+import re
+import tempfile
+import urllib.request
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+from cloud_generate import (
+    CHANNEL_CONFIG,
+    call_gemini,
+    fetch_pexels_video,
+    fetch_pixabay_video,
+)
+from render_short import build_short
+from upload_next_batch import load_log, save_log, send_email_notification
+from upload_youtube import upload_video
+
+PIPELINE_DIR = Path(__file__).resolve().parent
+BASE_DIR = PIPELINE_DIR.parent
+SEEN_PATH = BASE_DIR / "multiverse" / "seen_competitor_videos.json"
+
+HANDLES = ["NewRockstars", "ScreenCrush", "heavyspoilers", "comicverseog"]
+ATOM_NS = {"atom": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015", "media": "http://search.yahoo.com/mrss/"}
+
+
+def resolve_channel_id(handle: str) -> str | None:
+    try:
+        req = urllib.request.Request(f"https://www.youtube.com/@{handle}", headers={"User-Agent": "Mozilla/5.0"})
+        html = urllib.request.urlopen(req, timeout=15).read().decode("utf-8", errors="ignore")
+        m = re.search(r"channel_id=(UC[a-zA-Z0-9_-]{22})", html) or re.search(r'"externalId":"(UC[a-zA-Z0-9_-]{22})"', html)
+        return m.group(1) if m else None
+    except Exception as exc:
+        print(f"Could not resolve @{handle}: {exc}", flush=True)
+        return None
+
+
+def fetch_latest_rss_entries(channel_id: str) -> list[dict]:
+    url = f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
+    req = urllib.request.Request(url, headers={"User-Agent": "YouTubeAutomationBot/1.0"})
+    xml_bytes = urllib.request.urlopen(req, timeout=15).read()
+    root = ET.fromstring(xml_bytes)
+    entries = []
+    for entry in root.findall("atom:entry", ATOM_NS)[:5]:
+        vid_el = entry.find("yt:videoId", ATOM_NS)
+        title_el = entry.find("atom:title", ATOM_NS)
+        pub_el = entry.find("atom:published", ATOM_NS)
+        desc_el = entry.find("media:group/media:description", ATOM_NS)
+        if vid_el is not None and title_el is not None and pub_el is not None:
+            entries.append(
+                {
+                    "video_id": vid_el.text or "",
+                    "title": title_el.text or "",
+                    "published": pub_el.text or "",
+                    "description": (desc_el.text or "")[:600] if desc_el is not None else "",
+                }
+            )
+    return entries
+
+
+def load_state() -> dict:
+    if SEEN_PATH.exists():
+        return json.loads(SEEN_PATH.read_text(encoding="utf-8"))
+    return {"channel_ids": {}, "seen_ids": [], "daily_counts": {}}
+
+
+def save_state(state: dict) -> None:
+    SEEN_PATH.parent.mkdir(parents=True, exist_ok=True)
+    SEEN_PATH.write_text(json.dumps(state, indent=2), encoding="utf-8")
+
+
+async def react_to_video(api_key: str, handle: str, entry: dict) -> dict | None:
+    cfg = CHANNEL_CONFIG["multiverse"]
+    today = dt.date.today().isoformat()
+    vid_dir = BASE_DIR / "multiverse" / "videos"
+    sb_dir = BASE_DIR / "multiverse" / "storyboards"
+    vid_dir.mkdir(parents=True, exist_ok=True)
+    sb_dir.mkdir(parents=True, exist_ok=True)
+
+    prompt = (
+        f"A major pop-culture channel (@{handle}) just posted: '{entry['title']}'.\n"
+        f"Context snippet: {entry['description']}\n\n"
+        "Write 1 ORIGINAL, high-retention 45-second YouTube Short for 'E0 to 616 & Beyond' riding this exact trending topic.\n"
+        "RULES: Do NOT copy their script or phrasing. Provide an original comic-book lore angle, hidden implication, or 'What This Means for Avengers: Doomsday / DCU' breakdown.\n"
+        "Style: Fast-paced New Rockstars / ScreenCrush / Heavy Spoilers energy.\n"
+        "Return strict JSON with key 'shorts' containing a 1-element list with:\n"
+        "- 'slug': short lowercase underscore slug\n"
+        "- 'title': catchy YouTube Short title under 85 chars ending with #shorts\n"
+        "- 'description': 1-2 sentence description with 3 hashtags\n"
+        "- 'segments': list of 4 objects, each with 'header' (2-4 uppercase words), "
+        "'broll_query' (2-3 word stock video query like 'red nebula', 'superhero city', 'comic book', 'dark portal'), "
+        "'caption' (1 short punchy sentence <= 14 words), and 'narration' (1-2 spoken sentences, ending with a debate question and: "
+        "'Please like, comment, and subscribe to get more info like this, and support the channel!')."
+    )
+
+    result = call_gemini(api_key, prompt)
+    shorts = result.get("shorts", [])
+    if not shorts:
+        return None
+    item = shorts[0]
+
+    slug = "".join(c if c.isalnum() or c == "_" else "_" for c in item["slug"].lower()).strip("_")[:40]
+    ts = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d_%H%M")
+    stem = f"{ts}_{slug}"
+    sb_path = sb_dir / f"{stem}.json"
+    mp4_path = vid_dir / f"{stem}.mp4"
+    meta_path = vid_dir / f"{stem}.metadata.json"
+
+    banner_rel = str((BASE_DIR / cfg["banner"]).resolve())
+    bg_music_path = BASE_DIR / "multiverse" / "assets" / "bg_music.mp3"
+    pexels_key = os.environ.get("PEXELS_API_KEY", "").strip()
+    pixabay_key = os.environ.get("PIXABAY_API_KEY", "").strip()
+
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp_dir = Path(tmp)
+        segments = []
+        for s_idx, seg in enumerate(item["segments"][:4]):
+            broll_path = None
+            broll_q = seg.get("broll_query", "")
+            if broll_q and (pexels_key or pixabay_key):
+                clip_out = tmp_dir / f"{stem}_s{s_idx}.mp4"
+                broll_path = fetch_pexels_video(pexels_key, broll_q, clip_out) or fetch_pixabay_video(pixabay_key, broll_q, clip_out)
+            segments.append(
+                {
+                    "header": seg["header"],
+                    "caption": seg["caption"],
+                    "narration": seg["narration"],
+                    "image": banner_rel if s_idx in (0, 3) else "",
+                    "video": str(broll_path) if broll_path else "",
+                }
+            )
+
+        sb_payload = {
+            "channel_title": cfg["channel_title"],
+            "voice": cfg["voice"],
+            "rate": cfg.get("rate", "+10%"),
+            "accent_rgb": cfg["accent_rgb"],
+            "segments": segments,
+        }
+        if bg_music_path.exists():
+            sb_payload["bg_music"] = str(bg_music_path.resolve())
+        sb_path.write_text(json.dumps(sb_payload, indent=2), encoding="utf-8")
+
+        meta_path.write_text(
+            json.dumps(
+                {
+                    "channel_key": "multiverse",
+                    "title": item["title"],
+                    "description": item["description"],
+                    "tags": cfg["default_tags"],
+                    "video_file": str(mp4_path),
+                },
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+
+        print(f"Rendering reactive Short: {mp4_path.name}", flush=True)
+        await build_short(sb_path, mp4_path)
+
+    vid_id, priv, p_at = upload_video(
+        channel_key="multiverse",
+        video_path=mp4_path,
+        title=item["title"],
+        description=item["description"],
+        tags=cfg["default_tags"],
+        privacy_status="public",
+    )
+    log = load_log()
+    log[f"multiverse/{mp4_path.name}"] = vid_id
+    save_log(log)
+
+    return {"channel": "multiverse", "title": item["title"], "video_id": vid_id, "privacy": priv, "publish_at": p_at}
+
+
+async def main() -> None:
+    state = load_state()
+    first_seed = len(state["seen_ids"]) == 0
+
+    for h in HANDLES:
+        if h not in state["channel_ids"]:
+            cid = resolve_channel_id(h)
+            if cid:
+                state["channel_ids"][h] = cid
+
+    today = dt.date.today().isoformat()
+    today_count = state["daily_counts"].get(today, 0)
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    now_utc = dt.datetime.now(dt.timezone.utc)
+    uploaded_items: list[dict] = []
+
+    for h, cid in state["channel_ids"].items():
+        try:
+            entries = fetch_latest_rss_entries(cid)
+        except Exception as exc:
+            print(f"RSS error for @{h}: {exc}", flush=True)
+            continue
+
+        for entry in entries:
+            vid = entry["video_id"]
+            if vid in state["seen_ids"]:
+                continue
+
+            state["seen_ids"].append(vid)
+            if first_seed:
+                continue
+
+            # Only react if published within the last 3 hours and under 2/day cap
+            pub_dt = dt.datetime.fromisoformat(entry["published"].replace("Z", "+00:00"))
+            age_hours = (now_utc - pub_dt).total_seconds() / 3600.0
+            if age_hours <= 3.0 and today_count < 2 and api_key:
+                print(f"New video detected from @{h}: {entry['title']} (age={age_hours:.2f}h)", flush=True)
+                res = await react_to_video(api_key, h, entry)
+                if res:
+                    uploaded_items.append(res)
+                    today_count += 1
+                    state["daily_counts"][today] = today_count
+
+    # Keep seen_ids bounded to last 200
+    state["seen_ids"] = state["seen_ids"][-200:]
+    save_state(state)
+
+    if uploaded_items:
+        send_email_notification(uploaded_items)
+    print(f"Watcher check complete. Seeded={first_seed}, Uploaded={len(uploaded_items)}", flush=True)
+
+
+if __name__ == "__main__":
+    asyncio.run(main())

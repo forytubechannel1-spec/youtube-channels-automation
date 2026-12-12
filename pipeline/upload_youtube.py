@@ -28,14 +28,24 @@ TOKENS_DIR = PIPELINE_DIR / "tokens"
 CATEGORY_IDS = {
     "history-facts": "27",  # Education
     "ai-news": "28",        # Science & Technology
+    "urdu-history": "27",   # Education
+    "urdu-ai": "28",        # Science & Technology
+}
+
+CLIENT_SECRETS_MAP = {
+    "history-facts": PIPELINE_DIR / "client_secret.json",
+    "ai-news": PIPELINE_DIR / "client_secret.json",
+    "urdu-history": PIPELINE_DIR / "client_secret_urdu.json",
+    "urdu-ai": PIPELINE_DIR / "client_secret_urdu.json",
 }
 
 
 def get_youtube_service(channel_key: str):
-    if not CLIENT_SECRET.exists():
+    client_secret_path = CLIENT_SECRETS_MAP.get(channel_key, CLIENT_SECRET)
+    if not client_secret_path.exists():
         raise FileNotFoundError(
-            f"Missing {CLIENT_SECRET}. Download your OAuth 2.0 Desktop client JSON "
-            "from Google Cloud Console and save it as pipeline/client_secret.json."
+            f"Missing {client_secret_path}. Download your OAuth 2.0 Desktop client JSON "
+            f"from Google Cloud Console and save it as {client_secret_path.name}."
         )
 
     TOKENS_DIR.mkdir(parents=True, exist_ok=True)
@@ -49,7 +59,7 @@ def get_youtube_service(channel_key: str):
         if creds and creds.expired and creds.refresh_token:
             creds.refresh(Request())
         else:
-            flow = InstalledAppFlow.from_client_secrets_file(str(CLIENT_SECRET), SCOPES)
+            flow = InstalledAppFlow.from_client_secrets_file(str(client_secret_path), SCOPES)
             creds = flow.run_local_server(port=0)
         token_path.write_text(creds.to_json(), encoding="utf-8")
 

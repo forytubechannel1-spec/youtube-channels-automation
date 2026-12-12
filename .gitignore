@@ -1,5 +1,6 @@
 # Never commit credentials, OAuth tokens, or email passwords
 pipeline/client_secret.json
+pipeline/client_secret_urdu.json
 pipeline/email_config.json
 pipeline/tokens/
 __pycache__/

@@ -32,12 +32,18 @@ jobs:
           CLIENT_SECRET_JSON: ${{ secrets.YT_CLIENT_SECRET_JSON }}
           TOKEN_HISTORY_JSON: ${{ secrets.YT_TOKEN_HISTORY_JSON }}
           TOKEN_AI_JSON: ${{ secrets.YT_TOKEN_AI_JSON }}
+          CLIENT_SECRET_URDU_JSON: ${{ secrets.YT_CLIENT_SECRET_URDU_JSON }}
+          TOKEN_URDU_HISTORY_JSON: ${{ secrets.YT_TOKEN_URDU_HISTORY_JSON }}
+          TOKEN_URDU_AI_JSON: ${{ secrets.YT_TOKEN_URDU_AI_JSON }}
           EMAIL_CONFIG_JSON: ${{ secrets.YT_EMAIL_CONFIG_JSON }}
         run: |
           mkdir -p pipeline/tokens
           printf '%s' "$CLIENT_SECRET_JSON" > pipeline/client_secret.json
           printf '%s' "$TOKEN_HISTORY_JSON" > pipeline/tokens/history-facts.json
           printf '%s' "$TOKEN_AI_JSON" > pipeline/tokens/ai-news.json
+          if [ -n "$CLIENT_SECRET_URDU_JSON" ]; then printf '%s' "$CLIENT_SECRET_URDU_JSON" > pipeline/client_secret_urdu.json; fi
+          if [ -n "$TOKEN_URDU_HISTORY_JSON" ]; then printf '%s' "$TOKEN_URDU_HISTORY_JSON" > pipeline/tokens/urdu-history.json; fi
+          if [ -n "$TOKEN_URDU_AI_JSON" ]; then printf '%s' "$TOKEN_URDU_AI_JSON" > pipeline/tokens/urdu-ai.json; fi
           printf '%s' "$EMAIL_CONFIG_JSON" > pipeline/email_config.json
 
       - name: Generate new Shorts in cloud if backlog is low
@@ -72,6 +78,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add pipeline/uploaded_log.json history-facts/ ai-news/
+          git add pipeline/uploaded_log.json history-facts/ ai-news/ urdu-history/ urdu-ai/
           git diff --staged --quiet || git commit -m "Daily cloud Shorts batch and uploaded_log update"
           git push

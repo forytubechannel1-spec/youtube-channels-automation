@@ -39,6 +39,25 @@ CHANNEL_CONFIG = {
         "niche": "AI breakthroughs, AI agents, emerging tech, and practical AI concepts",
         "banner": "ai-news/assets/channel_banner.jpg",
         "default_tags": ["ai news", "artificial intelligence", "ai tools", "future tech", "shorts"],
+        "language": "English",
+    },
+    "urdu-history": {
+        "channel_title": "Anjani Tareekh",
+        "voice": "ur-PK-AsadNeural",
+        "accent_rgb": [212, 175, 55],
+        "niche": "fascinating untold history, ancient civilizations, and surprising historical facts for Pakistani/Indian audiences",
+        "banner": "urdu-history/assets/channel_banner.jpg",
+        "default_tags": ["urdu history", "anjani tareekh", "history facts urdu", "tareekh", "shorts"],
+        "language": "Urdu",
+    },
+    "urdu-ai": {
+        "channel_title": "AI Urdu Brief",
+        "voice": "ur-PK-AsadNeural",
+        "accent_rgb": [0, 212, 255],
+        "niche": "AI breakthroughs, AI agents, and useful AI tools explained simply for Pakistani/Indian audiences",
+        "banner": "urdu-ai/assets/channel_banner.jpg",
+        "default_tags": ["ai urdu", "ai news urdu", "artificial intelligence urdu", "tech urdu", "shorts"],
+        "language": "Urdu",
     },
 }
 
@@ -227,7 +246,7 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
     existing_topics = json.loads(topics_log_path.read_text(encoding="utf-8")) if topics_log_path.exists() else []
     used_titles = [t.get("topic", "") for t in existing_topics] + [p.stem for p in vid_dir.glob("*.mp4")]
 
-    if channel_key == "history-facts":
+    if channel_key in ("history-facts", "urdu-history"):
         live_context = fetch_history_context()
         context_label = "Real historical events from Wikipedia On This Day (use or inspire from these where interesting)"
     else:
@@ -244,6 +263,16 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
         else "- Focus on high-curiosity mysteries, specific iconic civilizations/buzzwords, and quick 45s analogies."
     )
 
+    is_urdu = cfg.get("language") == "Urdu"
+    lang_rules = (
+        "LANGUAGE RULES (CRITICAL): Write 'narration' in natural conversational Pakistani Urdu using Arabic/Urdu script (for ur-PK-AsadNeural TTS), "
+        "write 'caption' in crisp, easy-to-read Roman Urdu (Latin alphabet <= 14 words), "
+        "and write 'title' and 'description' in Roman Urdu / English mix ending with #shorts #urdu. "
+        "End narration with an engaging question in Urdu followed by: 'Video ko like, comment aur channel ko subscribe zaroor karein!'"
+        if is_urdu
+        else "End narration with a quick engaging question followed by: 'Please like, comment, and subscribe to get more info like this, and support the channel!'"
+    )
+
     prompt = (
         f"Generate {count} distinct, high-retention YouTube Shorts scripts for the channel '{cfg['channel_title']}' "
         f"about {cfg['niche']}.\n"
@@ -257,8 +286,8 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
         "- 'art_query': 2-3 word museum/historical search query for background art (e.g. 'ancient roman armor', 'astronomical clock')\n"
         "- 'segments': list of 4 objects, each with 'header' (2-4 uppercase words), "
         "'broll_query' (2-3 word stock video search query like 'burning fire', 'circuit board', 'ancient ruins'), "
-        "'caption' (1 short punchy sentence <= 14 words), and 'narration' (1-2 spoken sentences, ~35-55s total across 4 segments, ending with a quick engaging question followed by: "
-        "'Please like, comment, and subscribe to get more info like this, and support the channel!')."
+        "'caption' (1 short punchy sentence <= 14 words), and 'narration' (1-2 spoken sentences, ~35-55s total across 4 segments). "
+        f"{lang_rules}"
     )
 
     result = call_gemini(api_key, prompt)
@@ -347,7 +376,7 @@ async def main() -> None:
 
     uploaded_log = json.loads(LOG_PATH.read_text(encoding="utf-8")) if LOG_PATH.exists() else {}
 
-    for channel_key in ["history-facts", "ai-news"]:
+    for channel_key in ["history-facts", "ai-news", "urdu-history", "urdu-ai"]:
         vid_dir = BASE_DIR / channel_key / "videos"
         all_mp4s = list(vid_dir.glob("*.mp4"))
         unuploaded = [p for p in all_mp4s if f"{channel_key}/{p.name}" not in uploaded_log]

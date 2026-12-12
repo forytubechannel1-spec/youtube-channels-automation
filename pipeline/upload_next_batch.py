@@ -74,6 +74,8 @@ def send_email_notification(uploaded_items: list[dict[str, str]]) -> None:
         "Quick channel links (tap on mobile to open YouTube Studio):",
         "- The Fact Ledger: https://studio.youtube.com/channel/UCSbuLAj9f57Bz5MjEWP3AbA/videos/short",
         "- Neural Brief: https://studio.youtube.com/channel/UCyU7EhR7GgUgMKYyyT1gaOQ/videos/short",
+        "- Anjani Tareekh: https://studio.youtube.com/channel/UCS3WkN8BHRBXhE0pbqB7uVQ/videos/short",
+        "- AI Urdu Brief: https://studio.youtube.com/channel/UC-RPcc4QTAs54Usfd9x0ktA/videos/short",
         "",
         "— Your YouTube Automation Pipeline",
     ])
@@ -102,8 +104,10 @@ def main() -> None:
     uploaded_items: list[dict[str, str | None]] = []
     now_utc = dt.datetime.now(dt.timezone.utc)
 
-    for channel_key in ["history-facts", "ai-news"]:
+    for channel_key in ["history-facts", "ai-news", "urdu-history", "urdu-ai"]:
         vid_dir = BASE_DIR / channel_key / "videos"
+        if not vid_dir.exists():
+            continue
         meta_files = sorted(vid_dir.glob("*.metadata.json"))
         count = 0
 
@@ -125,15 +129,19 @@ def main() -> None:
                 publish_at = target_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
 
             print(f"Uploading {key} (publish_at={publish_at or 'immediate'})...", flush=True)
-            vid_id, actual_privacy, actual_publish_at = upload_video(
-                channel_key=channel_key,
-                video_path=video_path,
-                title=meta["title"],
-                description=meta["description"],
-                tags=meta.get("tags", []),
-                privacy_status=args.privacy,
-                publish_at=publish_at,
-            )
+            try:
+                vid_id, actual_privacy, actual_publish_at = upload_video(
+                    channel_key=channel_key,
+                    video_path=video_path,
+                    title=meta["title"],
+                    description=meta["description"],
+                    tags=meta.get("tags", []),
+                    privacy_status=args.privacy,
+                    publish_at=publish_at,
+                )
+            except FileNotFoundError as exc:
+                print(f"Skipping {channel_key} (credentials not configured yet): {exc}", flush=True)
+                break
             log[key] = vid_id
             save_log(log)
             uploaded_items.append(

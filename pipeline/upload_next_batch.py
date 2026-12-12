@@ -142,6 +142,9 @@ def main() -> None:
             except FileNotFoundError as exc:
                 print(f"Skipping {channel_key} (credentials not configured yet): {exc}", flush=True)
                 break
+            except Exception as exc:
+                print(f"Stopping {channel_key} for today due to upload error: {exc}", flush=True)
+                break
             log[key] = vid_id
             save_log(log)
             uploaded_items.append(

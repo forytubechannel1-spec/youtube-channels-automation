@@ -263,6 +263,12 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
         else "- Focus on high-curiosity mysteries, specific iconic civilizations/buzzwords, and quick 45s analogies."
     )
 
+    winning_formula = (
+        "PROVEN VIRAL FORMULA: Use 'The Only People...', 'Lost Ancient Tech', or 'Bizarre Ancient Laws/Mysteries' hooks."
+        if channel_key in ("history-facts", "urdu-history")
+        else "PROVEN VIRAL FORMULA: Explain a hot AI buzzword in 45 seconds using one instant everyday analogy (e.g. 'USB-C for AI')."
+    )
+
     is_urdu = cfg.get("language") == "Urdu"
     lang_rules = (
         "LANGUAGE RULES (CRITICAL): Write 'narration' in natural conversational Pakistani Urdu using Arabic/Urdu script (for ur-PK-AsadNeural TTS), "
@@ -276,6 +282,7 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
     prompt = (
         f"Generate {count} distinct, high-retention YouTube Shorts scripts for the channel '{cfg['channel_title']}' "
         f"about {cfg['niche']}.\n"
+        f"{winning_formula}\n"
         f"TOP PERFORMING VIDEOS ON THIS CHANNEL (replicate these winning angles, hooks, and keyword styles):\n{stats_block}\n\n"
         f"{context_label}:\n{context_block}\n\n"
         f"Do NOT repeat any of these existing topics: {used_titles[-30:]}.\n"

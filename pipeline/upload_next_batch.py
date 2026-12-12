@@ -67,9 +67,16 @@ def send_email_notification(uploaded_items: list[dict[str, str]]) -> None:
         sched_note = f" | Scheduled: {item['publish_at']}" if item.get("publish_at") else f" | Status: {item['privacy']}"
         lines.append(
             f"- [{item['channel']}] {item['title']}{sched_note}\n"
-            f"  YouTube Studio: https://studio.youtube.com/video/{item['video_id']}/edit"
+            f"  Open in YouTube Studio App: https://studio.youtube.com/video/{item['video_id']}/edit"
         )
-    lines.extend(["", "— Your YouTube Automation Pipeline"])
+    lines.extend([
+        "",
+        "Quick channel links (tap on mobile to open YouTube Studio):",
+        "- The Fact Ledger: https://studio.youtube.com/channel/UCSbuLAj9f57Bz5MjEWP3AbA/videos/short",
+        "- Neural Brief: https://studio.youtube.com/channel/UCyU7EhR7GgUgMKYyyT1gaOQ/videos/short",
+        "",
+        "— Your YouTube Automation Pipeline",
+    ])
 
     msg = EmailMessage()
     msg["Subject"] = subject

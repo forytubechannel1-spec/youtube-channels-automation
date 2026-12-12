@@ -148,6 +148,30 @@ def fetch_ai_news_context() -> list[str]:
     return stories
 
 
+def fetch_top_performing_videos(channel_key: str, uploaded_log: dict[str, str], api_key: str) -> list[str]:
+    """Fetch public view counts for uploaded videos of a channel and return top performers."""
+    vid_ids: list[tuple[str, str]] = []
+    for key, vid_id in uploaded_log.items():
+        if key.startswith(f"{channel_key}/"):
+            vid_ids.append((key.split("/", 1)[1], vid_id))
+    if not vid_ids:
+        return []
+
+    # Query YouTube Data API v3 videos.list (up to 50 IDs, 1 quota unit)
+    ids_param = ",".join(vid for _, vid in vid_ids[-50:])
+    url = f"https://www.googleapis.com/youtube/v3/videos?part=snippet,statistics&id={ids_param}&key={api_key}"
+    data = fetch_json(url)
+    ranked: list[tuple[int, str]] = []
+    if data and data.get("items"):
+        for item in data["items"]:
+            title = item.get("snippet", {}).get("title", "")
+            views = int(item.get("statistics", {}).get("viewCount", 0))
+            if title:
+                ranked.append((views, title))
+    ranked.sort(reverse=True)
+    return [f"{title} ({views} views)" for views, title in ranked[:5]]
+
+
 def list_gemini_models(api_key: str) -> list[str]:
     """Return available Gemini model names that support generateContent, preferring flash models."""
     data = fetch_json(f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}")
@@ -212,9 +236,18 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
 
     context_block = "\n".join(f"- {c}" for c in live_context[:12]) if live_context else "None"
 
+    uploaded_log = json.loads(LOG_PATH.read_text(encoding="utf-8")) if LOG_PATH.exists() else {}
+    top_videos = fetch_top_performing_videos(channel_key, uploaded_log, api_key)
+    stats_block = (
+        "\n".join(f"- {v}" for v in top_videos)
+        if top_videos
+        else "- Focus on high-curiosity mysteries, specific iconic civilizations/buzzwords, and quick 45s analogies."
+    )
+
     prompt = (
         f"Generate {count} distinct, high-retention YouTube Shorts scripts for the channel '{cfg['channel_title']}' "
         f"about {cfg['niche']}.\n"
+        f"TOP PERFORMING VIDEOS ON THIS CHANNEL (replicate these winning angles, hooks, and keyword styles):\n{stats_block}\n\n"
         f"{context_label}:\n{context_block}\n\n"
         f"Do NOT repeat any of these existing topics: {used_titles[-30:]}.\n"
         "Return strict JSON with key 'shorts' containing a list of objects, each with:\n"
@@ -320,7 +353,7 @@ async def main() -> None:
         unuploaded = [p for p in all_mp4s if f"{channel_key}/{p.name}" not in uploaded_log]
         print(f"[{channel_key}] total={len(all_mp4s)}, unuploaded={len(unuploaded)}", flush=True)
 
-        if len(all_mp4s) < 50 and len(unuploaded) < 3:
+        if len(unuploaded) < 3:
             await generate_for_channel(api_key, channel_key, count=3)
 
 

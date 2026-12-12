@@ -47,7 +47,7 @@ def format_ass_time(seconds: float) -> str:
     return f"{h}:{m:02d}:{s:05.2f}"
 
 
-async def synth_segment_with_words(text: str, voice: str, out_mp3: Path) -> tuple[float, list[dict]]:
+async def synth_segment_with_words(text: str, voice: str, out_mp3: Path, rate: str = "+0%") -> tuple[float, list[dict]]:
     """Synthesize speech and capture WordBoundary timings from edge-tts (with retries)."""
     words: list[dict] = []
     audio_chunks: list[bytes] = []
@@ -56,7 +56,7 @@ async def synth_segment_with_words(text: str, voice: str, out_mp3: Path) -> tupl
         try:
             words = []
             audio_chunks = []
-            communicate = edge_tts.Communicate(text, voice)
+            communicate = edge_tts.Communicate(text, voice, rate=rate)
             async for chunk in communicate.stream():
                 if chunk["type"] == "audio":
                     audio_chunks.append(chunk["data"])
@@ -179,6 +179,7 @@ async def build_short(storyboard_path: Path, out_mp4: Path) -> None:
     data = json.loads(storyboard_path.read_text(encoding="utf-8"))
     channel_title = data["channel_title"]
     voice = data.get("voice", "en-US-AndrewNeural")
+    rate = data.get("rate", "+0%")
     accent_rgb = tuple(data.get("accent_rgb", [0, 212, 255]))
     segments = data["segments"]
     bg_music = Path(data["bg_music"]) if data.get("bg_music") and Path(data["bg_music"]).exists() else None
@@ -193,7 +194,7 @@ async def build_short(storyboard_path: Path, out_mp4: Path) -> None:
         for idx, seg in enumerate(segments):
             print(f"[{idx+1}/{len(segments)}] Synthesizing voiceover + word timings...", flush=True)
             audio_path = tmp_dir / f"seg_{idx:02d}.mp3"
-            dur, words = await synth_segment_with_words(seg["narration"], voice, audio_path)
+            dur, words = await synth_segment_with_words(seg["narration"], voice, audio_path, rate=rate)
 
             ass_path = tmp_dir / f"seg_{idx:02d}.ass"
             write_ass_subtitles(

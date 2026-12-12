@@ -39,7 +39,8 @@ CHANNEL_CONFIG = {
         "niche": "AI breakthroughs, AI agents, emerging tech, and practical AI concepts",
         "banner": "ai-news/assets/channel_banner.jpg",
         "default_tags": ["ai news", "artificial intelligence", "ai tools", "future tech", "shorts"],
-        "language": "English",
+        "winning_style": "Use New Rockstars / ScreenCrush / Heavy Spoilers / ComicVerse breakdown pacing: (1) 3s hidden-detail or comic-twist hook, (2) comic-book lore connection, (3) huge Avengers: Doomsday / DCU implication, (4) original commentary only—never copy any creator.",
+        "rate": "+10%",
     },
     "urdu-history": {
         "channel_title": "Anjani Tareekh",
@@ -66,7 +67,8 @@ CHANNEL_CONFIG = {
         "niche": "Marvel MCU (Avengers: Doomsday, Earth-616), DCU (Earth-0), comic book lore, Easter eggs, and pop culture breakdowns",
         "banner": "multiverse/assets/channel_banner.jpg",
         "default_tags": ["mcu", "avengers doomsday", "dcu", "marvel", "dc", "easter eggs", "shorts"],
-        "language": "English",
+        "winning_style": "Use New Rockstars / ScreenCrush / Heavy Spoilers / ComicVerse breakdown pacing: (1) 3s hidden-detail or comic-twist hook, (2) comic-book lore connection, (3) huge Avengers: Doomsday / DCU implication, (4) original commentary only—never copy any creator.",
+        "rate": "+10%",
     },
 }
 
@@ -276,11 +278,10 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
     )
 
     winning_formula = (
-        "PROVEN VIRAL FORMULA: Use 'The Only People...', 'Lost Ancient Tech', or 'Bizarre Ancient Laws/Mysteries' hooks."
-        if channel_key in ("history-facts", "urdu-history")
-        else (
-            "PROVEN VIRAL FORMULA: Use '5 Things You Missed...', 'The Secret Comic Truth Behind...', or 'Why [Character] Changes Everything in Avengers: Doomsday/DCU' hooks."
-            if channel_key == "multiverse"
+        cfg.get("winning_style")
+        or (
+            "PROVEN VIRAL FORMULA: Use 'The Only People...', 'Lost Ancient Tech', or 'Bizarre Ancient Laws/Mysteries' hooks."
+            if channel_key in ("history-facts", "urdu-history")
             else "PROVEN VIRAL FORMULA: Explain a hot AI buzzword in 45 seconds using one instant everyday analogy (e.g. 'USB-C for AI')."
         )
     )
@@ -361,6 +362,7 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
             sb_payload = {
                 "channel_title": cfg["channel_title"],
                 "voice": cfg["voice"],
+                "rate": cfg.get("rate", "+0%"),
                 "accent_rgb": cfg["accent_rgb"],
                 "segments": segments,
             }

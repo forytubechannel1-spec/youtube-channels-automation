@@ -224,8 +224,8 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
         "- 'art_query': 2-3 word museum/historical search query for background art (e.g. 'ancient roman armor', 'astronomical clock')\n"
         "- 'segments': list of 4 objects, each with 'header' (2-4 uppercase words), "
         "'broll_query' (2-3 word stock video search query like 'burning fire', 'circuit board', 'ancient ruins'), "
-        "'caption' (1 short punchy sentence <= 14 words), and 'narration' (1-2 spoken sentences, ~35-55s total across 4 segments, ending with Subscribe to "
-        f"{cfg['channel_title']})."
+        "'caption' (1 short punchy sentence <= 14 words), and 'narration' (1-2 spoken sentences, ~35-55s total across 4 segments, ending with a quick engaging question followed by: "
+        "'Please like, comment, and subscribe to get more info like this, and support the channel!')."
     )
 
     result = call_gemini(api_key, prompt)

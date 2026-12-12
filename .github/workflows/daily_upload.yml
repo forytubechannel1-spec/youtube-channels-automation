@@ -2,8 +2,8 @@ name: Daily YouTube Shorts Upload
 
 on:
   schedule:
-    # 08:05 UTC = 1:05 PM UTC+5 (right after YouTube API midnight PT reset)
-    - cron: '5 8 * * *'
+    # 13:00 UTC = 6:00 PM UTC+5 (prime global engagement window)
+    - cron: '0 13 * * *'
   workflow_dispatch:
 
 permissions:
@@ -52,7 +52,7 @@ jobs:
       - name: Upload next 6 Shorts (3 per channel) and send email
         run: |
           set -o pipefail
-          python -u pipeline/upload_next_batch.py --per-channel 3 --privacy public 2>&1 | tee -a pipeline_run.log
+          python -u pipeline/upload_next_batch.py --per-channel 3 --privacy public --stagger-hours 4 2>&1 | tee -a pipeline_run.log
 
       - name: Send failure email with logs on hiccup
         if: failure()

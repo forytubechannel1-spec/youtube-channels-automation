@@ -7,6 +7,7 @@ Tracks uploaded files in pipeline/uploaded_log.json to prevent duplicates.
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import json
 import smtplib
 from email.message import EmailMessage
@@ -42,22 +43,36 @@ def send_email_notification(uploaded_items: list[dict[str, str]]) -> None:
     sender = cfg["sender_email"]
     recipient = cfg["recipient_email"]
 
-    lines = [
-        "Hi Robert,",
-        "",
-        f"Your automated YouTube pipeline is uploading/has uploaded a new batch of {len(uploaded_items)} Shorts!",
-        "Please open YouTube Studio and set these videos to Public (or Schedule them):",
-        "",
-    ]
+    needs_manual_publish = any(
+        item["privacy"] == "private" and not item.get("publish_at")
+        for item in uploaded_items
+    )
+
+    if needs_manual_publish:
+        subject = f"YouTube Batch Uploaded ({len(uploaded_items)} Shorts) — Action Needed: Make Public"
+        intro = (
+            f"Your automated YouTube pipeline uploaded {len(uploaded_items)} Shorts, "
+            "but YouTube kept them in Private mode (API restriction/flag). "
+            "Please open YouTube Studio below to make them Public:"
+        )
+    else:
+        subject = f"YouTube Batch Uploaded & Scheduled/Public ({len(uploaded_items)} Shorts)"
+        intro = (
+            f"Your automated YouTube pipeline uploaded {len(uploaded_items)} Shorts "
+            "with staggered public/scheduled visibility:"
+        )
+
+    lines = ["Hi Robert,", "", intro, ""]
     for item in uploaded_items:
+        sched_note = f" | Scheduled: {item['publish_at']}" if item.get("publish_at") else f" | Status: {item['privacy']}"
         lines.append(
-            f"- [{item['channel']}] {item['title']}\n"
+            f"- [{item['channel']}] {item['title']}{sched_note}\n"
             f"  YouTube Studio: https://studio.youtube.com/video/{item['video_id']}/edit"
         )
     lines.extend(["", "— Your YouTube Automation Pipeline"])
 
     msg = EmailMessage()
-    msg["Subject"] = f"YouTube Batch Uploaded ({len(uploaded_items)} New Shorts) — Action Needed: Make Public"
+    msg["Subject"] = subject
     msg["From"] = sender
     msg["To"] = recipient
     msg.set_content("\n".join(lines))
@@ -71,12 +86,14 @@ def send_email_notification(uploaded_items: list[dict[str, str]]) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Upload next batch of Shorts within daily API quota.")
     parser.add_argument("--per-channel", type=int, default=3, help="Max uploads per channel (3+3 = 6/day)")
-    parser.add_argument("--privacy", choices=["private", "unlisted", "public"], default="private")
+    parser.add_argument("--privacy", choices=["private", "unlisted", "public"], default="public")
+    parser.add_argument("--stagger-hours", type=int, default=4, help="Hours apart to stagger scheduled posts (0 = immediate)")
     args = parser.parse_args()
 
     log = load_log()
     total_uploaded = 0
-    uploaded_items: list[dict[str, str]] = []
+    uploaded_items: list[dict[str, str | None]] = []
+    now_utc = dt.datetime.now(dt.timezone.utc)
 
     for channel_key in ["history-facts", "ai-news"]:
         vid_dir = BASE_DIR / channel_key / "videos"
@@ -95,14 +112,20 @@ def main() -> None:
             if key in log or not video_path.exists():
                 continue
 
-            print(f"Uploading {key}...", flush=True)
-            vid_id = upload_video(
+            publish_at = None
+            if args.stagger_hours > 0 and count > 0:
+                target_dt = now_utc + dt.timedelta(hours=args.stagger_hours * count)
+                publish_at = target_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+            print(f"Uploading {key} (publish_at={publish_at or 'immediate'})...", flush=True)
+            vid_id, actual_privacy, actual_publish_at = upload_video(
                 channel_key=channel_key,
                 video_path=video_path,
                 title=meta["title"],
                 description=meta["description"],
                 tags=meta.get("tags", []),
                 privacy_status=args.privacy,
+                publish_at=publish_at,
             )
             log[key] = vid_id
             save_log(log)
@@ -111,6 +134,8 @@ def main() -> None:
                     "channel": channel_key,
                     "title": meta["title"],
                     "video_id": vid_id,
+                    "privacy": actual_privacy,
+                    "publish_at": actual_publish_at,
                 }
             )
             count += 1

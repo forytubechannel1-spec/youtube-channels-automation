@@ -65,35 +65,46 @@ def upload_video(
     privacy_status: str = "private",
     publish_at: str | None = None,
     thumbnail_path: Path | None = None,
-) -> str:
+) -> tuple[str, str, str | None]:
     youtube = get_youtube_service(channel_key)
 
-    status_body: dict[str, str] = {"privacyStatus": privacy_status}
-    if publish_at:
-        status_body["privacyStatus"] = "private"
-        status_body["publishAt"] = publish_at
+    def _do_insert(p_status: str, p_at: str | None) -> dict:
+        status_body: dict[str, str] = {"privacyStatus": p_status}
+        if p_at:
+            status_body["privacyStatus"] = "private"
+            status_body["publishAt"] = p_at
 
-    body = {
-        "snippet": {
-            "title": title[:100],
-            "description": description[:5000],
-            "tags": tags,
-            "categoryId": CATEGORY_IDS.get(channel_key, "22"),
-        },
-        "status": status_body,
-    }
+        body = {
+            "snippet": {
+                "title": title[:100],
+                "description": description[:5000],
+                "tags": tags,
+                "categoryId": CATEGORY_IDS.get(channel_key, "22"),
+            },
+            "status": status_body,
+        }
+        media = MediaFileUpload(str(video_path), chunksize=-1, resumable=True)
+        request = youtube.videos().insert(part="snippet,status", body=body, media_body=media)
+        resp = None
+        while resp is None:
+            status, resp = request.next_chunk()
+            if status:
+                print(f"Upload progress: {int(status.progress() * 100)}%", flush=True)
+        return resp
 
-    media = MediaFileUpload(str(video_path), chunksize=-1, resumable=True)
-    request = youtube.videos().insert(part="snippet,status", body=body, media_body=media)
-
-    response = None
-    while response is None:
-        status, response = request.next_chunk()
-        if status:
-            print(f"Upload progress: {int(status.progress() * 100)}%", flush=True)
+    try:
+        response = _do_insert(privacy_status, publish_at)
+    except Exception as exc:
+        if publish_at or privacy_status == "public":
+            print(f"Public/scheduled upload rejected ({exc}); falling back to private...", flush=True)
+            response = _do_insert("private", None)
+        else:
+            raise
 
     video_id = response["id"]
-    print(f"Uploaded video ID: {video_id} (https://youtu.be/{video_id})")
+    actual_privacy = response.get("status", {}).get("privacyStatus", privacy_status)
+    actual_publish_at = response.get("status", {}).get("publishAt")
+    print(f"Uploaded video ID: {video_id} (privacy={actual_privacy}, publishAt={actual_publish_at})", flush=True)
 
     if thumbnail_path and thumbnail_path.exists():
         youtube.thumbnails().set(
@@ -102,7 +113,7 @@ def upload_video(
         ).execute()
         print(f"Uploaded thumbnail: {thumbnail_path}")
 
-    return video_id
+    return video_id, actual_privacy, actual_publish_at
 
 
 def main() -> None:

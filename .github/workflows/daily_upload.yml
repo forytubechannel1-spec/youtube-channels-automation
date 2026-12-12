@@ -52,7 +52,7 @@ jobs:
       - name: Upload next 6 Shorts (3 per channel) and send email
         run: |
           set -o pipefail
-          python -u pipeline/upload_next_batch.py --per-channel 3 --privacy private 2>&1 | tee -a pipeline_run.log
+          python -u pipeline/upload_next_batch.py --per-channel 3 --privacy public 2>&1 | tee -a pipeline_run.log
 
       - name: Send failure email with logs on hiccup
         if: failure()

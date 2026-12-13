@@ -1,0 +1,37 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "bg_music": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-ai\\assets\\bg_music.mp3",
+  "segments": [
+    {
+      "header": "AI KI KHAMI",
+      "caption": "AI mushkil code likh leta hai magar kabhi lafz ke letters ginne mein ghalti kyun karta hai?",
+      "narration": "بڑا اے آئی ماڈل مشکل کوڈ تو لکھ لیتا ہے مگر کبھی ایک عام لفظ کے حروف گننے میں غلطی کیوں کر دیتا ہے؟",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-ai\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "TOKENS KYA HAIN",
+      "caption": "AI text ko letters mein nahi balke chote number chunks yaani tokens mein dekhta hai.",
+      "narration": "کیونکہ اے آئی الفاظ یا حروف نہیں پڑھتا، وہ ٹیکسٹ کو چھوٹے ٹکڑوں میں کاٹ کر نمبرز یعنی ٹوکنز کی شکل میں دیکھتا ہے۔",
+      "image": ""
+    },
+    {
+      "header": "QEEMAT AUR SPEED",
+      "caption": "API ki qeematein aur speed bhi tokens par hi depend karti hain.",
+      "narration": "اور اسی وجہ سے اے آئی اے پی آئی کی قیمت اور رفتار بھی ٹوکنز کی گنتی پر منحصر ہوتی ہے۔",
+      "image": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "Tech ko asaan Urdu mein samajhne ke liye like, comment aur subscribe karein!",
+      "narration": "ٹیکنالوجی کو آسان اردو میں سمجھنے کے لیے ویڈیو کو لائک، کمنٹ اور سبسکرائب ضرور کریں۔",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-ai\\assets\\channel_banner.jpg"
+    }
+  ]
+}

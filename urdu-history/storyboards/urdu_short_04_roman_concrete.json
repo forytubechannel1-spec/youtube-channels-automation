@@ -1,0 +1,37 @@
+{
+  "channel_title": "Anjani Tareekh",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "bg_music": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-history\\assets\\bg_music.mp3",
+  "segments": [
+    {
+      "header": "QADEEM RAAZ",
+      "caption": "Aaj ka concrete kuch saalon mein toot jata hai, magar Roman concrete 2,000 saal se qaim hai.",
+      "narration": "جدید سیمنٹ کچھ دہائیوں میں ٹوٹنے لگتا ہے، مگر قدیم روم کی بندرگاہیں دو ہزار سال سے سمندر کی لہروں کا مقابلہ کر رہی ہیں۔",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-history\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "KHUFIA FORMULA",
+      "caption": "Romi engineers ne volcanic ash ke sath garam quicklime mix kiya.",
+      "narration": "سائنسدانوں نے دریافت کیا کہ رومیوں نے آتش فشاں کی راکھ کے ساتھ گرم چونا یعنی کوئیک لائم ملایا تھا۔",
+      "image": ""
+    },
+    {
+      "header": "SELF HEALING",
+      "caption": "Jab darar parti hai to pani milte hi lime khud usey bhar deta hai!",
+      "narration": "جب اس کنکریٹ میں دراڑ پڑتی ہے اور پانی اندر جاتا ہے تو چونے کے ذرات ردعمل کر کے دراڑ کو خود بخود بھر دیتے ہیں۔",
+      "image": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "Kya purane log zyada samajhdar thay? Like, comment aur subscribe zaroor karein!",
+      "narration": "آپ کے خیال میں قدیم انجینئرز کتنے ذہین تھے؟ ویڈیو کو لائک، کمنٹ اور چینل کو سبسکرائب ضرور کریں۔",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-history\\assets\\channel_banner.jpg"
+    }
+  ]
+}

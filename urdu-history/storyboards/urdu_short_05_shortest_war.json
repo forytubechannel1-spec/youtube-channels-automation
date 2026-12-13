@@ -1,0 +1,37 @@
+{
+  "channel_title": "Anjani Tareekh",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "bg_music": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-history\\assets\\bg_music.mp3",
+  "segments": [
+    {
+      "header": "38 MINUTE JANG",
+      "caption": "Duniya ki sab se choti jang sirf 38 minute mein khatam ho gayi thi!",
+      "narration": "عام طور پر جنگیں سالوں چلتی ہیں، مگر تاریخ کی سب سے مختصر جنگ صرف اڑتیس منٹ میں ختم ہو گئی۔",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-history\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "1896 ZANZIBAR",
+      "caption": "1896 mein Zanzibar ke naye Sultan ne Bartania ki baat manne se inkar kiya.",
+      "narration": "ستائیس اگست اٹھارہ سو چھیانوے کو زنجبار کے نئے سلطان نے برطانوی منظوری کے بغیر تخت سنبھال لیا۔",
+      "image": ""
+    },
+    {
+      "header": "9:02 SE 9:40",
+      "caption": "Subah 9:02 par golabari shuru hui aur 9:40 par jhanda utar gaya.",
+      "narration": "برطانوی بحری جہازوں نے صبح نو بج کر دو منٹ پر فائرنگ شروع کی اور نو بج کر چالیس منٹ پر محل کا جھنڈا اتار لیا گیا۔",
+      "image": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "Aisi anjani tareekh ke liye like, comment aur subscribe zaroor karein!",
+      "narration": "ایسی ہی حیرت انگیز تاریخ جاننے کے لیے ویڈیو کو لائک، کمنٹ اور سبسکرائب ضرور کریں۔",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-history\\assets\\channel_banner.jpg"
+    }
+  ]
+}

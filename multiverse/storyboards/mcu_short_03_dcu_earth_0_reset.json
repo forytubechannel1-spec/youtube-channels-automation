@@ -1,0 +1,37 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "bg_music": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\bg_music.mp3",
+  "segments": [
+    {
+      "header": "DCU REBOOT",
+      "caption": "Confused about what's canon in James Gunn's new DCU? Here's the 40-second fix.",
+      "narration": "If you're confused why some DC actors stayed while Superman rebooted, look at how DC Comics handles resets.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "CLEAN SLATE",
+      "caption": "DCU Chapter 1: Gods and Monsters starts with Superman and Creature Commandos.",
+      "narration": "Everything moving forward—starting with Creature Commandos and Superman—lives in the new main DCU continuity.",
+      "image": ""
+    },
+    {
+      "header": "ELSEWORLDS",
+      "caption": "Standalones like Matt Reeves' The Batman stay separate under 'Elseworlds.'",
+      "narration": "Meanwhile, standalone stories like Matt Reeves' The Batman sit safely in their own Elseworlds pocket without messing up the main timeline.",
+      "image": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "Excited for the new DCU or miss the old slate? Please like, comment, and subscribe!",
+      "narration": "Are you hyped for DCU Chapter 1 or do you miss the old universe? Comment below, and please like, comment, and subscribe!",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\channel_banner.jpg"
+    }
+  ]
+}

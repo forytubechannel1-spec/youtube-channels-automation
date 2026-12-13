@@ -26,7 +26,7 @@
   {
     "date": "2026-12-04",
     "format": "short",
-    "topic": "Why AI Keeps Acing Tests\u2014Yet Still Makes Silly Mistakes #ai #ainews #shorts",
+    "topic": "Why AI Keeps Acing Tests—Yet Still Makes Silly Mistakes #ai #ainews #shorts",
     "file": "short_15_ai_benchmarks_saturation.mp4"
   },
   {
@@ -68,7 +68,7 @@
   {
     "date": "2026-12-07",
     "format": "short",
-    "topic": "Why AI Doesn't Read Words\u2014It Reads Tokens #ai #llm #ainews #shorts",
+    "topic": "Why AI Doesn't Read Words—It Reads Tokens #ai #llm #ainews #shorts",
     "file": "short_22_tokens_explained.mp4"
   },
   {
@@ -148,5 +148,35 @@
     "format": "short",
     "topic": "How Tech Companies Are Watermarking AI Videos & Photos (C2PA) #ai #deepfakes #shorts",
     "file": "short_35_ai_watermarking_c2pa.mp4"
+  },
+  {
+    "date": "2026-12-13",
+    "format": "short",
+    "topic": "A2A Explained in 45s (How AI Agents Talk to Each Other) #ai #a2a #shorts",
+    "file": "short_36_a2a_protocol_explained.mp4"
+  },
+  {
+    "date": "2026-12-13",
+    "format": "short",
+    "topic": "What Is 'Vibe Coding'? (Explained in 45 Seconds) #ai #coding #shorts",
+    "file": "short_37_vibe_coding_explained.mp4"
+  },
+  {
+    "date": "2026-12-13",
+    "format": "short",
+    "topic": "How 'Computer Use' AI Agents Actually Click Your Screen #ai #aiagents #shorts",
+    "file": "short_38_computer_use_agents.mp4"
+  },
+  {
+    "date": "2026-12-13",
+    "format": "short",
+    "topic": "Prompt Caching: The Trick That Cuts AI Costs by Up to 90% #ai #llm #shorts",
+    "file": "short_39_prompt_caching_explained.mp4"
+  },
+  {
+    "date": "2026-12-13",
+    "format": "short",
+    "topic": "Vector Databases Explained in 45 Seconds (AI's Long-Term Memory) #ai #vectordb #shorts",
+    "file": "short_40_vector_databases_explained.mp4"
   }
 ]

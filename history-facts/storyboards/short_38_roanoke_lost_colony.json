@@ -1,0 +1,37 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "bg_music": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\bg_music.mp3",
+  "segments": [
+    {
+      "header": "VANISHED COLONY",
+      "caption": "In 1590, an entire town of 115 people disappeared overnight.",
+      "narration": "When Governor John White returned to Roanoke Island in 1590 with supplies, every single settler was gone.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "ONE CLUE",
+      "caption": "There were no signs of battle—just the word 'CROATOAN' carved in a post.",
+      "narration": "There were no bodies and no signs of a fight. The only clue left behind was the word CROATOAN carved into a wooden post.",
+      "image": ""
+    },
+    {
+      "header": "THE MYSTERY",
+      "caption": "Storms forced ships back before they could search nearby Croatoan Island.",
+      "narration": "Hurricanes forced White's ships back to England before he could check nearby Croatoan Island, where friendly Native tribes lived.",
+      "image": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "Where do you think they went? Comment below and please like, comment, and subscribe!",
+      "narration": "Did they assimilate into local tribes or perish at sea? Comment your theory, and please like, comment, and subscribe to support the channel!",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

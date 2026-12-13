@@ -1,0 +1,37 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+0%",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "bg_music": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\bg_music.mp3",
+  "segments": [
+    {
+      "header": "NEW CODING ERA",
+      "caption": "Everyone is talking about 'vibe coding'—here's what it actually means.",
+      "narration": "You've probably seen the phrase vibe coding everywhere—where people build whole apps without typing syntax manually.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "HOW IT WORKS",
+      "caption": "You describe the outcome in plain English and let AI agents edit and test.",
+      "narration": "Instead of writing every loop by hand, you act like a product director: describe features, run the app, and paste errors back to the agent.",
+      "image": ""
+    },
+    {
+      "header": "THE CATCH",
+      "caption": "Shipping fast is easy—keeping security and architecture clean still matters.",
+      "narration": "While prototypes take minutes, reviewing code quality, security, and edge cases is still what separates hobby demos from real software.",
+      "image": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "Have you tried building an app with AI yet? Please like, comment, and subscribe!",
+      "narration": "Have you tried building an app with AI yet? Tell us in the comments, and please like, comment, and subscribe to support the channel!",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

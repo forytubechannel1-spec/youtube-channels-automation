@@ -1,0 +1,37 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "bg_music": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\bg_music.mp3",
+  "segments": [
+    {
+      "header": "MULTIVERSE RULE",
+      "caption": "Marvel already warned us how Earth-616 ends—and almost nobody noticed.",
+      "narration": "Back in Doctor Strange 2, Marvel dropped one word that quietly set up all of Avengers: Doomsday—Incursions.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "THE COLLISION",
+      "caption": "An Incursion happens when two universes smash together at their Earths.",
+      "narration": "In the comics, an Incursion pulls two separate universes together until their Earths are about to collide—destroying both realities.",
+      "image": ""
+    },
+    {
+      "header": "THE BRUTAL CHOICE",
+      "caption": "The only way to save your universe is to destroy the other Earth first.",
+      "narration": "The terrifying catch? Either both universes die in eight hours, or one hero team has to destroy the other Earth to survive.",
+      "image": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "Which Earth survives Doomsday? Please like, comment, and subscribe!",
+      "narration": "Which Marvel universe do you think falls first in Doomsday? Drop your theory below, and please like, comment, and subscribe!",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\channel_banner.jpg"
+    }
+  ]
+}

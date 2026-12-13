@@ -1,0 +1,37 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "bg_music": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\bg_music.mp3",
+  "segments": [
+    {
+      "header": "PIRATE LEGEND",
+      "caption": "Forget Blackbeard—history's strongest pirate commanded 1,800 ships.",
+      "narration": "In the early 1800s, the most powerful pirate in history wasn't a man—it was a former Cantonese woman named Zheng Yi Sao.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "THE FLEET",
+      "caption": "Her Red Flag Fleet grew to 70,000 pirates with strict military rules.",
+      "narration": "She commanded seventy thousand sailors under a strict code: stealing from allies or harming villagers meant instant execution.",
+      "image": ""
+    },
+    {
+      "header": "UNDEFEATED",
+      "caption": "Imperial navies couldn't stop her—so the government offered full amnesty.",
+      "narration": "After defeating Qing, Portuguese, and British patrols, the empire gave up fighting and offered her fleet a full pardon in 1810.",
+      "image": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "She kept her loot and retired peacefully! Please like, comment, and subscribe!",
+      "narration": "She kept her fortune and retired peacefully at age thirty-five. Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

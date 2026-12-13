@@ -1,0 +1,37 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "bg_music": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\bg_music.mp3",
+  "segments": [
+    {
+      "header": "BIZARRE HISTORY",
+      "caption": "A Roman Emperor once marched an army to the beach and declared war on the sea.",
+      "narration": "Around 40 AD, Roman Emperor Caligula marched legions to the English Channel—and never actually crossed it.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "THE ORDER",
+      "caption": "Instead of invading Britain, he ordered soldiers to stab the waves.",
+      "narration": "Instead of launching ships, ancient historians write that he ordered his troops to stab the ocean with spears and fire catapults at the water.",
+      "image": ""
+    },
+    {
+      "header": "THE LOOT",
+      "caption": "He declared victory over Neptune and collected seashells as 'spoils of war.'",
+      "narration": "Then he ordered his bewildered soldiers to fill their helmets with seashells, calling them spoils conquered from the sea god Neptune.",
+      "image": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "Was he mad or mocking his troops? Comment below and please like, comment, and subscribe!",
+      "narration": "Was Caligula truly losing it, or humiliating mutinous troops? Share your theory, and please like, comment, and subscribe to support the channel!",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

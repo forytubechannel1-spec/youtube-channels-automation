@@ -1,0 +1,37 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "bg_music": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-ai\\assets\\bg_music.mp3",
+  "segments": [
+    {
+      "header": "AI KA JHOOT",
+      "caption": "Kabhi kabhi AI itne yaqeen se ghalat jawab kyun deta hai?",
+      "narration": "کبھی آپ نے سوچا ہے کہ اے آئی بعض اوقات پورے اعتماد کے ساتھ غلط بات کیوں کہہ دیتا ہے؟",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-ai\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "RAG KA HAL",
+      "caption": "RAG ka matlab hai AI ko jawab dene se pehle aap ki files parhana.",
+      "narration": "اس کا حل ہے آر اے جی، یعنی ریٹریول آگمینٹڈ جنریشن۔ اس میں اے آئی اندازہ لگانے کے بجائے پہلے آپ کے اصلی دستاویزات پڑھتا ہے۔",
+      "image": ""
+    },
+    {
+      "header": "ASAL FAIDA",
+      "caption": "Company chatbots aur legal tools isi wajah se accurate rehte hain.",
+      "narration": "پہلے یہ صحیح پیراگراف ڈھونڈتا ہے اور پھر اسی کی بنیاد پر درست جواب تیار کرتا ہے۔",
+      "image": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "Kya aap RAG use karte hain? Like, comment aur subscribe zaroor karein!",
+      "narration": "کیا آپ اس ٹیکنالوجی کے بارے میں مزید جاننا چاہیں گے؟ لائک، کمنٹ اور سبسکرائب ضرور کریں۔",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-ai\\assets\\channel_banner.jpg"
+    }
+  ]
+}

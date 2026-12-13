@@ -1,0 +1,37 @@
+{
+  "channel_title": "Anjani Tareekh",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "bg_music": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-history\\assets\\bg_music.mp3",
+  "segments": [
+    {
+      "header": "COLUMBUS SE PEHLE",
+      "caption": "America pohnchne wale pehle European Columbus nahi, Vikings thay!",
+      "narration": "کرسٹوفر کولمبس سے تقریباً پانچ سو سال پہلے ہی وائیکنگز شمالی امریکہ پہنچ چکے تھے۔",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-history\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "LEIF ERIKSON",
+      "caption": "1000 AD mein Leif Erikson Greenland se maghrib ki taraf nikla.",
+      "narration": "سنہ ایک ہزار عیسوی کے قریب لیف ایرکسن گرین لینڈ سے سفر کرتے ہوئے کینیڈا کے ساحل پر پہنچے۔",
+      "image": ""
+    },
+    {
+      "header": "ASAL SABOOT",
+      "caption": "1960 mein Canada ke Newfoundland mein asli Viking basti daryaft hui.",
+      "narration": "صدیوں تک لوگ اسے کہانی سمجھتے رہے، مگر انیس سو ساٹھ میں کینیڈا سے وائیکنگز کی اصل بستی کے آثار مل گئے۔",
+      "image": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "Kya aap ko yeh baat pata thi? Like, comment aur subscribe zaroor karein!",
+      "narration": "کیا آپ کو یہ حقیقت پہلے معلوم تھی؟ کمنٹ میں بتائیں اور چینل کو سبسکرائب ضرور کریں۔",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-history\\assets\\channel_banner.jpg"
+    }
+  ]
+}

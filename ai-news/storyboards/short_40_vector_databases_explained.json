@@ -1,0 +1,37 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+0%",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "bg_music": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\bg_music.mp3",
+  "segments": [
+    {
+      "header": "AI MEMORY",
+      "caption": "How does an AI search 10 million documents in 20 milliseconds?",
+      "narration": "Keyword search fails if you say 'car' and the document says 'automobile'—that's why AI uses vector databases.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "MEANING SEARCH",
+      "caption": "Each paragraph becomes a coordinate vector; similar meanings sit nearby.",
+      "narration": "An embedding model turns every chunk of text into a coordinate vector, placing related ideas close together in math space.",
+      "image": ""
+    },
+    {
+      "header": "FAST LOOKUP",
+      "caption": "Vector indexes find nearest neighbors instantly to feed your LLM.",
+      "narration": "When you ask a question, the database grabs the closest matching paragraphs in milliseconds and hands them to the AI.",
+      "image": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "That's how RAG stays accurate! Please like, comment, and subscribe!",
+      "narration": "Want a deep dive on building your own RAG assistant? Comment below, and please like, comment, and subscribe to support the channel!",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

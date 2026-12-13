@@ -52,7 +52,7 @@ async def synth_segment_with_words(text: str, voice: str, out_mp3: Path, rate: s
     words: list[dict] = []
     audio_chunks: list[bytes] = []
 
-    for attempt in range(3):
+    for attempt in range(5):
         try:
             words = []
             audio_chunks = []
@@ -66,9 +66,9 @@ async def synth_segment_with_words(text: str, voice: str, out_mp3: Path, rate: s
                     words.append({"text": chunk["text"], "start": start, "end": start + dur})
             break
         except Exception as exc:
-            if attempt == 2:
+            if attempt == 4:
                 raise
-            print(f"TTS retry {attempt+1}/2 after error: {exc}", flush=True)
+            print(f"TTS retry {attempt+1}/4 after error: {exc}", flush=True)
             await asyncio.sleep(2 * (attempt + 1))
 
     out_mp3.write_bytes(b"".join(audio_chunks))

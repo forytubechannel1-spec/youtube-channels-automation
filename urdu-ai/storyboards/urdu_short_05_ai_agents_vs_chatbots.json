@@ -1,0 +1,37 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "bg_music": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-ai\\assets\\bg_music.mp3",
+  "segments": [
+    {
+      "header": "CHATBOT VS AGENT",
+      "caption": "Simple chatbots purane ho chuke hain—ab AI agents ka zamana hai!",
+      "narration": "سادہ چیٹ بوٹس اب پرانے ہو چکے ہیں، اب دنیا اے آئی ایجنٹس کی طرف جا رہی ہے۔",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-ai\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "ASAL FARQ",
+      "caption": "Chatbot sirf jawab deta hai—AI agent tools use kar ke kaam khatam karta hai.",
+      "narration": "چیٹ بوٹ آپ کے سوال کا جواب دے کر رک جاتا ہے، مگر اے آئی ایجنٹ کو آپ صرف مقصد بتاتے ہیں اور وہ خود قدم بہ قدم کام پورا کرتا ہے۔",
+      "image": ""
+    },
+    {
+      "header": "MISAL",
+      "caption": "Email likhne ke bajaye agent poori research aur follow-up schedule khud karta hai.",
+      "narration": "یعنی ای میل لکھوانے کے بجائے آپ اسے تحقیق کرنے، کوڈ چلانے اور شیڈول بنانے کا کام سونپ سکتے ہیں۔",
+      "image": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "Apne kaam ka konsa hissa AI ko denge? Like, comment aur subscribe karein!",
+      "narration": "آپ اپنے کام کا کون سا حصہ اے آئی ایجنٹ کو دینا چاہیں گے؟ کمنٹ میں بتائیں اور سبسکرائب کریں۔",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-ai\\assets\\channel_banner.jpg"
+    }
+  ]
+}

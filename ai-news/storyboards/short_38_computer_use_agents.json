@@ -1,0 +1,37 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+0%",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "bg_music": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\bg_music.mp3",
+  "segments": [
+    {
+      "header": "AI TAKES THE MOUSE",
+      "caption": "New AI agents don't need APIs—they literally look at your screen and click.",
+      "narration": "For years, AI automation broke whenever a website didn't offer an API. Computer Use agents skip APIs completely.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "PIXEL TO CLICK",
+      "caption": "The model takes a screenshot, finds the button coordinates, and types.",
+      "narration": "The agent takes a screenshot, spots the exact pixel coordinates of a button or form field, moves the cursor, and types like a human.",
+      "image": ""
+    },
+    {
+      "header": "WHY IT'S HUGE",
+      "caption": "Legacy enterprise tools, spreadsheets, and browsers all become automatable.",
+      "narration": "That means decades-old desktop apps and complex web dashboards can now be automated without custom integrations.",
+      "image": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "Would you let an AI control your mouse? Please like, comment, and subscribe!",
+      "narration": "Would you let an AI agent control your mouse and browser? Comment below, and please like, comment, and subscribe to support the channel!",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\ai-news\\assets\\channel_banner.jpg"
+    }
+  ]
+}

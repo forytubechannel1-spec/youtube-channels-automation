@@ -1,0 +1,37 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "bg_music": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\bg_music.mp3",
+  "segments": [
+    {
+      "header": "STRANGE DISASTER",
+      "caption": "In 1814, a 15-foot wave of beer tore through central London.",
+      "narration": "On October 17, 1814, a massive wooden vat inside a London brewery snapped its iron hoops—unleashing a tidal wave of beer.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "THE FLOOD",
+      "caption": "Over 300,000 gallons of dark porter smashed brick walls and flooded basements.",
+      "narration": "More than three hundred thousand gallons burst out at once, knocking down neighboring brewery walls and flooding nearby streets.",
+      "image": ""
+    },
+    {
+      "header": "THE VERDICT",
+      "caption": "A jury ruled the bizarre catastrophe an 'Act of God.'",
+      "narration": "Thankfully, tragedies like this led to stricter industrial tank safety laws, while the courts officially ruled the flood an Act of God.",
+      "image": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "Ever heard of a beer tsunami? Please like, comment, and subscribe!",
+      "narration": "Have you ever heard of a weirder historical disaster? Comment below, and please like, comment, and subscribe to support the channel!",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\history-facts\\assets\\channel_banner.jpg"
+    }
+  ]
+}

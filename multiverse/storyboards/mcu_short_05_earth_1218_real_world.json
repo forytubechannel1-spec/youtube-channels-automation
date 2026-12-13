@@ -1,0 +1,37 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "bg_music": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\bg_music.mp3",
+  "segments": [
+    {
+      "header": "REAL WORLD LORE",
+      "caption": "Did you know Marvel Comics gave our actual real world an official universe number?",
+      "narration": "In Marvel multiverse lore, Earth-616 is the main comics—but our real world outside the screen has a number too.",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "EARTH-1218",
+      "caption": "Our real-world universe is officially designated Earth-1218.",
+      "narration": "Marvel officially designates our reality as Earth-1218—a universe where superheroes only exist in comic books and movie theaters.",
+      "image": ""
+    },
+    {
+      "header": "WHY NO HEROES?",
+      "caption": "Marvel joked that physics in Earth-1218 makes superpowers impossible.",
+      "narration": "Writers even joked that Earth-1218's laws of physics prevent superpowers from ever working, keeping us safe from cosmic villains.",
+      "image": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "Welcome to E0 to 616 & Beyond! Please like, comment, and subscribe!",
+      "narration": "Which Marvel or DC universe would you visit first? Comment below, and please like, comment, and subscribe to support the channel!",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\channel_banner.jpg"
+    }
+  ]
+}

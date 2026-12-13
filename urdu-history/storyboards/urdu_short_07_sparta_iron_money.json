@@ -1,0 +1,37 @@
+{
+  "channel_title": "Anjani Tareekh",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "bg_music": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-history\\assets\\bg_music.mp3",
+  "segments": [
+    {
+      "header": "AJEEB QANOON",
+      "caption": "Qadeem Sparta mein sona ya chandi rakhna qanoonan jurm tha!",
+      "narration": "قدیم اسپارٹا میں گھر پر سونا یا چاندی رکھنا قانوناً جرم تھا۔",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-history\\assets\\channel_banner.jpg"
+    },
+    {
+      "header": "LOHAY KE SIKKAY",
+      "caption": "Sikkay ki jagah bhari lohay ki rods istemal hoti thin.",
+      "narration": "رشوت اور لالچ ختم کرنے کے لیے اسپارٹا میں وزنی لوہے کی سلاخیں کرنسی کے طور پر چلتی تھیں۔",
+      "image": ""
+    },
+    {
+      "header": "CHORI NA MUMKIN",
+      "caption": "Thode se paison ke liye bhi bail-gari ki zaroorat parti thi!",
+      "narration": "تھوڑی سی رقم اٹھانے کے لیے بھی بیل گاڑی کی ضرورت پڑتی تھی، جس سے چوری تقریباً ناممکن ہو گئی۔",
+      "image": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "Acha qanoon tha ya zyada sakht? Like, comment aur subscribe karein!",
+      "narration": "آپ کے خیال میں یہ قانون اچھا تھا یا بہت سخت؟ لائک، کمنٹ اور سبسکرائب ضرور کریں۔",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\urdu-history\\assets\\channel_banner.jpg"
+    }
+  ]
+}

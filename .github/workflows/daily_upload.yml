@@ -2,8 +2,8 @@ name: Daily YouTube Shorts Upload
 
 on:
   schedule:
-    # 13:00 UTC = 6:00 PM UTC+5 (prime global engagement window)
-    - cron: '0 13 * * *'
+    # 13:17 UTC = 6:17 PM PKT (off-peak minute to avoid GitHub's :00 cron queue delay)
+    - cron: '17 13 * * *'
   workflow_dispatch:
 
 permissions:

@@ -1,0 +1,41 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "DOOM IS COMING",
+      "caption": "Doom isn't just a villain, he's the Multiverse's last hope.",
+      "narration": "Everyone is hyping up RDJ\u2019s return, but they are missing the massive clue hidden in the Multiverse of Madness post-credits scene.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpdxn0jgc_/2026-12-13_1418_doom_incursion_lore_breakdown_s0.mp4"
+    },
+    {
+      "header": "INCURSION ALERT",
+      "caption": "Clea and Strange are already fighting the Doomsday event.",
+      "narration": "Remember Clea\u2019s warning? An Incursion is already destroying reality, and the Council of Kangs clearly failed to stop the collapse.",
+      "image": "",
+      "video": "/tmp/tmpdxn0jgc_/2026-12-13_1418_doom_incursion_lore_breakdown_s1.mp4"
+    },
+    {
+      "header": "BATTLEWORLD PROTOCOL",
+      "caption": "Doom will harvest dying universes to create Battleworld.",
+      "narration": "In the comics, Victor Von Doom saves existence by stitching together dying universes into Battleworld, making him a twisted savior.",
+      "image": "",
+      "video": "/tmp/tmpdxn0jgc_/2026-12-13_1418_doom_incursion_lore_breakdown_s2.mp4"
+    },
+    {
+      "header": "FATE OF 616",
+      "caption": "Is Earth-616 doomed to be just another piece of the puzzle?",
+      "narration": "If Doom is the only one 'saving' us, are the Avengers actually the villains for resisting him? Is this Doom a Stark variant or pure Von Doom? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpdxn0jgc_/2026-12-13_1418_doom_incursion_lore_breakdown_s3.mp4"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

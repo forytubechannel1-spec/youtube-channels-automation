@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "FEIGE BREAKS SILENCE",
+      "caption": "Kevin Feige just dropped massive hints about the Marvel future!",
+      "narration": "Marvel boss Kevin Feige finally sat down to discuss the massive future of the MCU. His comments about the mutants and 2028 suggest a total universe reset is coming.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmppheo_ou6/2026-12-14_1851_feige_interview_takeaway_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "THE MUTANT ERA",
+      "caption": "The mutant arrival in 2028 might change everything we know!",
+      "narration": "By mentioning 2028, Feige is aligning the mutant debut with the aftermath of Secret Wars. This confirms that the current 616 timeline is likely reaching its ultimate conclusion soon.",
+      "image": "/tmp/tmppheo_ou6/2026-12-14_1851_feige_interview_takeaway_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "GUNN CROSSOVER HINT",
+      "caption": "James Gunn and Feige are actually talking about the future!",
+      "narration": "Feige also addressed his relationship with James Gunn and the DCU. While a crossover seems far off, the doors are opening for a historic cinematic event.",
+      "image": "/tmp/tmppheo_ou6/2026-12-14_1851_feige_interview_takeaway_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "DOOMSDAY RECKONING",
+      "caption": "Doctor Doom will be the catalyst for this new reality!",
+      "narration": "Robert Downey Junior as Doom is the key to destroying the old world to make room for the new. Do you think the MCU needs a full reboot after Secret Wars? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmppheo_ou6/2026-12-14_1851_feige_interview_takeaway_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

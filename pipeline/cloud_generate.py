@@ -286,6 +286,48 @@ def list_gemini_models(api_key: str) -> list[str]:
     return (flash + other) or ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-flash-latest"]
 
 
+def _call_openai_compat_json(
+    provider: str,
+    endpoint: str,
+    api_key: str,
+    models: list[str],
+    prompt: str,
+) -> dict | None:
+    """Call an OpenAI-compatible chat completions endpoint (Groq / OpenRouter) expecting strict JSON."""
+    if not api_key:
+        return None
+    for model in models:
+        body = {
+            "model": model,
+            "messages": [
+                {"role": "system", "content": "Return strict valid JSON only. No markdown fences."},
+                {"role": "user", "content": prompt},
+            ],
+            "response_format": {"type": "json_object"},
+        }
+        req = urllib.request.Request(
+            endpoint,
+            data=json.dumps(body).encode("utf-8"),
+            headers={
+                "Content-Type": "application/json",
+                "Authorization": f"Bearer {api_key}",
+                "User-Agent": "YouTubeAutomationBot/1.0",
+            },
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=120) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            text = data["choices"][0]["message"]["content"].strip()
+            if text.startswith("```"):
+                text = text.split("\n", 1)[-1].rsplit("```", 1)[0].strip()
+            print(f"Using {provider} backup model: {model}", flush=True)
+            return json.loads(text)
+        except Exception as exc:
+            print(f"{provider} model {model} failed ({exc}), trying next...", flush=True)
+    return None
+
+
 def call_gemini(api_key: str, prompt: str) -> dict:
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
@@ -313,7 +355,32 @@ def call_gemini(api_key: str, prompt: str) -> dict:
                 last_err = exc
                 if attempt == 0:
                     time.sleep(5)
-    raise RuntimeError(f"All Gemini models failed: {last_err}")
+
+    groq_res = _call_openai_compat_json(
+        provider="Groq",
+        endpoint="https://api.groq.com/openai/v1/chat/completions",
+        api_key=os.environ.get("GROQ_API_KEY", "").strip(),
+        models=["llama-3.3-70b-versatile", "llama-3.1-8b-instant"],
+        prompt=prompt,
+    )
+    if groq_res is not None:
+        return groq_res
+
+    openrouter_res = _call_openai_compat_json(
+        provider="OpenRouter",
+        endpoint="https://openrouter.ai/api/v1/chat/completions",
+        api_key=os.environ.get("OPENROUTER_API_KEY", "").strip(),
+        models=[
+            "meta-llama/llama-3.3-70b-instruct:free",
+            "deepseek/deepseek-chat:free",
+            "qwen/qwen-2.5-72b-instruct:free",
+        ],
+        prompt=prompt,
+    )
+    if openrouter_res is not None:
+        return openrouter_res
+
+    raise RuntimeError(f"All Gemini/Groq/OpenRouter models failed: {last_err}")
 
 
 async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -> int:

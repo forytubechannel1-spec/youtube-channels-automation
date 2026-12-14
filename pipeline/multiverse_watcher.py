@@ -227,8 +227,8 @@ async def main() -> None:
             if vid in state["seen_ids"]:
                 continue
 
-            state["seen_ids"].append(vid)
             if first_seed:
+                state["seen_ids"].append(vid)
                 continue
 
             # Only react if published within the last 3 hours and under 2/day cap
@@ -236,11 +236,16 @@ async def main() -> None:
             age_hours = (now_utc - pub_dt).total_seconds() / 3600.0
             if age_hours <= 3.0 and today_count < 2 and api_key:
                 print(f"New video detected from @{h}: {entry['title']} (age={age_hours:.2f}h)", flush=True)
-                res = await react_to_video(api_key, h, entry)
+                try:
+                    res = await react_to_video(api_key, h, entry)
+                except Exception as exc:
+                    print(f"Warning: transient watcher error for {vid}, will retry next run: {exc}", flush=True)
+                    continue
                 if res:
                     uploaded_items.append(res)
                     today_count += 1
                     state["daily_counts"][today] = today_count
+            state["seen_ids"].append(vid)
 
     # Keep seen_ids bounded to last 200
     state["seen_ids"] = state["seen_ids"][-200:]

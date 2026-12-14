@@ -13,6 +13,7 @@ import datetime as dt
 import json
 import os
 import tempfile
+import time
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -268,15 +269,16 @@ def fetch_top_performing_videos(channel_key: str, uploaded_log: dict[str, str], 
 
 
 def list_gemini_models(api_key: str) -> list[str]:
-    """Return available Gemini model names that support generateContent, preferring flash models."""
+    """Return available Gemini text-generation model names, preferring flash models."""
     data = fetch_json(f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}")
     if not data:
         return ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-flash-latest"]
+    skip = ("embedding", "-tts", "-image", "robotics", "computer-use", "audio")
     candidates = []
     for m in data.get("models", []):
         if "generateContent" in m.get("supportedGenerationMethods", []):
             name = m.get("name", "").replace("models/", "")
-            if "gemini" in name and "embedding" not in name:
+            if "gemini" in name and not any(s in name for s in skip):
                 candidates.append(name)
     # Prefer flash models first, then anything else
     flash = [c for c in candidates if "flash" in c and "lite" not in c]
@@ -291,23 +293,26 @@ def call_gemini(api_key: str, prompt: str) -> dict:
     }
     models = list_gemini_models(api_key)
     last_err: Exception | None = None
-    for model in models[:5]:
+    for model in models[:8]:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
-        req = urllib.request.Request(
-            url,
-            data=json.dumps(payload).encode("utf-8"),
-            headers={"Content-Type": "application/json"},
-            method="POST",
-        )
-        try:
-            with urllib.request.urlopen(req, timeout=60) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-            print(f"Using Gemini model: {model}", flush=True)
-            text = data["candidates"][0]["content"]["parts"][0]["text"]
-            return json.loads(text)
-        except Exception as exc:
-            print(f"Model {model} failed ({exc}), trying next...", flush=True)
-            last_err = exc
+        for attempt in range(2):
+            req = urllib.request.Request(
+                url,
+                data=json.dumps(payload).encode("utf-8"),
+                headers={"Content-Type": "application/json"},
+                method="POST",
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=120) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                print(f"Using Gemini model: {model}", flush=True)
+                text = data["candidates"][0]["content"]["parts"][0]["text"]
+                return json.loads(text)
+            except Exception as exc:
+                print(f"Model {model} attempt {attempt+1}/2 failed ({exc})", flush=True)
+                last_err = exc
+                if attempt == 0:
+                    time.sleep(5)
     raise RuntimeError(f"All Gemini models failed: {last_err}")
 
 

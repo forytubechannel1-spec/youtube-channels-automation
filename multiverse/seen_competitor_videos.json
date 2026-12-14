@@ -34,7 +34,9 @@
     "T-NcHLFKA2k",
     "Lr8AejfDB3I",
     "Be7GaTmkrtU",
-    "CiPqZMt7PvU"
+    "CiPqZMt7PvU",
+    "D8TGqHnrWqo",
+    "JL3WZXWsuSg"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -46,6 +48,18 @@
         "utc_hour": 21,
         "type": "long",
         "title": "The HUNT for Gollum BREAKDOWN - Lord of the Rings Easter Egg"
+      }
+    ],
+    "NewRockstars": [
+      {
+        "utc_hour": 23,
+        "type": "long",
+        "title": "Avengers Doomsday Premiere Red Carpet Live Reaction"
+      },
+      {
+        "utc_hour": 22,
+        "type": "long",
+        "title": "NEW ROCKSTARS RUSSO BROTHERS INTERVIEW! Avengers Doomsday, D"
       }
     ]
   }

@@ -231,8 +231,14 @@ async def main() -> None:
                 state["seen_ids"].append(vid)
                 continue
 
-            # Only react if published within the last 3 hours and under 2/day cap
+            # Track competitor upload hour (UTC) & format (short vs long) for timing optimization
             pub_dt = dt.datetime.fromisoformat(entry["published"].replace("Z", "+00:00"))
+            patterns = state.setdefault("channel_patterns", {}).setdefault(h, [])
+            is_short = "#short" in entry["title"].lower() or "#short" in entry.get("description", "").lower()
+            patterns.append({"utc_hour": pub_dt.hour, "type": "short" if is_short else "long", "title": entry["title"][:60]})
+            state["channel_patterns"][h] = patterns[-30:]
+
+            # Only react if published within the last 3 hours and under 2/day cap
             age_hours = (now_utc - pub_dt).total_seconds() / 3600.0
             if age_hours <= 3.0 and today_count < 2 and api_key:
                 print(f"New video detected from @{h}: {entry['title']} (age={age_hours:.2f}h)", flush=True)

@@ -2,9 +2,9 @@ name: Weekly Long-Form Videos (4x/Week)
 
 on:
   schedule:
-    # Runs daily at 08:17 UTC (1:17 PM PKT) — cloud_long.py posts:
+    # Runs daily at 17:17 UTC (10:17 PM PKT / 12:17 PM EST / 9:17 AM PST) — cloud_long.py posts:
     #   history-facts (Mon/Wed/Fri/Sun) & ai-news (Tue/Thu/Sat/Sun)
-    - cron: '17 8 * * *'
+    - cron: '17 17 * * *'
   workflow_dispatch:
     inputs:
       channel:

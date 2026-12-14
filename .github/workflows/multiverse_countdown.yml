@@ -2,8 +2,8 @@ name: Multiverse Pre-Doomsday Countdown (Dec 15-17)
 
 on:
   schedule:
-    # Runs Dec 15, 16, 17 at 09:17 UTC (2:17 PM PKT)
-    - cron: '17 9 15,16,17 12 *'
+    # Runs Dec 15, 16, 17 at 18:17 UTC (11:17 PM PKT / 1:17 PM EST / 10:17 AM PST)
+    - cron: '17 18 15,16,17 12 *'
   workflow_dispatch:
 
 permissions:

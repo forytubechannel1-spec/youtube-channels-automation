@@ -31,15 +31,16 @@ CHANNEL_CONFIG = {
         "niche": "fascinating untold history, ancient civilizations, and surprising historical facts",
         "banner": "history-facts/assets/channel_banner.jpg",
         "default_tags": ["history facts", "untold history", "world history", "history", "shorts"],
+        "rate": "+8%",
     },
     "ai-news": {
         "channel_title": "Neural Brief",
-        "voice": "en-US-ChristopherNeural",
+        "voice": "en-US-AndrewNeural",
         "accent_rgb": [0, 212, 255],
         "niche": "AI breakthroughs, AI agents, emerging tech, and practical AI concepts",
         "banner": "ai-news/assets/channel_banner.jpg",
         "default_tags": ["ai news", "artificial intelligence", "ai tools", "future tech", "shorts"],
-        "winning_style": "Use New Rockstars / ScreenCrush / Heavy Spoilers / ComicVerse breakdown pacing: (1) 3s hidden-detail or comic-twist hook, (2) comic-book lore connection, (3) huge Avengers: Doomsday / DCU implication, (4) original commentary only—never copy any creator.",
+        "winning_style": "PROVEN VIRAL FORMULA: Explain a hot AI breakthrough, tool, or concept in 45 seconds using one instant everyday analogy (e.g. 'USB-C for AI') and a clear 'Why this changes your daily life' takeaway.",
         "rate": "+10%",
     },
     "urdu-history": {
@@ -67,8 +68,10 @@ CHANNEL_CONFIG = {
         "niche": "Marvel MCU (Avengers: Doomsday, Earth-616), DCU (Earth-0), comic book lore, Easter eggs, and pop culture breakdowns",
         "banner": "multiverse/assets/channel_banner.jpg",
         "default_tags": ["mcu", "avengers doomsday", "dcu", "marvel", "dc", "easter eggs", "shorts"],
-        "winning_style": "Use New Rockstars / ScreenCrush / Heavy Spoilers / ComicVerse breakdown pacing: (1) 3s hidden-detail or comic-twist hook, (2) comic-book lore connection, (3) huge Avengers: Doomsday / DCU implication, (4) original commentary only—never copy any creator.",
+        "winning_style": "Use HIGH-ENERGY New Rockstars / ScreenCrush / Heavy Spoilers / ComicVerse breakdown pacing: punchy short sentences with exclamation marks for hype! (1) 3s mind-blowing hidden-detail or comic-twist hook, (2) comic-book lore connection, (3) huge Avengers: Doomsday / DCU implication, (4) original commentary only—never copy any creator.",
         "rate": "+10%",
+        "pitch": "+0Hz",
+        "style": "comic",
     },
 }
 
@@ -113,6 +116,66 @@ def fetch_met_art_image(query: str, out_path: Path) -> Path | None:
                 req = urllib.request.Request(img_url, headers={"User-Agent": "YouTubeAutomationBot/1.0"})
                 with urllib.request.urlopen(req, timeout=20) as r:
                     out_path.write_bytes(r.read())
+                return out_path
+            except Exception:
+                continue
+    return None
+
+
+def fetch_comic_image(
+    query: str,
+    out_path: Path,
+    pixabay_key: str = "",
+    used_urls: set[str] | None = None,
+) -> Path | None:
+    """Download a license-free (PD/CC) comic/character visual from Wikimedia Commons or Pixabay Illustrations."""
+    if used_urls is None:
+        used_urls = set()
+    if query:
+        q = urllib.parse.quote(query)
+        wiki_url = (
+            "https://commons.wikimedia.org/w/api.php?action=query&generator=search"
+            f"&gsrnamespace=6&gsrsearch={q}&gsrlimit=12&prop=imageinfo"
+            "&iiprop=url|extmetadata|mime&iiurlwidth=1080&format=json"
+        )
+        data = fetch_json(wiki_url)
+        pages = ((data or {}).get("query") or {}).get("pages") or {}
+        for page in pages.values():
+            info_list = page.get("imageinfo") or []
+            if not info_list:
+                continue
+            info = info_list[0]
+            mime = info.get("mime", "")
+            if not mime.startswith("image/") or mime == "image/svg+xml":
+                continue
+            lic = ((info.get("extmetadata") or {}).get("LicenseShortName") or {}).get("value", "").lower()
+            if not any(k in lic for k in ("public domain", "cc0", "cc by", "cc-by")):
+                continue
+            img_url = info.get("thumburl") or info.get("url")
+            if not img_url or img_url in used_urls:
+                continue
+            try:
+                req = urllib.request.Request(img_url, headers={"User-Agent": "YouTubeAutomationBot/1.0"})
+                with urllib.request.urlopen(req, timeout=20) as r:
+                    out_path.write_bytes(r.read())
+                used_urls.add(img_url)
+                return out_path
+            except Exception:
+                continue
+
+    if pixabay_key and query:
+        q = urllib.parse.quote(query)
+        px_url = f"https://pixabay.com/api/?key={pixabay_key}&q={q}&image_type=illustration&safesearch=true&per_page=10"
+        data = fetch_json(px_url)
+        for hit in (data or {}).get("hits", []):
+            img_url = hit.get("largeImageURL") or hit.get("webformatURL")
+            if not img_url or img_url in used_urls:
+                continue
+            try:
+                req = urllib.request.Request(img_url, headers={"User-Agent": "YouTubeAutomationBot/1.0"})
+                with urllib.request.urlopen(req, timeout=20) as r:
+                    out_path.write_bytes(r.read())
+                used_urls.add(img_url)
                 return out_path
             except Exception:
                 continue
@@ -310,7 +373,8 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
         "- 'art_query': 2-3 word museum/historical search query for background art (e.g. 'ancient roman armor', 'astronomical clock')\n"
         "- 'segments': list of 4 objects, each with 'header' (2-4 uppercase words), "
         "'broll_query' (2-3 word stock video search query like 'burning fire', 'circuit board', 'ancient ruins'), "
-        "'caption' (1 short punchy sentence <= 14 words), and 'narration' (1-2 spoken sentences, ~35-55s total across 4 segments). "
+        "'comic_query' (for multiverse/comic topics: 2-3 word character/comic visual query like 'superhero comic', 'Doctor Doom cosplay', 'Superman comic'; empty string otherwise), "
+        "'caption' (1 short punchy sentence <= 14 words), and 'narration' (1-2 spoken sentences, ~35-55s total across 4 segments; use ONLY standard commas, periods, '?', and '!'—never use em-dashes '—', ellipses '...', or hyphenated name-compounds like 'Stark-level'). "
         f"{lang_rules}"
     )
 
@@ -337,18 +401,30 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
                 art_path = fetch_met_art_image(item["art_query"], art_tmp_dir / f"{stem}.jpg")
 
             segments = []
+            used_comic_urls: set[str] = set()
             for s_idx, seg in enumerate(item["segments"][:4]):
                 broll_path = None
+                comic_path = None
                 broll_q = seg.get("broll_query", "")
-                if broll_q and (pexels_key or pixabay_key):
+                comic_q = seg.get("comic_query", "")
+                if channel_key == "multiverse" and s_idx in (1, 2) and (comic_q or broll_q):
+                    comic_out = art_tmp_dir / f"{stem}_comic_{s_idx}.jpg"
+                    comic_path = fetch_comic_image(comic_q or broll_q, comic_out, pixabay_key=pixabay_key, used_urls=used_comic_urls)
+                if not comic_path and broll_q and (pexels_key or pixabay_key):
                     clip_out = art_tmp_dir / f"{stem}_s{s_idx}.mp4"
                     broll_path = fetch_pexels_video(pexels_key, broll_q, clip_out) or fetch_pixabay_video(pixabay_key, broll_q, clip_out)
+                if channel_key == "multiverse" and not broll_path and not comic_path and (comic_q or broll_q):
+                    comic_out = art_tmp_dir / f"{stem}_comic_{s_idx}.jpg"
+                    comic_path = fetch_comic_image(comic_q or broll_q, comic_out, pixabay_key=pixabay_key, used_urls=used_comic_urls)
 
                 img = ""
-                if s_idx == 1 and art_path:
+                if comic_path:
+                    img = str(comic_path)
+                elif s_idx == 1 and art_path:
                     img = str(art_path)
                 elif s_idx in (0, 3):
                     img = banner_rel
+                seg_rate = "+14%" if (channel_key == "multiverse" and s_idx == 0) else ("+6%" if (channel_key == "multiverse" and s_idx in (1, 2)) else cfg.get("rate", "+0%"))
                 segments.append(
                     {
                         "header": seg["header"],
@@ -356,6 +432,7 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
                         "narration": seg["narration"],
                         "image": img,
                         "video": str(broll_path) if broll_path else "",
+                        "rate": seg_rate,
                     }
                 )
 
@@ -363,6 +440,8 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
                 "channel_title": cfg["channel_title"],
                 "voice": cfg["voice"],
                 "rate": cfg.get("rate", "+0%"),
+                "pitch": cfg.get("pitch", "+0Hz"),
+                "style": cfg.get("style", "default"),
                 "accent_rgb": cfg["accent_rgb"],
                 "segments": segments,
             }

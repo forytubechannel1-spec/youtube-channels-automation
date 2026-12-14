@@ -12,6 +12,7 @@ from __future__ import annotations
 import argparse
 import asyncio
 import json
+import re
 import subprocess
 import tempfile
 import textwrap
@@ -19,7 +20,7 @@ from pathlib import Path
 
 import edge_tts
 import imageio_ffmpeg
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageEnhance, ImageFont
 
 WIDTH = 1080
 HEIGHT = 1920
@@ -47,7 +48,28 @@ def format_ass_time(seconds: float) -> str:
     return f"{h}:{m:02d}:{s:05.2f}"
 
 
-async def synth_segment_with_words(text: str, voice: str, out_mp3: Path, rate: str = "+0%") -> tuple[float, list[dict]]:
+def normalize_tts_text(text: str) -> str:
+    """Ensure comic universe numbers are pronounced digit-by-digit (e.g. Earth-616 -> Earth six one six)."""
+    digit_map = {"0": "zero", "1": "one", "2": "two", "3": "three", "4": "four", "5": "five", "6": "six", "7": "seven", "8": "eight", "9": "nine"}
+
+    def _repl(m: re.Match[str]) -> str:
+        num = m.group(1)
+        if num == "1218":
+            return "Earth twelve eighteen"
+        if len(num) <= 3:
+            return "Earth " + " ".join(digit_map[d] for d in num)
+        return f"Earth {num}"
+
+    return re.sub(r"\bEarth[-\s](\d{1,4})\b", _repl, text)
+
+
+async def synth_segment_with_words(
+    text: str,
+    voice: str,
+    out_mp3: Path,
+    rate: str = "+0%",
+    pitch: str = "+0Hz",
+) -> tuple[float, list[dict]]:
     """Synthesize speech and capture WordBoundary timings from edge-tts (with retries)."""
     words: list[dict] = []
     audio_chunks: list[bytes] = []
@@ -56,7 +78,7 @@ async def synth_segment_with_words(text: str, voice: str, out_mp3: Path, rate: s
         try:
             words = []
             audio_chunks = []
-            communicate = edge_tts.Communicate(text, voice, rate=rate)
+            communicate = edge_tts.Communicate(normalize_tts_text(text), voice, rate=rate, pitch=pitch)
             async for chunk in communicate.stream():
                 if chunk["type"] == "audio":
                     audio_chunks.append(chunk["data"])
@@ -155,24 +177,44 @@ def make_gradient_bg(accent_rgb: tuple[int, int, int]) -> Image.Image:
     return img
 
 
-def prepare_bg_image(image_path: Path | None, accent_rgb: tuple[int, int, int]) -> Image.Image:
+def prepare_bg_image(image_path: Path | None, accent_rgb: tuple[int, int, int], style: str = "default") -> Image.Image:
     if image_path and image_path.exists():
         src = Image.open(image_path).convert("RGB")
-        src_ratio = src.width / src.height
-        tgt_ratio = WIDTH / HEIGHT
-        if src_ratio > tgt_ratio:
-            new_h = HEIGHT
-            new_w = int(HEIGHT * src_ratio)
+        if "banner" in image_path.stem.lower() and src.width > src.height:
+            # Fit wide channel banners cleanly inside the 9:16 frame so logo/tagline text is never cropped.
+            out = make_gradient_bg(accent_rgb)
+            fit_w = WIDTH - 72
+            fit_h = int(fit_w * (src.height / src.width))
+            resized = src.resize((fit_w, fit_h), Image.Resampling.LANCZOS)
+            y_pos = (HEIGHT - fit_h) // 2
+            out.paste(resized, (36, y_pos))
         else:
-            new_w = WIDTH
-            new_h = int(WIDTH / src_ratio)
-        resized = src.resize((new_w, new_h), Image.Resampling.LANCZOS)
-        left = (new_w - WIDTH) // 2
-        top = (new_h - HEIGHT) // 2
-        bg = resized.crop((left, top, left + WIDTH, top + HEIGHT))
-        overlay = Image.new("RGB", (WIDTH, HEIGHT), (0, 0, 0))
-        return Image.blend(bg, overlay, 0.32)
-    return make_gradient_bg(accent_rgb)
+            src_ratio = src.width / src.height
+            tgt_ratio = WIDTH / HEIGHT
+            if src_ratio > tgt_ratio:
+                new_h = HEIGHT
+                new_w = int(HEIGHT * src_ratio)
+            else:
+                new_w = WIDTH
+                new_h = int(WIDTH / src_ratio)
+            resized = src.resize((new_w, new_h), Image.Resampling.LANCZOS)
+            left = (new_w - WIDTH) // 2
+            top = (new_h - HEIGHT) // 2
+            bg = resized.crop((left, top, left + WIDTH, top + HEIGHT))
+            if style == "comic":
+                bg = ImageEnhance.Contrast(bg).enhance(1.22)
+                bg = ImageEnhance.Color(bg).enhance(1.35)
+            overlay = Image.new("RGB", (WIDTH, HEIGHT), (0, 0, 0))
+            out = Image.blend(bg, overlay, 0.28 if style == "comic" else 0.32)
+    else:
+        out = make_gradient_bg(accent_rgb)
+
+    if style == "comic":
+        draw = ImageDraw.Draw(out)
+        # Bold comic-book ink panel border + accent inner trim
+        draw.rectangle([18, 18, WIDTH - 19, HEIGHT - 19], outline=(0, 0, 0), width=14)
+        draw.rectangle([32, 32, WIDTH - 33, HEIGHT - 33], outline=accent_rgb, width=4)
+    return out
 
 
 async def build_short(storyboard_path: Path, out_mp4: Path) -> None:
@@ -180,6 +222,8 @@ async def build_short(storyboard_path: Path, out_mp4: Path) -> None:
     channel_title = data["channel_title"]
     voice = data.get("voice", "en-US-AndrewNeural")
     rate = data.get("rate", "+0%")
+    pitch = data.get("pitch", "+0Hz")
+    style = data.get("style", "default")
     accent_rgb = tuple(data.get("accent_rgb", [0, 212, 255]))
     segments = data["segments"]
     bg_music = Path(data["bg_music"]) if data.get("bg_music") and Path(data["bg_music"]).exists() else None
@@ -194,7 +238,9 @@ async def build_short(storyboard_path: Path, out_mp4: Path) -> None:
         for idx, seg in enumerate(segments):
             print(f"[{idx+1}/{len(segments)}] Synthesizing voiceover + word timings...", flush=True)
             audio_path = tmp_dir / f"seg_{idx:02d}.mp3"
-            dur, words = await synth_segment_with_words(seg["narration"], voice, audio_path, rate=rate)
+            seg_rate = seg.get("rate", rate)
+            seg_pitch = seg.get("pitch", pitch)
+            dur, words = await synth_segment_with_words(seg["narration"], voice, audio_path, rate=seg_rate, pitch=seg_pitch)
 
             ass_path = tmp_dir / f"seg_{idx:02d}.ass"
             write_ass_subtitles(
@@ -213,9 +259,14 @@ async def build_short(storyboard_path: Path, out_mp4: Path) -> None:
 
             print(f"[{idx+1}/{len(segments)}] Encoding {dur:.1f}s segment ({'B-roll' if video_clip else 'image'})...", flush=True)
             if video_clip:
+                eq_filter = (
+                    "eq=brightness=-0.06:contrast=1.16:saturation=1.28,vignette=PI/4,fade=t=in:st=0:d=0.16:color=white"
+                    if style == "comic"
+                    else "eq=brightness=-0.10,fade=t=in:st=0:d=0.12"
+                )
                 vf = (
                     f"scale={WIDTH}:{HEIGHT}:force_original_aspect_ratio=increase,"
-                    f"crop={WIDTH}:{HEIGHT},eq=brightness=-0.12,format=yuv420p,ass='{ass_escaped}'"
+                    f"crop={WIDTH}:{HEIGHT},{eq_filter},format=yuv420p,ass='{ass_escaped}'"
                 )
                 cmd = [
                     ffmpeg, "-y", "-stream_loop", "-1", "-i", str(video_clip), "-i", str(audio_path),
@@ -226,16 +277,47 @@ async def build_short(storyboard_path: Path, out_mp4: Path) -> None:
                 ]
             else:
                 img_path = Path(seg["image"]) if seg.get("image") else None
-                bg = prepare_bg_image(img_path, accent_rgb)
+                bg = prepare_bg_image(img_path, accent_rgb, style=style)
                 slide_png = tmp_dir / f"slide_{idx:02d}.png"
                 bg.save(slide_png, "PNG")
-                vf = f"scale={WIDTH}:{HEIGHT},format=yuv420p,ass='{ass_escaped}'"
-                cmd = [
-                    ffmpeg, "-y", "-loop", "1", "-framerate", str(FPS), "-i", str(slide_png), "-i", str(audio_path),
-                    "-vf", vf,
-                    "-c:v", "libx264", "-preset", "ultrafast", "-tune", "stillimage", "-c:a", "aac", "-b:a", "192k",
-                    "-shortest", str(seg_mp4),
-                ]
+                if style == "comic":
+                    is_banner = bool(img_path and "banner" in img_path.stem.lower())
+                    if is_banner:
+                        zp = (
+                            f"zoompan=z='min(1.00+0.0004*on,1.04)':d=1:"
+                            f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':"
+                            f"s={WIDTH}x{HEIGHT}:fps={FPS}"
+                        )
+                    elif idx % 2 == 0:
+                        zp = (
+                            f"zoompan=z='min(1.04+0.0020*on,1.22)':d=1:"
+                            f"x='iw/2-(iw/zoom/2)+16*sin(on/18)':y='ih/2-(ih/zoom/2)+10*cos(on/22)':"
+                            f"s={WIDTH}x{HEIGHT}:fps={FPS}"
+                        )
+                    else:
+                        zp = (
+                            f"zoompan=z='max(1.20-0.0016*on,1.04)':d=1:"
+                            f"x='iw/2-(iw/zoom/2)-18*sin(on/20)':y='ih/2-(ih/zoom/2)':"
+                            f"s={WIDTH}x{HEIGHT}:fps={FPS}"
+                        )
+                    vf = (
+                        f"{zp},vignette=PI/4,fade=t=in:st=0:d=0.16:color=white,"
+                        f"format=yuv420p,ass='{ass_escaped}'"
+                    )
+                    cmd = [
+                        ffmpeg, "-y", "-loop", "1", "-framerate", str(FPS), "-i", str(slide_png), "-i", str(audio_path),
+                        "-vf", vf,
+                        "-c:v", "libx264", "-preset", "ultrafast", "-c:a", "aac", "-b:a", "192k",
+                        "-shortest", str(seg_mp4),
+                    ]
+                else:
+                    vf = f"scale={WIDTH}:{HEIGHT},format=yuv420p,ass='{ass_escaped}'"
+                    cmd = [
+                        ffmpeg, "-y", "-loop", "1", "-framerate", str(FPS), "-i", str(slide_png), "-i", str(audio_path),
+                        "-vf", vf,
+                        "-c:v", "libx264", "-preset", "ultrafast", "-tune", "stillimage", "-c:a", "aac", "-b:a", "192k",
+                        "-shortest", str(seg_mp4),
+                    ]
 
             subprocess.run(cmd, check=True, capture_output=True)
             seg_videos.append(seg_mp4)

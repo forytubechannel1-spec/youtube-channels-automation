@@ -19,6 +19,7 @@ from pathlib import Path
 from cloud_generate import (
     CHANNEL_CONFIG,
     call_gemini,
+    fetch_comic_image,
     fetch_pexels_video,
     fetch_pixabay_video,
 )
@@ -92,14 +93,15 @@ async def react_to_video(api_key: str, handle: str, entry: dict) -> dict | None:
         f"Context snippet: {entry['description']}\n\n"
         "Write 1 ORIGINAL, high-retention 45-second YouTube Short for 'E0 to 616 & Beyond' riding this exact trending topic.\n"
         "RULES: Do NOT copy their script or phrasing. Provide an original comic-book lore angle, hidden implication, or 'What This Means for Avengers: Doomsday / DCU' breakdown.\n"
-        "Style: Fast-paced New Rockstars / ScreenCrush / Heavy Spoilers energy.\n"
+        "Style: HIGH-ENERGY, fast-paced New Rockstars / ScreenCrush / Heavy Spoilers energy with punchy short sentences and exclamation marks!\n"
         "Return strict JSON with key 'shorts' containing a 1-element list with:\n"
         "- 'slug': short lowercase underscore slug\n"
         "- 'title': catchy YouTube Short title under 85 chars ending with #shorts\n"
         "- 'description': 1-2 sentence description with 3 hashtags\n"
         "- 'segments': list of 4 objects, each with 'header' (2-4 uppercase words), "
         "'broll_query' (2-3 word stock video query like 'red nebula', 'superhero city', 'comic book', 'dark portal'), "
-        "'caption' (1 short punchy sentence <= 14 words), and 'narration' (1-2 spoken sentences, ending with a debate question and: "
+        "'comic_query' (2-3 word license-free character/comic visual query like 'Doctor Doom cosplay', 'superhero comic', 'Superman comic'), "
+        "'caption' (1 short punchy sentence <= 14 words), and 'narration' (1-2 spoken sentences; use ONLY standard commas, periods, '?', and '!'—never use em-dashes '—', ellipses '...', or hyphenated name-compounds; ending with a debate question and: "
         "'Please like, comment, and subscribe to get more info like this, and support the channel!')."
     )
 
@@ -124,19 +126,31 @@ async def react_to_video(api_key: str, handle: str, entry: dict) -> dict | None:
     with tempfile.TemporaryDirectory() as tmp:
         tmp_dir = Path(tmp)
         segments = []
+        used_comic_urls: set[str] = set()
         for s_idx, seg in enumerate(item["segments"][:4]):
             broll_path = None
+            comic_path = None
             broll_q = seg.get("broll_query", "")
-            if broll_q and (pexels_key or pixabay_key):
+            comic_q = seg.get("comic_query", "")
+            if s_idx in (1, 2) and (comic_q or broll_q):
+                comic_out = tmp_dir / f"{stem}_comic_{s_idx}.jpg"
+                comic_path = fetch_comic_image(comic_q or broll_q, comic_out, pixabay_key=pixabay_key, used_urls=used_comic_urls)
+            if not comic_path and broll_q and (pexels_key or pixabay_key):
                 clip_out = tmp_dir / f"{stem}_s{s_idx}.mp4"
                 broll_path = fetch_pexels_video(pexels_key, broll_q, clip_out) or fetch_pixabay_video(pixabay_key, broll_q, clip_out)
+            if not broll_path and not comic_path and (comic_q or broll_q):
+                comic_out = tmp_dir / f"{stem}_comic_{s_idx}.jpg"
+                comic_path = fetch_comic_image(comic_q or broll_q, comic_out, pixabay_key=pixabay_key, used_urls=used_comic_urls)
+            img = str(comic_path) if comic_path else (banner_rel if s_idx in (0, 3) else "")
+            seg_rate = "+14%" if s_idx == 0 else ("+6%" if s_idx in (1, 2) else cfg.get("rate", "+10%"))
             segments.append(
                 {
                     "header": seg["header"],
                     "caption": seg["caption"],
                     "narration": seg["narration"],
-                    "image": banner_rel if s_idx in (0, 3) else "",
+                    "image": img,
                     "video": str(broll_path) if broll_path else "",
+                    "rate": seg_rate,
                 }
             )
 
@@ -144,6 +158,8 @@ async def react_to_video(api_key: str, handle: str, entry: dict) -> dict | None:
             "channel_title": cfg["channel_title"],
             "voice": cfg["voice"],
             "rate": cfg.get("rate", "+10%"),
+            "pitch": cfg.get("pitch", "+0Hz"),
+            "style": cfg.get("style", "comic"),
             "accent_rgb": cfg["accent_rgb"],
             "segments": segments,
         }

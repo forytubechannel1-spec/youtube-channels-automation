@@ -37,8 +37,9 @@ def main() -> None:
     log_text = LOG_FILE.read_text(encoding="utf-8", errors="replace") if LOG_FILE.exists() else "No log file captured."
     tail_lines = "\n".join(log_text.splitlines()[-80:])
 
+    workflow_name = os.environ.get("GITHUB_WORKFLOW", "Daily Workflow")
     msg = EmailMessage()
-    msg["Subject"] = "YouTube Automation Hiccup — Daily Workflow Failed (Logs Attached)"
+    msg["Subject"] = f"YouTube Automation Hiccup — {workflow_name} Failed (Logs Attached)"
     msg["From"] = sender
     msg["To"] = recipient
     msg.set_content(

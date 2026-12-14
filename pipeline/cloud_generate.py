@@ -242,7 +242,7 @@ def fetch_ai_news_context() -> list[str]:
 
 
 def fetch_top_performing_videos(channel_key: str, uploaded_log: dict[str, str], api_key: str) -> list[str]:
-    """Fetch public view counts for uploaded videos of a channel and return top performers."""
+    """Fetch public view counts for uploaded videos of a channel via OAuth and return top performers."""
     vid_ids: list[tuple[str, str]] = []
     for key, vid_id in uploaded_log.items():
         if key.startswith(f"{channel_key}/"):
@@ -250,17 +250,19 @@ def fetch_top_performing_videos(channel_key: str, uploaded_log: dict[str, str], 
     if not vid_ids:
         return []
 
-    # Query YouTube Data API v3 videos.list (up to 50 IDs, 1 quota unit)
-    ids_param = ",".join(vid for _, vid in vid_ids[-50:])
-    url = f"https://www.googleapis.com/youtube/v3/videos?part=snippet,statistics&id={ids_param}&key={api_key}"
-    data = fetch_json(url)
     ranked: list[tuple[int, str]] = []
-    if data and data.get("items"):
-        for item in data["items"]:
+    try:
+        from upload_youtube import get_youtube_service
+
+        youtube = get_youtube_service(channel_key)
+        resp = youtube.videos().list(part="snippet,statistics", id=",".join(vid for _, vid in vid_ids[-50:])).execute()
+        for item in resp.get("items", []):
             title = item.get("snippet", {}).get("title", "")
             views = int(item.get("statistics", {}).get("viewCount", 0))
             if title:
                 ranked.append((views, title))
+    except Exception as exc:
+        print(f"Warning: could not fetch YouTube stats for {channel_key}: {exc}", flush=True)
     ranked.sort(reverse=True)
     return [f"{title} ({views} views)" for views, title in ranked[:5]]
 
@@ -420,9 +422,9 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
                 img = ""
                 if comic_path:
                     img = str(comic_path)
-                elif s_idx == 1 and art_path:
+                elif s_idx in (0, 1) and art_path:
                     img = str(art_path)
-                elif s_idx in (0, 3):
+                elif s_idx == 3:
                     img = banner_rel
                 seg_rate = "+14%" if (channel_key == "multiverse" and s_idx == 0) else ("+6%" if (channel_key == "multiverse" and s_idx in (1, 2)) else cfg.get("rate", "+0%"))
                 segments.append(

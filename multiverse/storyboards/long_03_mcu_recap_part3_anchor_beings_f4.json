@@ -1,78 +1,210 @@
 {
   "channel_title": "E0 to 616 & Beyond",
   "voice": "en-US-AndrewNeural",
-  "rate": "+8%",
+  "rate": "+0%",
   "accent_rgb": [244, 63, 94],
   "bg_music": "multiverse/assets/bg_music.mp3",
   "thumbnail_bg": "multiverse/assets/comics/anchor_being_comic.jpg",
   "thumbnail_title": "MCU RECAP PART 3",
-  "thumbnail_subtitle": "ANCHOR BEINGS & FANTASTIC FOUR",
+  "thumbnail_subtitle": "15-MIN ANCHOR BEINGS & F4",
   "chapters": [
     {
-      "chapter": "CHAPTER 1: THE FINAL PIECE OF THE PUZZLE",
-      "headline": "2 Days Until Avengers Doomsday",
+      "chapter": "CHAPTER 1: TWO DAYS UNTIL DOOMSDAY",
+      "headline": "Anchor Beings, The Void & Fantastic Four",
       "bullets": [
-        "Part 3 of our Road to Doomsday",
-        "Anchor Beings and timeline decay",
-        "How the Fantastic Four enter the fight"
+        "Part 3 of our 1-hour Road to Doomsday",
+        "Deadpool & Wolverine's universe rules",
+        "How Marvel's First Family enters the MCU"
       ],
       "image": "multiverse/assets/comics/anchor_being_comic.jpg",
-      "narration": "We are just two days away from Avengers Doomsday! In Parts 1 and 2, we covered how Endgame, Loki, Wanda, and Spider-Man shattered the Sacred Timeline and triggered Incursions. Today in Part 3, we uncover the ticking time bomb introduced in Deadpool and Wolverine, Anchor Beings, and explain how Marvel's First Family, the Fantastic Four, bridge directly into Doctor Doom's arrival."
+      "narration": "We are just two days away from Avengers Doomsday! Welcome back to Part 3 of our four-part, one-hour Road to Doomsday breakdown on E0 to 616 and Beyond. In Part 1, we covered how Endgame and Loki shattered the Sacred Timeline. In Part 2, we traced how Wanda, Spider-Man, Doctor Strange, and Monica Rambeau cracked Earth-616 open and bridged it to the X-Men universe. Today in Part 3, we tackle the final two game-changing pillars before Victor Von Doom takes center stage: the terrifying Anchor Being rule introduced in Deadpool and Wolverine, what the Void tells us about Secret Wars Battleworld, and why the Fantastic Four's retro-futuristic Earth is the ultimate catalyst for Doctor Doom."
     },
     {
-      "chapter": "CHAPTER 2: ANCHOR BEINGS EXPLAINED",
-      "headline": "Why One Hero Holds a Universe Together",
+      "chapter": "CHAPTER 2: PARADOX AND EARTH-10005",
+      "headline": "Deadpool Visits the Post-Loki TVA",
       "bullets": [
-        "Introduced by TVA agent Paradox",
-        "Anchor Being death triggers slow decay",
-        "Takes centuries unless accelerated"
+        "Wade Wilson tried joining Earth-616 Avengers",
+        "TVA agent Paradox wanted to prune 10005",
+        "TVA now forbids unapproved timeline pruning"
       ],
       "image": "multiverse/assets/comics/doom_comic.jpg",
-      "narration": "In Deadpool and Wolverine, rogue TVA agent Paradox kidnapped Wade Wilson and revealed a terrifying secret about how realities survive. Every universe has an Anchor Being, a figure of such massive importance that when they die, their entire timeline begins decaying from the inside out. For Earth-10005, that Anchor Being was Logan, whose heroic sacrifice in the movie Logan doomed his universe to slow unraveling."
+      "narration": "Deadpool and Wolverine opened with Wade Wilson using Cable's repaired time-travel device to jump straight into Earth-616, hoping Happy Hogan would let him join the Avengers in 2018. Rejected and depressed, Wade returned to his own Fox X-Men universe, Earth-10005, and retired from being Deadpool. Six years later, armed TVA Minutemen kicked down his door and dragged him before Mr Paradox, a rogue TVA executive who was sick of the reformed TVA's passive monitoring policy after Loki Season 2. Paradox offered Wade a tempting shortcut: jump permanently to Earth-616 before Paradox fired an illegal Time Ripper to accelerate the death of Earth-10005, putting a dying timeline out of its misery."
     },
     {
-      "chapter": "CHAPTER 3: EARTH-616'S ANCHOR CRISIS",
-      "headline": "Did Tony Stark's Death Doomed 616?",
+      "chapter": "CHAPTER 3: ANCHOR BEINGS EXPLAINED",
+      "headline": "One Death Can Unravel an Entire Reality",
       "bullets": [
-        "Iron Man sacrificed himself in Endgame",
-        "No clear replacement Anchor confirmed",
-        "Leaves Earth-616 open to Doom"
+        "Anchor Being sustains a universe's health",
+        "Logan's death doomed Earth-10005",
+        "Decay normally takes thousands of years"
       ],
       "image": "multiverse/assets/comics/magic_tech_comic.jpg",
-      "narration": "Now ask yourself the biggest question heading into Avengers Doomsday: who was Earth-616's Anchor Being? Almost every sign points to Tony Stark, the hero who launched the MCU and sacrificed himself in Endgame. If Earth-616's Anchor Being is gone, our main universe could already be quietly decaying, making it desperate for a savior or vulnerable to someone wearing Tony's face: Victor Von Doom."
+      "narration": "To justify his Time Ripper plan, Paradox pulled up a glowing hologram of Earth-10005 and dropped one of the biggest lore bombs in Marvel history: Anchor Beings. According to Paradox, every universe has an Anchor Being, an entity of such monumental narrative and cosmic weight that when they die, their entire reality begins decaying from the inside out. For Earth-10005, that Anchor Being was Logan, whose brutal sacrifice at the end of the film Logan left his timeline rotting. Normally, that decay takes thousands of years, which is why the TVA planned to let Earth-10005 fade slowly while Loki held the branches. Paradox simply wanted to speed up the clock, unaware that Wade Wilson was crazy enough to dig up Logan's adamantium skeleton and go looking for a replacement Wolverine."
     },
     {
-      "chapter": "CHAPTER 4: THE VOID AT THE END OF TIME",
-      "headline": "Where Pruned Heroes & Variants Survive",
+      "chapter": "CHAPTER 4: WHO IS EARTH-616'S ANCHOR?",
+      "headline": "Did Tony Stark's Death Start 616's Decay?",
       "bullets": [
-        "Trash heap of dead universes",
-        "Home to Cassandra Nova and Alioth",
-        "Major Secret Wars Battleworld parallel"
+        "Iron Man launched the entire MCU",
+        "Sacrificed himself in Avengers Endgame",
+        "Leaves a massive power vacuum for Doom"
       ],
       "image": "multiverse/assets/comics/incursion_comic.jpg",
-      "narration": "Deadpool and Wolverine also gave us our closest look yet at the Void, the cosmic wasteland at the End of Time where pruned heroes, forgotten Fox characters, and broken timelines are dumped before Alioth devours them. In Marvel Comics, Battleworld in Secret Wars was built from the surviving fragments of destroyed Earths stitched together by Doctor Doom. The Void is essentially the MCU's prototype for Battleworld."
+      "narration": "The moment fans heard the term Anchor Being, one chilling question echoed across the entire fandom: who is Earth-616's Anchor Being? Think about it. Tony Stark started the MCU in 2008, built the Avengers, invented time travel in Endgame, and died snapping Thanos out of existence. If Tony Stark was Earth-616's Anchor Being, then Earth-616 has been quietly decaying since 2023! Even if another hero like Peter Parker, Doctor Strange, or Captain America stepped up, Earth-616 has zero unified Avengers leadership right now, its Sorcerer Supreme is off in the Dark Dimension, and its borders are cracked by Incursions. That weakness is the exact reason someone wearing Tony Stark's face can walk onto Earth-616 in Avengers Doomsday and claim only he can save reality."
     },
     {
-      "chapter": "CHAPTER 5: THE FANTASTIC FOUR CONNECTION",
-      "headline": "A Retro-Futuristic Alternate Earth",
+      "chapter": "CHAPTER 5: INSIDE THE VOID",
+      "headline": "Forgotten Heroes and Cassandra Nova",
       "bullets": [
-        "Set in a 1960s-inspired retro world",
-        "Reed Richards is Doom's ultimate rival",
-        "Galactus threat pushes them to 616"
+        "Pruned worlds pile up in the Void",
+        "Cassandra Nova ruled from Giant-Man's skull",
+        "Blade, Elektra, Gambit & X-23 survived"
       ],
       "image": "multiverse/assets/comics/earth_1218_comic.jpg",
-      "narration": "You cannot tell a Doctor Doom story without the Fantastic Four! Marvel's First Family, Reed Richards, Sue Storm, Johnny Storm, and Ben Grimm, come from a stylized retro-futuristic alternate universe threatened by Galactus. In comics lore, Reed Richards is Victor Von Doom's greatest intellectual rival, and Doom's obsession with proving himself superior to Reed drives almost every scheme he builds. As their world collides with Earth-616, the Fantastic Four become key players in Doomsday."
+      "narration": "When Paradox pruned Wade and a disillusioned Worst Wolverine variant, both landed in the Void at the End of Time. There we saw what happens to abandoned universes: inside the giant corpse of an Ant-Man variant, Charles Xavier's telepathic twin sister Cassandra Nova ruled a wasteland of variants alongside Pyro, Sabretooth, and Toad. Meanwhile, a resistance team of forgotten Fox and New Line heroes, Wesley Snipes' Blade, Jennifer Garner's Elektra, Channing Tatum's Gambit, and Dafne Keen's X-23, fought just to stay alive under Alioth's shadow. Notice how seamlessly Deadpool and Wolverine proved that any Fox or Sony character can return through the Void, setting the stage for massive cameo crossovers in Doomsday and Secret Wars."
     },
     {
-      "chapter": "CHAPTER 6: COMING TOMORROW IN PART 4",
-      "headline": "Tomorrow: Who Is Doctor Doom?",
+      "chapter": "CHAPTER 6: THE TIME RIPPER AND B-15",
+      "headline": "How Deadpool and Wolverine Saved 10005",
+      "bullets": [
+        "Cassandra tried using Time Ripper on all Earths",
+        "Wade and Logan bridged the antimatter circuit",
+        "Hunter B-15 restored Earth-10005's stability"
+      ],
+      "image": "multiverse/assets/comics/dcu_earth0_comic.jpg",
+      "narration": "Betrayed by Paradox, Cassandra Nova seized control of the Time Ripper in the subway beneath Earth-10005, planning to vaporize every single timeline in the multiverse until only the Void remained. Holding hands to complete the matter-and-antimatter circuit, Deadpool and Wolverine survived the blast, overloaded the Time Ripper, and vaporized Cassandra Nova. Afterward, TVA leader Hunter B-15 arrived, arrested Paradox, and confirmed something extraordinary: by teaming up to save an entire universe, Logan and Wade had stabilized Earth-10005 and stopped its decay! Even better, B-15's TVA now knows an Anchor Being can be replaced or a timeline healed, a crucial rule when Earth-616 faces collapse in Doomsday."
+    },
+    {
+      "chapter": "CHAPTER 7: THE CAPTAIN AMERICA & THUNDERBOLTS ERA",
+      "headline": "Earth-616's Fractured Avengers Lineup",
+      "bullets": [
+        "Sam Wilson rebuilding the Avengers",
+        "New Avengers / Thunderbolts team formed",
+        "Zero preparation for a multiversal war"
+      ],
+      "image": "multiverse/assets/comics/anchor_being_comic.jpg",
+      "narration": "While cosmic chaos brewed across realities, what was happening back on Earth-616? Since Endgame, there has been no active Avengers team. Sam Wilson stepped up as the new Captain America, grappling with global politics, Adamantium discoveries on Tiamut's corpse in the Indian Ocean, and rebuilding an Avengers roster from scratch. Meanwhile, Valentina Allegra de Fontaine assembled her own morally gray squad of super-soldiers and operatives, Yelena Belova, Bucky Barnes, Red Guardian, US Agent, and Sentry. On paper, Earth-616 has plenty of brave fighters, yet they are divided into competing factions and completely focused on street-level or geopolitical threats, blind to the cosmic storm racing toward them."
+    },
+    {
+      "chapter": "CHAPTER 8: MEET THE FANTASTIC FOUR",
+      "headline": "Marvel's First Family From a Retro Earth",
+      "bullets": [
+        "Reed, Sue, Johnny, and Ben Grimm",
+        "1960s-inspired retro-futuristic universe",
+        "Reed Richards is Doom's ultimate rival"
+      ],
+      "image": "multiverse/assets/comics/magic_tech_comic.jpg",
+      "narration": "Now enter the single most important team for Doctor Doom's story: The Fantastic Four! Introduced in their own stylized, 1960s-inspired retro-futuristic alternate universe, Reed Richards, Sue Storm, Johnny Storm, and Ben Grimm are celebrated scientific explorers and celebrity heroes on their Earth. Unlike Earth-616's Avengers, who grew out of SHIELD and Stark Industries, the Fantastic Four are a tight-knit family powered by cosmic radiation. More importantly, in sixty years of Marvel Comics history, Reed Richards is Victor Von Doom's greatest rival. Every invention Reed builds, every universe Reed studies, Doom is obsessed with outsmarting him, and that rivalry is the emotional engine driving the Road to Doomsday."
+    },
+    {
+      "chapter": "CHAPTER 9: GALACTUS AND MULTIVERSE ESCAPE",
+      "headline": "Why the Fantastic Four Leave Their World",
+      "bullets": [
+        "Galactus and Silver Surfer threaten their Earth",
+        "Reed's multiverse science opens a bridge",
+        "Sets up their arrival on Earth-616"
+      ],
+      "image": "multiverse/assets/comics/doom_comic.jpg",
+      "narration": "On the Fantastic Four's home Earth, the cosmic devourer Galactus and his herald, the Silver Surfer, pose an existential threat far bigger than anything a single planet can easily fight. Using his unmatched intellect, Reed Richards studies dimensional physics and multiversal bridges, the exact kind of science that leads directly into Incursions and crossovers with Earth-616. Whether their universe is threatened by Galactus, falls to an Incursion, or becomes the exact birthplace of Robert Downey Junior's Victor Von Doom, the Fantastic Four's arrival on Earth-616 brings both their cosmic warning and Doom himself straight to the Avengers' doorstep."
+    },
+    {
+      "chapter": "CHAPTER 10: SHANG-CHI'S RINGS AND MS MARVEL",
+      "headline": "The Unanswered Cosmic Beacons",
+      "bullets": [
+        "Ten Rings sent a signal into deep space",
+        "Kamala Khan's Quantum Bands match them",
+        "Ancient multiverse tech awaits activation"
+      ],
+      "image": "multiverse/assets/comics/earth_1218_comic.jpg",
+      "narration": "Before we wrap Part 3, do not forget two mysterious artifacts sitting on Earth-616 that tie right into this multiverse puzzle: Shang-Chi's Ten Rings and Kamala Khan's Quantum Bands. Back in Shang-Chi, Bruce Banner, Captain Marvel, and Wong examined the Ten Rings and discovered they were older than a thousand years, made of unknown cosmic material, and actively transmitting a beacon signal into deep space. In Ms Marvel and The Marvels, we saw Kamala's bangles bear the same ancient energy signatures and literally tore open a doorway between universes. In the comics and in MCU theories, those cosmic relics could be the exact tools heroes or Doctor Doom use to navigate Incursions when technology fails."
+    },
+    {
+      "chapter": "CHAPTER 11: THE CHESSBOARD IS SET",
+      "headline": "Four Realities Converging on Friday",
+      "bullets": [
+        "Earth-616: Divided Avengers & New Avengers",
+        "Earth-10005: X-Men, Deadpool & Monica",
+        "Fantastic Four's Earth + Loki's Citadel"
+      ],
+      "image": "multiverse/assets/comics/incursion_comic.jpg",
+      "narration": "Step back and look at the four worlds now locked on a collision course for Avengers Doomsday. First, Earth-616, grieving Tony Stark, missing Doctor Strange, and split between Sam Wilson's Avengers and the Thunderbolts. Second, Earth-10005, the X-Men universe where Monica Rambeau is currently stranded alongside Beast and Binary. Third, the Fantastic Four's retro-futuristic Earth, bringing Reed Richards' multiversal science into play. And fourth, the End of Time itself, where Loki sits alone holding every branch together while the TVA watches from the sidelines. All four boards are about to smash together in one massive Incursion."
+    },
+    {
+      "chapter": "CHAPTER 12: X-MEN LEGACY IN DOOMSDAY",
+      "headline": "How Deadpool & Wolverine Opened the Floodgates",
+      "bullets": [
+        "Hugh Jackman's Wolverine is back in action",
+        "X-23, Gambit, Blade & Elektra survived",
+        "Earth-10005 heroes ready for Secret Wars"
+      ],
+      "image": "multiverse/assets/comics/dcu_earth0_comic.jpg",
+      "narration": "Beyond Anchor Beings, Deadpool and Wolverine proved something huge for Avengers Doomsday: audiences are ready for legacy Fox and Marvel heroes to stand shoulder-to-shoulder with the MCU. At the end of the film, Hugh Jackman's Wolverine and Dafne Keen's X-23 stayed alive on Earth-10005 alongside Wade Wilson's found family, while Gambit, Blade, and Elektra escaped the Void back to their worlds. With Monica Rambeau already stranded in that X-Men reality alongside Beast, the entire X-Men roster is positioned to collide directly with Sam Wilson's Avengers when Incursions begin."
+    },
+    {
+      "chapter": "CHAPTER 13: SENTRY AND THE NEW AVENGERS",
+      "headline": "Earth-616's Secret Powerhouse Wildcard",
+      "bullets": [
+        "Thunderbolts introduced Bob Reynolds / Sentry",
+        "Power of a million exploding suns",
+        "Divided Earth-616 teams must unite fast"
+      ],
+      "image": "multiverse/assets/comics/magic_tech_comic.jpg",
+      "narration": "Do not underestimate how important Earth-616's newest players will be when Doom arrives. Between Sam Wilson's Captain America assembling a traditional Avengers team and the New Avengers / Thunderbolts roster featuring Yelena Belova, Bucky Barnes, and the godlike Sentry, Earth-616 actually has immense raw power on the board. The problem is trust. Earth-616's heroes are fractured, suspicious of government oversight, and grieving the loss of Tony Stark and Steve Rogers. If Doctor Doom arrives offering order and wearing Tony's face, he could divide Earth-616's heroes from the inside before a single punch is thrown."
+    },
+    {
+      "chapter": "CHAPTER 14: REED RICHARDS VS VICTOR VON DOOM",
+      "headline": "The Greatest Rivalry in Comics History",
+      "bullets": [
+        "Two geniuses with opposite philosophies",
+        "Reed builds for hope; Doom demands control",
+        "Their clash decides the fate of Secret Wars"
+      ],
+      "image": "multiverse/assets/comics/doom_comic.jpg",
+      "narration": "At the emotional center of Parts 3 and 4 sits the rivalry between Reed Richards and Victor Von Doom. While Tony Stark and Thanos defined the Infinity Saga, Reed Richards and Doctor Doom define Secret Wars. Reed believes in collaboration, family, and trusting people to make their own choices, even when the universe is messy. Victor believes free will leads to Incursions and ruin, and that only his absolute intellect can save reality. Seeing Pedro Pascal's Reed Richards go head-to-head with Robert Downey Junior's Victor Von Doom across collapsing universes is going to deliver the sharpest intellectual battle Marvel Studios has ever put on screen."
+    },
+    {
+      "chapter": "CHAPTER 15: ADAMANTIUM AND CELESTIAL TIAMUT",
+      "headline": "Earth-616's Newest Global Power Struggle",
+      "bullets": [
+        "Tiamut's island holds cosmic Adamantium",
+        "Connects MCU science to Wolverine's metal",
+        "Latveria could covet Earth-616 resources"
+      ],
+      "image": "multiverse/assets/comics/earth_1218_comic.jpg",
+      "narration": "Another crucial thread leading into Doomsday is the discovery of Adamantium inside the frozen Celestial Tiamut in the Indian Ocean. For years, Vibranium in Wakanda was the rarest metal on Earth-616. Now, the arrival of Adamantium, the exact indestructible metal bonded to Wolverine's skeleton on Earth-10005, brings the MCU one giant step closer to mutants and classic Marvel Comics technology. With global powers scrambling over Tiamut Island while Sam Wilson tries to rebuild the Avengers, Earth-616 is distracted by geopolitical rivalries just as Doctor Doom prepares his multiversal strike."
+    },
+    {
+      "chapter": "CHAPTER 16: THE MARVEL ZOMBIES & WHAT IF THREADS",
+      "headline": "Why Animated Multiverse Lore Counts",
+      "bullets": [
+        "What If explored Captain Carter & Strange Supreme",
+        "Showed universes collapsing from absolute points",
+        "Proved variants can reshape whole realities"
+      ],
+      "image": "multiverse/assets/comics/anchor_being_comic.jpg",
+      "narration": "Even Marvel's animated series What If quietly taught audiences how the multiverse breaks under pressure. From Strange Supreme destroying his own universe trying to save Christine Palmer, to Infinity Ultron punching through the Watcher's Nexus of All Realities, What If proved that a single obsessive genius with cosmic power can threaten every branch at once. Those exact themes echo directly through Avengers Doomsday, where Victor Von Doom's obsession with saving reality on his own terms mirrors every multiversal tragedy we have seen."
+    },
+    {
+      "chapter": "CHAPTER 17: QUICK RECAP CHECKLIST",
+      "headline": "Everything Locked In From Part 3",
+      "bullets": [
+        "Dead Anchor Beings cause timeline decay",
+        "Wade & Logan stabilized Earth-10005",
+        "Fantastic Four bring Reed Richards to the fight"
+      ],
+      "image": "multiverse/assets/comics/incursion_comic.jpg",
+      "narration": "Let us lock in Part 3's key takeaways before tomorrow's Release Eve finale. Deadpool and Wolverine revealed that every universe relies on an Anchor Being, raising the alarming possibility that Tony Stark's Endgame sacrifice left Earth-616 decaying. It also showcased the Void as a Battleworld prototype and saved Earth-10005's X-Men roster. Meanwhile, back on Earth-616, Sam Wilson's Avengers and the Thunderbolts remain divided, while the Fantastic Four's retro-futuristic Earth introduces Reed Richards, Doctor Doom's ultimate intellectual rival."
+    },
+    {
+      "chapter": "CHAPTER 18: TOMORROW IN PART 4 FINALE",
+      "headline": "Next: Doctor Doom & Final Predictions",
       "bullets": [
         "Part 4 drops tomorrow on Release Eve",
-        "Full Victor Von Doom comic lore",
-        "Subscribe so you do not miss Part 4!"
+        "Complete Victor Von Doom comic lore",
+        "Subscribe to E0 to 616 and Beyond!"
       ],
       "image": "multiverse/assets/channel_banner.jpg",
-      "narration": "Tomorrow is the final chapter before Avengers Doomsday hits theaters! In Part 4, we break down Victor Von Doom's complete comic origin, how he became God Emperor Doom in Secret Wars, and our biggest predictions for Friday. Please like, comment, and subscribe to E0 to 616 and Beyond!"
+      "narration": "Tomorrow is Release Eve, and Part 4 is the grand finale of our one-hour countdown! Tomorrow we go all-in on Victor Von Doom: his tragic comic-book origin in Latveria, how he fuses Iron Man-level armor with Doctor Strange-level dark magic, how he became God Emperor Doom in 2015's Secret Wars, why Marvel cast Robert Downey Junior, and our boldest predictions for Friday's premiere. Who do you think is Earth-616's real Anchor Being right now? Drop your theory in the comments below, and please like, comment, and subscribe to E0 to 616 and Beyond so you do not miss Part 4 tomorrow!"
     }
   ]
 }

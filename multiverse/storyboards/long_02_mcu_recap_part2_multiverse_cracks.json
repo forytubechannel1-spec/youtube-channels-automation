@@ -1,89 +1,210 @@
 {
   "channel_title": "E0 to 616 & Beyond",
   "voice": "en-US-AndrewNeural",
-  "rate": "+8%",
+  "rate": "+0%",
   "accent_rgb": [244, 63, 94],
   "bg_music": "multiverse/assets/bg_music.mp3",
   "thumbnail_bg": "multiverse/assets/comics/incursion_comic.jpg",
   "thumbnail_title": "MCU RECAP PART 2",
-  "thumbnail_subtitle": "WANDA, SPIDER-MAN & INCURSIONS",
+  "thumbnail_subtitle": "15-MIN MULTIVERSE CRACKS",
   "chapters": [
     {
-      "chapter": "CHAPTER 1: THE MULTIVERSE CRACKS OPEN",
+      "chapter": "CHAPTER 1: EARTH-616 BREAKS OPEN",
       "headline": "3 Days Until Avengers Doomsday",
       "bullets": [
-        "Part 2 of our Road to Doomsday",
-        "Magic, Spider-Man, and Incursions",
-        "How Earth-616 became vulnerable"
+        "Part 2 of our 1-hour Road to Doomsday",
+        "WandaVision, No Way Home & Doctor Strange 2",
+        "How heroes accidentally broke reality"
       ],
       "image": "multiverse/assets/comics/incursion_comic.jpg",
-      "narration": "Welcome back to Part 2 of our four-day Road to Avengers Doomsday countdown! Yesterday in Part 1, we saw how Endgame's Time Heist and Loki Season 2 broke the Sacred Timeline. Today we look at the heroes who accidentally tore holes straight through Earth-616: Wanda Maximoff, Peter Parker, Doctor Strange, and Monica Rambeau. Every single spell, Darkhold curse, and Incursion warning leads directly into Friday's collision."
+      "narration": "Welcome back to Part 2 of our four-part, one-hour Road to Avengers Doomsday breakdown on E0 to 616 and Beyond! Yesterday in Part 1, we traced how Avengers Endgame's Time Heist and Loki Season 1 and Season 2 shattered the Sacred Timeline and placed Loki on the throne at the End of Time. Today in Part 2, we return to Earth-616 to see what happened on the ground once the multiverse doors unlocked. Between Wanda Maximoff's Chaos Magic in WandaVision, Peter Parker's fractured memory spell in Spider-Man No Way Home, Earth-838's terrifying Incursion warning in Doctor Strange in the Multiverse of Madness, and Monica Rambeau crossing into the X-Men universe in The Marvels, Earth-616's borders are hanging by a thread. Every single one of these events explains why universes are colliding right as Doctor Doom arrives on Friday."
     },
     {
-      "chapter": "CHAPTER 2: WANDAVISION & CHAOS MAGIC",
-      "headline": "The Scarlet Witch Awakens",
+      "chapter": "CHAPTER 2: WANDAVISION AND WESTVIEW",
+      "headline": "How Grief Created the Westview Hex",
       "bullets": [
-        "Wanda created the Westview Hex",
-        "Agatha revealed the Scarlet Witch prophecy",
-        "Wanda began studying the Darkhold"
+        "Wanda returned to a broken world",
+        "SWORRD dismantled Vision's body",
+        "Chaos Magic rewrote an entire town"
       ],
       "image": "multiverse/assets/comics/magic_tech_comic.jpg",
-      "narration": "After losing Vision in Infinity War, Wanda Maximoff's grief erupted in Westview, rewriting reality into a sitcom Hex. By the end of WandaVision, Wanda embraced her true identity as the Scarlet Witch, a mythical being forged to either rule or annihilate the cosmos. Crucially, she took the Darkhold, the Book of the Damned, into isolation and began hearing her twin sons crying out from another universe."
+      "narration": "Just weeks after the Battle of Earth in Endgame, Wanda Maximoff drove to the headquarters of SWORD hoping to bury Vision in peace. Instead, she found his vibranium body torn apart on metal tables for weapons testing. Driving out to a quiet plot of land in Westview, New Jersey, where Vision had bought a deed for them to grow old together, Wanda's grief exploded. Without even casting a formal spell, she unleashed raw Chaos Magic, wrapping the entire town of Westview inside a crimson energy dome called the Hex. Inside that barrier, she conjured a brand-new Vision out of memory, gave birth to twin sons Billy and Tommy, and forced thousands of residents to live inside classic American sitcom eras while hiding from the pain of losing everyone she loved."
     },
     {
-      "chapter": "CHAPTER 3: NO WAY HOME",
-      "headline": "Peter Parker's Spell Shatters Reality",
+      "chapter": "CHAPTER 3: THE SCARLET WITCH PROPHECY",
+      "headline": "Agatha Harkness Reveals the Darkhold",
       "bullets": [
-        "Strange's memory spell went wrong",
-        "Villains and Spider-Men crossed over",
-        "First major crack in Earth-616"
-      ],
-      "image": "multiverse/assets/comics/earth_1218_comic.jpg",
-      "narration": "Soon after, Peter Parker asked Doctor Strange to cast a spell making everyone forget he was Spider-Man. When Peter repeatedly altered the spell mid-cast, the barrier protecting Earth-616 fractured. Villains and alternate Spider-Men from the Tobey Maguire and Andrew Garfield universes poured into New York. Strange barely contained the rift by erasing Peter Parker from everyone's memory, proving just how fragile Earth-616's borders had become."
-    },
-    {
-      "chapter": "CHAPTER 4: DREAMWALKING & THE DARKHOLD",
-      "headline": "Doctor Strange 2 Raises the Stakes",
-      "bullets": [
-        "America Chavez can punch between universes",
-        "Wanda dreamwalked into Earth-838",
-        "Every Darkhold in the multiverse burned"
+        "Chaos Magic is rarer than sorcery",
+        "Scarlet Witch is forged, not born",
+        "Wanda studied the Book of the Damned"
       ],
       "image": "multiverse/assets/comics/doom_comic.jpg",
-      "narration": "In Doctor Strange in the Multiverse of Madness, a teenager named America Chavez arrived on Earth-616 with the power to punch star-shaped portals between universes. Corrupted by the Darkhold, Wanda hunted America to steal that power and reunite with her children. Wanda used forbidden Dreamwalking to possess her Earth-838 variant and slaughtered the Illuminati before realizing the horror she had become, sacrificing herself to destroy Mount Wundagore and every Darkhold across the multiverse."
+      "narration": "While SWORD tried to breach Westview from the outside, an ancient Salem witch named Agatha Harkness slipped inside to steal Wanda's power. Agatha forced Wanda to relive her darkest traumas and revealed a prophecy written inside the Darkhold, the Book of the Damned: the Scarlet Witch is not just a mutant or an Avenger, she is a mythical being capable of spontaneous creation whose destiny is to either rule or annihilate the cosmos. To save the townspeople, Wanda defeated Agatha using runes, absorbed her power, and finally let the Hex dissolve, sacrificing her conjured Vision and her twin boys. Yet in the final post-credits scene, Wanda retreated to a remote mountain cabin. While her physical body made tea, her astral form hovered in the air reading the Darkhold, and suddenly she heard Billy and Tommy screaming for help across the multiverse."
     },
     {
-      "chapter": "CHAPTER 5: INCURSIONS EXPLAINED",
-      "headline": "Earth-838's Terrifying Warning",
+      "chapter": "CHAPTER 4: NO WAY HOME'S SPELL",
+      "headline": "Peter Parker's Identity Crisis",
       "bullets": [
-        "Two universes collide at their Earths",
-        "Either both die or one Earth falls",
-        "Clea warned Strange he caused one"
+        "Mysterio exposed Spider-Man's name",
+        "Peter asked Strange for a memory wipe",
+        "Five last-second changes broke the spell"
       ],
-      "image": "multiverse/assets/comics/incursion_comic.jpg",
-      "narration": "Before Wanda attacked, Earth-838's Reed Richards and Illuminati explained the deadliest rule in Marvel lore: Incursions. An Incursion happens when the boundary between two universes erodes and their Earths collide, destroying one or both realities completely. In the post-credits scene, Clea appeared and told Doctor Strange that his multiverse meddling triggered an Incursion, pulling him into the Dark Dimension right before Avengers Doomsday."
+      "image": "multiverse/assets/comics/earth_1218_comic.jpg",
+      "narration": "Shortly after Westview, another Avenger accidentally tore a hole in reality. Framed by Mysterio for the London drone attack, Peter Parker's secret identity was blasted across every news screen on Earth-616, ruining college admissions for MJ and Ned. Desperate to give his friends a normal life, Peter visited the Sanctum Sanctorum and asked Doctor Strange to cast the Runes of Kof-Kol, a spell that would make the world forget Peter Parker is Spider-Man. Wong warned Strange not to cast it, and for good reason: as the runes spun around them, Peter panicked and kept interrupting the incantation to carve out exceptions for MJ, Ned, Aunt May, and Happy Hogan. Those five rapid alterations destabilized the containment crystal, pulling visitors from across the multiverse who knew Peter Parker was Spider-Man straight into Earth-616."
     },
     {
-      "chapter": "CHAPTER 6: THE MARVELS POST-CREDITS",
-      "headline": "Monica Rambeau Enters the X-Men World",
+      "chapter": "CHAPTER 5: THREE SPIDER-MEN UNITE",
+      "headline": "A Warning About Multiverse Tears",
       "bullets": [
-        "Dar-Benn tore open a quantum rift",
-        "Monica sealed it from the other side",
-        "Woke up beside Beast and Binary"
+        "Green Goblin, Doc Ock, and Electro arrived",
+        "Tobey and Andrew's Spider-Men stepped in",
+        "Only total erasure closed the rift"
       ],
       "image": "multiverse/assets/comics/dcu_earth0_comic.jpg",
-      "narration": "Then came The Marvels, where villain Dar-Benn used twin Quantum Bands to rip open a hole into another universe. To save Earth-616, Monica Rambeau flew into the tear and sealed it from the outside, trapping herself on the other side. When Monica woke up in a medical bay, she was greeted by Kelsey Grammer's Beast and an alternate Maria Rambeau as Binary, confirming the classic Fox X-Men universe is now directly connected to Earth-616."
+      "narration": "Suddenly, Doctor Octopus, Green Goblin, Electro, Sandman, and Lizard from the Sam Raimi and Marc Webb universes were loose in New York. Aided by two alternate-universe Peter Parkers, Tobey Maguire and Andrew Garfield, Earth-616's Spider-Man chose to cure the villains rather than send them back to die. However, during the final battle on the Statue of Liberty, Green Goblin detonated a pumpkin bomb inside Strange's containment box, shattering the spell completely. Glowing purple fissures tore across the sky as infinite silhouettes from countless universes began pushing through into Earth-616. Doctor Strange barely stopped total annihilation by casting a new spell that erased Peter Parker from every single mind on Earth-616. It saved the world that night, yet it proved Earth-616's dimensional walls were dangerously thin."
     },
     {
-      "chapter": "CHAPTER 7: COMING TOMORROW IN PART 3",
+      "chapter": "CHAPTER 6: AMERICA CHAVEZ ARRIVES",
+      "headline": "The Only Girl With No Variants",
+      "bullets": [
+        "Star-shaped portals punch between Earths",
+        "Only one America Chavez exists anywhere",
+        "Defender Strange tried to take her power"
+      ],
+      "image": "multiverse/assets/comics/anchor_being_comic.jpg",
+      "narration": "Months later, a teenager named America Chavez crashed onto Earth-616 while running from a one-eyed demon sent across dimensions. America possesses a unique cosmic ability: whenever she is terrified, she punches open star-shaped portals connecting directly to other universes. Even more astonishing, she never dreams, because she has zero variants anywhere in the entire multiverse. Early in Doctor Strange in the Multiverse of Madness, an alternate Defender Strange realized a monster was chasing them for her power and actually tried to kill America to absorb it himself before dying. When Earth-616's Stephen Strange went to Wanda Maximoff for help protecting the girl, he walked straight into a chilling realization: Wanda was not an ally anymore. Corrupted by months of reading the Darkhold, Wanda was the one sending demons across realities to steal America's power."
+    },
+    {
+      "chapter": "CHAPTER 7: DREAMWALKING AND KAMAR-TAJ",
+      "headline": "The Scarlet Witch's Unstoppable Hunt",
+      "bullets": [
+        "Darkhold lets users possess variants",
+        "Wanda wiped out Kamar-Taj's sorcerers",
+        "Strange and America fled across Earths"
+      ],
+      "image": "multiverse/assets/comics/doom_comic.jpg",
+      "narration": "When Strange refused to hand America over, the Scarlet Witch laid siege to Kamar-Taj, shattering its shields and overwhelming Earth-616's sorcerers. In sheer panic, America punched a star portal and dragged Doctor Strange tumbling through dozens of bizarre realities, from a world made of paint to a brutal dinosaur dimension, before landing on Earth-838. Back on Earth-616, after a young sorcerer destroyed the physical Darkhold, Wanda forced Wong to lead her to Mount Wundagore, the ancient temple where the Darkhold's spells were originally carved into stone. Using forbidden Dreamwalking, Wanda projected her consciousness across universes into the body of her peaceful Earth-838 variant, turning a loving suburban mother into a terrifying multiversal assassin."
+    },
+    {
+      "chapter": "CHAPTER 8: EARTH-838'S ILLUMINATI",
+      "headline": "A Preview of Multiversal Defenders",
+      "bullets": [
+        "Reed Richards, Xavier, Captain Carter & Peggy",
+        "838 Strange caused an Incursion using Darkhold",
+        "Illuminati executed their own Strange"
+      ],
+      "image": "multiverse/assets/comics/magic_tech_comic.jpg",
+      "narration": "On Earth-838, Strange was captured by that universe's Avengers-style council, the Illuminati: Reed Richards of the Fantastic Four, Charles Xavier of the X-Men, Captain Carter, Maria Rambeau's Captain Marvel, Black Bolt, and Karl Mordo. They revealed a dark secret about their own Stephen Strange. During their war against Thanos, Earth-838's Strange had turned to the Darkhold and Dreamwalked across universes looking for a victory. Although he defeated Thanos, his reckless Dreamwalking triggered a catastrophic Incursion that completely annihilated an entire universe. Horrified by what he had done, Earth-838's Strange surrendered and let Black Bolt execute him on Titan so he could never threaten another reality again."
+    },
+    {
+      "chapter": "CHAPTER 9: INCURSIONS EXPLAINED",
+      "headline": "The Deadliest Rule Before Doomsday",
+      "bullets": [
+        "Two universes collide at their Earths",
+        "Dreamwalking weakens the boundary",
+        "Either both die or one Earth falls"
+      ],
+      "image": "multiverse/assets/comics/incursion_comic.jpg",
+      "narration": "Pay very close attention to the word Reed Richards dropped in that scene: Incursions. In Marvel Comics, specifically Jonathan Hickman's Avengers run leading into Secret Wars, an Incursion occurs when the boundary between two universes erodes and their Earths begin colliding in an eight-hour window. In the comics, there are only two ways an Incursion ends: either both universes are completely erased from existence, or the heroes of one Earth must destroy the other Earth before the timer hits zero. That is the exact moral nightmare Doctor Doom exploited in Secret Wars, and it is the exact ticking clock hanging over Avengers Doomsday. Worse, before escaping Earth-838, Earth-616's Stephen Strange himself Dreamwalked into his dead Defender variant's corpse, sprouting a third eye and triggering a brand-new Incursion."
+    },
+    {
+      "chapter": "CHAPTER 10: WANDA'S SACRIFICE AND CLEA",
+      "headline": "Darkhold Destroyed, Incursion Triggered",
+      "bullets": [
+        "838 Billy and Tommy feared Wanda",
+        "Wanda collapsed Mount Wundagore",
+        "Clea pulled Strange into Dark Dimension"
+      ],
+      "image": "multiverse/assets/comics/earth_1218_comic.jpg",
+      "narration": "At Mount Wundagore, America Chavez finally learned to control her star portals and punched Wanda directly into Earth-838's living room, forcing the Scarlet Witch to see the terror in her own children's eyes. Broken by what she had become, Wanda used her Chaos Magic to collapse Mount Wundagore upon herself and simultaneously burn every copy of the Darkhold across every universe in the multiverse. Yet the damage was already done. Weeks later, as Stephen Strange walked down a New York street, a purple rift opened in front of him and Clea, Dormammu's niece from the Dark Dimension, stepped out. She told Strange bluntly: You caused an Incursion, and we are going to fix it. Strange opened his third eye and jumped into the rift, leaving Earth-616 without its Sorcerer Supreme right before Doomsday."
+    },
+    {
+      "chapter": "CHAPTER 11: THE MARVELS X-MEN BRIDGE",
+      "headline": "Monica Rambeau Crosses Into Earth-10005",
+      "bullets": [
+        "Dar-Benn tore space-time with Quantum Bands",
+        "Monica sealed the rift from the other side",
+        "Woke up with Beast and Binary"
+      ],
+      "image": "multiverse/assets/comics/dcu_earth0_comic.jpg",
+      "narration": "Finally, The Marvels delivered one of the most important post-credits scenes of the entire Multiverse Saga. When Kree leader Dar-Benn wielded both Quantum Bands, the same cosmic bangles connected to Ms Marvel, she ripped open a blazing white tear in space-time leading straight into a parallel universe. Carol Danvers and Kamala Khan could not close it from Earth-616, so Monica Rambeau absorbed their combined energy, flew directly through the rift, and stitched reality shut from the outside, trapping herself on the other side. When Monica woke up in a high-tech medical bay, she saw an alternate Maria Rambeau wearing a white-and-red Binary suit, and standing beside her was Kelsey Grammer's Beast from the Fox X-Men films! Beast explicitly noted that Monica had crossed into a parallel reality, confirming the X-Men universe is now directly entangled with Earth-616."
+    },
+    {
+      "chapter": "CHAPTER 12: WHAT HAPPENED TO WANDA?",
+      "headline": "Is the Scarlet Witch Really Gone?",
+      "bullets": [
+        "Mount Wundagore collapsed in a crimson flash",
+        "Agatha All Along confirmed Wundagore fallout",
+        "Comics Scarlet Witch returned for Secret Wars"
+      ],
+      "image": "multiverse/assets/comics/doom_comic.jpg",
+      "narration": "One of the biggest questions heading into Avengers Doomsday is whether Wanda Maximoff survived Mount Wundagore. In Doctor Strange in the Multiverse of Madness, we never saw a body, only a bright flash of red Chaos Magic as the temple crumbled. In Marvel Comics, the Scarlet Witch is a nexus-level force who vanishes and returns at key cosmic turning points, and in Young Avengers lore she even shares a complicated history with Doctor Doom himself! Whether Wanda returns as a wild card in Doomsday or her Chaos Magic legacy is felt through Billy Maximoff and America Chavez, her Darkhold rampage permanently weakened Earth-616's barriers."
+    },
+    {
+      "chapter": "CHAPTER 13: STRANGE AND CLEA'S MISSION",
+      "headline": "Where Is Earth-616's Sorcerer Supreme?",
+      "bullets": [
+        "Strange left Earth-616 with Clea",
+        "Entered the Dark Dimension to stop an Incursion",
+        "Wong remains acting Sorcerer Supreme"
+      ],
+      "image": "multiverse/assets/comics/anchor_being_comic.jpg",
+      "narration": "Meanwhile, remember where Earth-616's greatest mystic defender actually is right now: Stephen Strange is off-world inside the Dark Dimension with Clea, trying to stop the Incursion he accidentally triggered by Dreamwalking. That means as Avengers Doomsday begins, Wong is holding down Kamar-Taj while Earth-616's top magic user is fighting on another dimensional front. In 2015's Secret Wars comics, Doctor Strange actually became Sheriff Strange, Doctor Doom's closest advisor on Battleworld, after realizing the multiverse could not be saved any other way. Watching how Strange reacts when he finally returns to face a Doctor Doom wearing Tony Stark's face will be unforgettable."
+    },
+    {
+      "chapter": "CHAPTER 14: THE X-MEN UNIVERSE BRIDGE",
+      "headline": "Why The Marvels Post-Credits Changes All",
+      "bullets": [
+        "Monica Rambeau stranded on X-Men Earth",
+        "Beast and Binary know about parallel worlds",
+        "Direct Incursion risk between 616 and 10005"
+      ],
+      "image": "multiverse/assets/comics/magic_tech_comic.jpg",
+      "narration": "Think about the massive implication of The Marvels' post-credits scene. For over twenty years, the Fox X-Men films and the MCU existed in completely separate universes. Now, an Earth-616 hero, Monica Rambeau, is physically sitting inside Charles Xavier's mansion talking to Kelsey Grammer's Beast, while Carol Danvers and Kamala Khan are desperately searching for a way to bring her home! Trying to tear open another quantum portal to rescue Monica could easily ignite the exact Incursion that smashes Earth-616 straight into the X-Men universe, turning heroes from both worlds into reluctant enemies fighting to save their own Earths."
+    },
+    {
+      "chapter": "CHAPTER 15: DOCTOR STRANGE'S THIRD EYE",
+      "headline": "What Dreamwalking Really Cost Stephen Strange",
+      "bullets": [
+        "Corrupted by Darkhold possession spell",
+        "Sinister Strange warned about the third eye",
+        "Sets up Strange's dark turn in Doomsday"
+      ],
+      "image": "multiverse/assets/comics/anchor_being_comic.jpg",
+      "narration": "One detail casual fans often overlook from Multiverse of Madness is the third eye opening on Stephen Strange's forehead at the end of the film. Earlier, Strange saw that exact same third eye on Sinister Strange, an evil variant whose reality had already been shredded by an Incursion! That means Earth-616's Doctor Strange is no longer untouched by the Darkhold's corruption. Heading into Avengers Doomsday and Secret Wars, Strange knows firsthand what happens when you break the rules of the multiverse to win, making him the hero most likely to understand, or even temporarily compromise with, Victor Von Doom."
+    },
+    {
+      "chapter": "CHAPTER 16: THE ILLUMINATI'S WARNING",
+      "headline": "Why Earth-838 Still Matters",
+      "bullets": [
+        "Earth-838 lost its top defenders to Wanda",
+        "838 Reed Richards left behind a family",
+        "Could 838 seek revenge on Earth-616?"
+      ],
+      "image": "multiverse/assets/comics/earth_1218_comic.jpg",
+      "narration": "Do not forget what Wanda Maximoff left behind on Earth-838 either! When she Dreamwalked into that universe, she wiped out Earth-838's Reed Richards, Black Bolt, Captain Carter, Maria Rambeau, and Professor Charles Xavier in minutes. Earth-838's surviving heroes, including Susan Storm, Franklin Richards, and the remaining X-Men, now know Earth-616 exists and saw one of its Avengers slaughter their protectors. In a multiversal war where universes have to fight for survival during an Incursion, Earth-838 has every reason to view Earth-616 as a mortal enemy."
+    },
+    {
+      "chapter": "CHAPTER 17: QUICK RECAP CHECKLIST",
+      "headline": "Everything Locked In From Part 2",
+      "bullets": [
+        "Wanda's Darkhold rampage weakened barriers",
+        "No Way Home fractured New York's sky",
+        "Monica Rambeau is trapped with the X-Men"
+      ],
+      "image": "multiverse/assets/comics/incursion_comic.jpg",
+      "narration": "Here is your quick checklist from Part 2 before we jump into Part 3 tomorrow. WandaVision turned Wanda Maximoff into the Scarlet Witch and put the Darkhold in her hands. Spider-Man No Way Home cracked Earth-616's borders open until Doctor Strange erased Peter Parker from every mind. Doctor Strange in the Multiverse of Madness introduced Incursions, wiped out Earth-838's Illuminati, burned every Darkhold, and sent Strange into the Dark Dimension with Clea. Finally, The Marvels trapped Monica Rambeau inside the Fox X-Men universe alongside Beast and Binary, tying both worlds directly together."
+    },
+    {
+      "chapter": "CHAPTER 18: TOMORROW IN PART 3",
       "headline": "Next: Anchor Beings & Fantastic Four",
       "bullets": [
-        "Part 3 drops tomorrow: Deadpool & Wolverine",
-        "Why Earth-616 is decaying right now",
-        "Subscribe to catch Parts 3 and 4!"
+        "Part 3 drops tomorrow: 15-min deep dive",
+        "Deadpool & Wolverine + The Void",
+        "Subscribe to E0 to 616 and Beyond!"
       ],
       "image": "multiverse/assets/channel_banner.jpg",
-      "narration": "With Earth-616 already weakened by Incursions and linked to the X-Men universe, tomorrow in Part 3 we break down Deadpool and Wolverine's Anchor Being rule and how the Fantastic Four connect to Victor Von Doom. Drop your theories below, and please like, comment, and subscribe to E0 to 616 and Beyond!"
+      "narration": "That wraps Part 2 of our four-part, one-hour Road to Avengers Doomsday! Now you see how Wanda, Spider-Man, Doctor Strange, and Monica Rambeau turned Earth-616 into a ticking Incursion bomb linked straight to the X-Men universe. Tomorrow in Part 3, we break down Deadpool and Wolverine's Anchor Being rule, why losing Tony Stark may mean Earth-616 is already decaying, how the Void previews Battleworld, and how the Fantastic Four enter the fight against Doctor Doom. Which moment in Part 2 surprised you the most? Drop a comment below, and please like, comment, and subscribe to E0 to 616 and Beyond so you catch Part 3 tomorrow!"
     }
   ]
 }

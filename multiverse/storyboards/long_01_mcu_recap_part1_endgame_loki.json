@@ -1,100 +1,210 @@
 {
   "channel_title": "E0 to 616 & Beyond",
   "voice": "en-US-AndrewNeural",
-  "rate": "+8%",
+  "rate": "+0%",
   "accent_rgb": [244, 63, 94],
-  "bg_music": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\bg_music.mp3",
-  "thumbnail_bg": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\comics\\anchor_being_comic.jpg",
+  "bg_music": "multiverse/assets/bg_music.mp3",
+  "thumbnail_bg": "multiverse/assets/comics/anchor_being_comic.jpg",
   "thumbnail_title": "MCU RECAP PART 1",
-  "thumbnail_subtitle": "BEFORE AVENGERS DOOMSDAY",
+  "thumbnail_subtitle": "15-MIN ROAD TO DOOMSDAY",
   "chapters": [
     {
-      "chapter": "CHAPTER 1: THE COUNTDOWN BEGINS",
-      "headline": "4 Days Until Avengers Doomsday",
+      "chapter": "CHAPTER 1: THE FOUR-DAY COUNTDOWN",
+      "headline": "Everything Before Avengers Doomsday",
       "bullets": [
-        "Part 1 of our 4-part Road to Doomsday",
-        "How Endgame and Loki broke reality",
-        "Everything you need before Friday"
+        "Part 1 of our 1-hour Road to Doomsday",
+        "From Iron Man's snap to Loki's throne",
+        "Every multiverse rule explained clearly"
       ],
-      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\comics\\doom_comic.jpg",
-      "narration": "Avengers Doomsday arrives this Friday, and Marvel has spent over six years quietly laying the fuse for the biggest multiverse collision in cinema history. If you missed a few shows, or just want every critical plot thread fresh in your head before walking into the theater, welcome to Part 1 of our four-part Road to Doomsday recap! Today we are going back to the exact moment the Sacred Timeline broke: Avengers Endgame, the Time Heist, and Loki's rise as the God of Stories. Every timeline rule, every Kang variant, and every multiverse crack that leads straight to Victor Von Doom starts right here."
+      "image": "multiverse/assets/comics/doom_comic.jpg",
+      "narration": "Avengers Doomsday arrives in theaters this Friday, and whether you have watched every single Marvel movie and Disney Plus series or fell behind somewhere after Endgame, you need the full picture before the lights go down. Welcome to Part 1 of our four-part, one-hour Road to Avengers Doomsday breakdown right here on E0 to 616 and Beyond. Over the next four days, we are walking through every critical event, timeline fracture, post-credits scene, and comic-book secret connecting the Infinity Saga straight to Victor Von Doom. Today in Part 1, we go back to the beginning of the Multiverse Saga. We are breaking down why Tony Stark's snap in Avengers Endgame changed more than just Earth-616, how the Time Heist accidentally created the most dangerous variant in the cosmos, and how Loki Season 1 and Season 2 completely rewrote the rules of reality. Pay close attention to the mechanics we cover today, because Incursions, Anchor Beings, and Loki's cosmic throne at the End of Time are the exact chessboard pieces Doctor Doom is about to move. Grab a snack, lock in, and let's trace the exact moment the Sacred Timeline broke."
     },
     {
-      "chapter": "CHAPTER 2: THE TIME HEIST MISTAKE",
-      "headline": "Why Endgame Created Branch Realities",
+      "chapter": "CHAPTER 2: THE ENDGAME TIME HEIST",
+      "headline": "Why Messing With Time Broke Reality",
       "bullets": [
-        "2012 New York battle went off-script",
-        "Loki escaped with the Space Stone",
-        "Tony Stark's sacrifice left a void"
+        "Avengers needed all six Infinity Stones",
+        "Ancient One warned about dark branches",
+        "2012 New York heist went sideways"
       ],
-      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\comics\\incursion_comic.jpg",
-      "narration": "In Avengers Endgame, the surviving heroes used Pym Particles and Tony Stark's time-space GPS to pull Infinity Stones from the past. The Ancient One warned Bruce Banner that removing a stone from its timeline creates a dark, unstable branch reality unless it is returned to the exact second it was taken. Steve Rogers returned the stones at the end, fixing those specific branches. However, during the 2012 New York heist, a chaotic fumble let a 2012 variant of Loki grab the Tesseract and vanish! Even bigger, Tony Stark's fatal snap saved Earth-616, but as later movies reveal, losing Earth-616's greatest hero left a massive vulnerability."
+      "image": "multiverse/assets/comics/incursion_comic.jpg",
+      "narration": "Five years after Thanos wiped out half of all life in the universe, Scott Lang escaped the Quantum Realm and handed the surviving Avengers a desperate idea: time travel. With Tony Stark solving the inverted Mobius strip equation for a time-space GPS, the heroes split into teams to borrow the six Infinity Stones from key moments in their own past. On paper, the plan was clean. Grab the stones, bring everyone back in 2023, and return the stones to the exact instant they were taken. In practice, one conversation on a New York rooftop in 2012 revealed how fragile reality really is. When Bruce Banner tried to take the Time Stone from the Ancient One, she showed him a glowing golden stream representing their main timeline. The moment a single stone is removed, a dark, chaotic branch splits off, leaving that alternate reality defenseless against cosmic threats. Banner promised Steve Rogers would clip every branch by returning the stones at the exact second they left. That worked for the stones, mostly, except for one catastrophic fumble inside Stark Tower that nobody in 2023 knew happened. That single fumble cracked the door open for the entire Multiverse Saga."
     },
     {
-      "chapter": "CHAPTER 3: ENTER THE TVA",
-      "headline": "Who Polices the Sacred Timeline?",
+      "chapter": "CHAPTER 3: LOKI STEALS THE TESSERACT",
+      "headline": "The Variant Who Should Not Exist",
       "bullets": [
-        "Time Variance Authority sits outside time",
-        "Pruned any branch that strayed too far",
-        "Infinity Stones are paperweights here"
+        "2012 Tony Stark got knocked down",
+        "Tesseract slid straight to Loki's feet",
+        "Tony's final sacrifice left Earth-616 exposed"
       ],
-      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\comics\\anchor_being_comic.jpg",
-      "narration": "The moment 2012 Loki teleported into the desert, agents of the Time Variance Authority, or TVA, arrested him for creating an unauthorized branch. Loki quickly learned that the TVA operates outside normal space and time, where even Infinity Stones hold zero power and sit in desk drawers like paperweights. According to Mobius and Judge Renslayer, a mysterious trio called the Time Keepers created one Sacred Timeline to prevent a devastating Multiversal War. Whenever any person stepped off their predetermined path, creating a Nexus Event, the TVA arrived with reset charges to prune that entire timeline out of existence."
+      "image": "multiverse/assets/comics/magic_tech_comic.jpg",
+      "narration": "During the 2012 New York heist, the Hulk burst through a stairwell door and sent the briefcase carrying the Space Stone sliding across the lobby floor. It landed right at the feet of a defeated, muzzled 2012 Loki. Without hesitating, Loki scooped up the Tesseract and vanished in a burst of blue smoke, creating an unauthorized timeline branch where he never got locked up on Asgard, never watched Frigga die, and never redeemed himself in Infinity War. Meanwhile, back on the main timeline, the Avengers completed their mission, Hulk snapped half the universe back, and when 2014 Thanos followed them through the Quantum Tunnel for one final war, Tony Stark made the ultimate sacrifice. With one snap of his Iron Man gauntlet, Tony turned Thanos and his army to dust, saving Earth-616. Every fan remembers the heartbreak of that funeral, but years later Deadpool and Wolverine introduced a rule that changes how we view Tony's death: every universe depends on an Anchor Being. With Tony Stark gone, Earth-616 lost its greatest protector, while 2012 Loki was about to discover who actually controlled time."
     },
     {
-      "chapter": "CHAPTER 4: THE SECRET MULTIVERSE WAR",
-      "headline": "He Who Remains and the Kang Threat",
+      "chapter": "CHAPTER 4: ARRESTED BY THE TVA",
+      "headline": "Inside the Time Variance Authority",
       "bullets": [
-        "31st-century scientist discovered the multiverse",
-        "Variants fought an all-out war across Earths",
-        "Alioth consumed every rival timeline"
+        "Loki landed in the Gobi Desert",
+        "Minutemen pruned his branch timeline",
+        "Infinity Stones were literally paperweights"
       ],
-      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\comics\\magic_tech_comic.jpg",
-      "narration": "By the end of Loki Season 1, Loki and his female variant Sylvie reached the Citadel at the End of Time and uncovered the real truth. There were no Time Keepers. Instead, one man controlled the TVA: He Who Remains, a 31st-century genius who discovered infinite universes stacked on top of each other. At first, his variants shared knowledge and technology, until evil variants started conquering other realities. That sparked a brutal Multiversal War that nearly destroyed everything. To end it, He Who Remains weaponized a monster called Alioth to devour rival timelines, isolating the single Sacred Timeline we watched in the Infinity Saga."
+      "image": "multiverse/assets/comics/anchor_being_comic.jpg",
+      "narration": "Seconds after escaping Stark Tower, 2012 Loki crashed into the Gobi Desert in Mongolia. Before he could even celebrate his freedom, a glowing orange Timedoor opened behind him and Hunter B-15 stepped out with a squad of TVA Minutemen. They dropped a Reset Charge onto the sand, erasing Loki's entire new branch timeline from existence, and dragged the God of Mischief into a retro-futuristic bureaucracy sitting completely outside normal space and time. Inside the Time Variance Authority, Loki's magic did not work, his illusions failed, and when he tried to steal back the Tesseract, he opened a clerk's desk drawer filled with dozens of glowing Infinity Stones. To the TVA, the ultimate cosmic weapons of the Infinity Saga were literally useless paperweights. Agent Mobius explained the TVA's mission: three ancient beings called the Time Keepers had allegedly ended a brutal Multiversal War by merging all realities into one Sacred Timeline. Whenever anyone stepped off their scripted path and caused a Nexus Event, the TVA arrested the variant and pruned the branch before it could spiral into chaos."
     },
     {
-      "chapter": "CHAPTER 5: THE TIMELINE SHATTERS",
-      "headline": "Sylvie's Choice Changed Everything",
+      "chapter": "CHAPTER 5: SYLVIE AND THE NEXUS TRUTH",
+      "headline": "Every TVA Agent Was a Stolen Variant",
       "bullets": [
+        "Sylvie survived pruning since childhood",
+        "Enchantment revealed agents' erased pasts",
+        "Time Keepers were mindless androids"
+      ],
+      "image": "multiverse/assets/comics/earth_1218_comic.jpg",
+      "narration": "Loki's worldview shattered even further when he teamed up with Mobius to hunt a dangerous rogue variant attacking TVA Minutemen across history. That variant turned out to be Sylvie, a female Loki whose timeline was pruned when she was just a child playing with toy Valkyries. Unlike Loki, Sylvie spent centuries hiding inside apocalyptic disasters like Pompeii, where nothing she did could alter history enough to alert the TVA. When she captured a TVA hunter and used enchantment to unlock her buried memories, Sylvie discovered the TVA's darkest secret: none of the agents were created by the Time Keepers. Every single worker at the TVA, including Mobius and B-15, was a stolen variant whose memories were wiped so they would blindly police the timeline. When Loki and Sylvie fought their way into the golden throne room to confront the Time Keepers, they sliced off one Keeper's head only to watch sparks fly out of a hollow robotic neck. The Time Keepers were fake androids, meaning someone else was sitting behind the curtain at the End of Time."
+    },
+    {
+      "chapter": "CHAPTER 6: THE VOID AND CLASSIC LOKI",
+      "headline": "Where Pruned Realities Go to Die",
+      "bullets": [
+        "Pruning sends matter to the Void",
+        "Alioth guards the end of time",
+        "Precursor to Secret Wars Battleworld"
+      ],
+      "image": "multiverse/assets/comics/dcu_earth0_comic.jpg",
+      "narration": "Before reaching the mastermind behind the TVA, Judge Renslayer pruned Loki, sending him straight to the Void at the End of Time. As we later saw again in Deadpool and Wolverine, the TVA's pruning sticks do not actually vaporize people or timelines; they dump all erased matter, broken realities, and unwanted variants into a desolate wasteland at the edge of existence. There, a massive living storm cloud called Alioth devours everything before it can reach the Citadel beyond. Inside the Void, Loki met Kid Loki, Boastful Loki, Alligator Loki, and an elderly Classic Loki who had survived Thanos by faking his death with a lifelike illusion. Together with Sylvie, Classic Loki conjured a breathtaking full-scale illusion of Asgard to distract Alioth, sacrificing himself with the iconic shout of glorious purpose so Loki and Sylvie could enchant the beast and step through the gateway to the Citadel at the End of Time."
+    },
+    {
+      "chapter": "CHAPTER 7: HE WHO REMAINS",
+      "headline": "The Truth About the Multiversal War",
+      "bullets": [
+        "31st-century scientist discovered infinite Earths",
+        "Good and evil variants went to war",
+        "One variant isolated the Sacred Timeline"
+      ],
+      "image": "multiverse/assets/comics/doom_comic.jpg",
+      "narration": "Inside the Citadel at the End of Time, Loki and Sylvie finally met the true architect of the TVA: He Who Remains, a charismatic yet exhausted variant of Nathaniel Richards from the 31st century. He explained that centuries earlier, a scientist on Earth discovered universes stacked on top of one another. Variants of himself made contact across realities, sharing science and lifting each other up, until the darker, power-hungry variants realized they could conquer other Earths instead. That sparked a catastrophic Multiversal War that threatened to wipe out all of existence. To stop it, He Who Remains harnessed Alioth, ended the war by destroying rival timelines, and built the TVA to prune every new branch before another evil variant could emerge. He offered Loki and Sylvie two choices: either take his place and keep pruning innocent timelines forever, or kill him and unleash infinite chaos back onto the multiverse."
+    },
+    {
+      "chapter": "CHAPTER 8: THE SACRED TIMELINE SHATTERS",
+      "headline": "Sylvie's Blade Ignited the Multiverse",
+      "bullets": [
+        "Loki tried to stop Sylvie from killing him",
+        "Sylvie sent Loki back to the TVA",
+        "Infinite branches exploded outward"
+      ],
+      "image": "multiverse/assets/comics/incursion_comic.jpg",
+      "narration": "Loki realized He Who Remains was not lying. As reckless as the TVA was, unleashing infinite variants without a plan could doom every universe. Sylvie, however, had spent her entire life running from the TVA and refused to let He Who Remains walk away. After a fierce duel inside the Citadel, Sylvie kissed Loki, kicked him through a Timedoor back to TVA headquarters, and plunged her blade straight into He Who Remains' chest. Before dying, He Who Remains simply smiled and said, See you soon. Instantly, the single glowing Sacred Timeline visible outside the Citadel fractured into dozens, then hundreds, then infinite wild branches crossing over one another. When Loki stumbled out into the TVA, Mobius did not even recognize him, and a giant statue of Kang stood where the Time Keepers used to be. The Multiverse Saga had officially begun."
+    },
+    {
+      "chapter": "CHAPTER 9: THE TEMPORAL LOOM COLLAPSES",
+      "headline": "Why Infinite Realities Broke the System",
+      "bullets": [
+        "Loom only refined one Sacred Timeline",
+        "Infinite branches caused total overload",
+        "Loki learned to control time slipping"
+      ],
+      "image": "multiverse/assets/comics/magic_tech_comic.jpg",
+      "narration": "Loki Season 2 picked up immediately after that cliffhanger. Because the TVA stopped pruning branches, the Temporal Loom, the massive machine weaving raw time into physical reality, began violently overloading. Loki started uncontrollably time slipping between past, present, and future TVA, teaming up with Mobius and brilliant engineer Ouroboros to widen the Loom before it exploded. Even after recruiting Victor Timely, a 19th-century variant of He Who Remains whose temporal aura could unlock the Loom's blast doors, Victor was spaghettified by lethal radiation the moment he stepped onto the gangway. Over the course of centuries of trial and error, Loki mastered time slipping completely, rewinding moments again and again until he realized a chilling truth: He Who Remains rigged the Temporal Loom as a failsafe. No matter how wide they built it, infinite branches would always overload it, automatically deleting every branch except the Sacred Timeline."
+    },
+    {
+      "chapter": "CHAPTER 10: GOD OF STORIES",
+      "headline": "Loki's Ultimate Cosmic Sacrifice",
+      "bullets": [
+        "Loki destroyed the Temporal Loom",
+        "Grabbed dying branches with bare hands",
+        "Wove Yggdrasil at the End of Time"
+      ],
+      "image": "multiverse/assets/comics/anchor_being_comic.jpg",
+      "narration": "Faced with an impossible equation, either let He Who Remains wipe out trillions of lives across branches or watch everything burn, Loki chose a third option nobody thought possible. Stepping out into the lethal temporal radiation without a suit, his Asgardian horns and green robes materialized as he blasted the Temporal Loom to pieces. As the freed timeline strands began decaying and turning gray in his hands, Loki infused them with his own magic, gathering the dying branches one by one and walking up the shattered steps to the End of Time. Sitting alone on the throne at the Citadel, Loki wove all infinite universes into a colossal living cosmic tree shaped like Yggdrasil. Becoming the God of Stories, Loki now literally holds the entire multiverse alive with his bare hands, giving every hero and every reality a chance to survive."
+    },
+    {
+      "chapter": "CHAPTER 11: WHY DOOMSDAY TARGETS THIS THRONE",
+      "headline": "How Loki Sets Up Victor Von Doom",
+      "bullets": [
+        "TVA now monitors multiversal threats",
+        "Loki is isolated holding infinite Earths",
+        "Mirrors Doom's Secret Wars power grab"
+      ],
+      "image": "multiverse/assets/comics/doom_comic.jpg",
+      "narration": "So why does Loki Season 2 matter so desperately heading into Avengers Doomsday this Friday? Think about the chessboard right now. The TVA no longer prunes innocent worlds; instead, as we saw in Deadpool and Wolverine, they monitor threats across realities. Meanwhile, Loki is sitting alone at the End of Time, acting as the living cosmic battery holding every universe together. In Marvel Comics' 2015 Secret Wars, when Incursions pushed the multiverse to collapse, Victor Von Doom did not wait for the Avengers to figure out a gentle solution. He went straight to the source of cosmic power holding reality together, seized it from the Beyonders, and rebuilt the shattered remnants into Battleworld as God Emperor Doom! With Kang variants sidelined and Robert Downey Junior entering as Doctor Doom, Loki's throne and the TVA's network are the exact keys Doom needs to reshape the multiverse."
+    },
+    {
+      "chapter": "CHAPTER 12: WHAT HAPPENED TO KANG?",
+      "headline": "The Quantumania & Council of Kangs Shift",
+      "bullets": [
+        "Ant-Man and Scott Lang trapped Kang",
+        "Council of Kangs teased in post-credits",
+        "Marvel pivoted the main threat to Doom"
+      ],
+      "image": "multiverse/assets/comics/earth_1218_comic.jpg",
+      "narration": "Before we wrap Part 1, let us address the elephant in the multiverse: what happened to Kang the Conqueror? Back in Ant-Man and the Wasp Quantumania, Scott Lang and Hope van Dyne battled an exiled Kang inside the Quantum Realm and destroyed his multiversal engine core, seemingly killing him before the post-credits scene revealed a coliseum packed with thousands of Kang variants led by Immortus, Rama-Tut, and Centurion. In Loki Season 2, Mobius casually mentioned that a TVA variant handled a threat in a 616-adjacent realm, and that the Council of Kangs still had not noticed the reformed TVA. With Marvel pivoting the Multiverse Saga's ultimate endgame away from Kang to Robert Downey Junior's Victor Von Doom, all of those dangling TVA and Quantum Realm threads now feed directly into Doom's rise as the supreme threat of Avengers Doomsday."
+    },
+    {
+      "chapter": "CHAPTER 13: TIMELINE RULES CHEAT SHEET",
+      "headline": "Three Laws You Must Remember",
+      "bullets": [
+        "Branches grow whenever choices diverge",
+        "Time travel creates parallel realities",
+        "Loki's magic sustains every branch alive"
+      ],
+      "image": "multiverse/assets/comics/magic_tech_comic.jpg",
+      "narration": "Let us lock in the three ironclad rules from Part 1 so nothing in Avengers Doomsday catches you off guard. Rule one: changing the past does not rewrite your own present, as Bruce Banner explained in Endgame, it creates a brand-new branch universe. Rule two: the TVA no longer prunes those branches; instead, Hunter B-15 and Mobius monitor realities for multiversal threats while keeping pruned junk locked in the Void under Alioth's guard. Rule three: Loki is not dead, and he is not on Asgard. As the God of Stories at the End of Time, Loki is the literal anchor keeping the cosmic Yggdrasil tree alive. If Victor Von Doom wants total power over the multiverse without gathering Infinity Stones, breaking or hijacking Loki's throne is step one."
+    },
+    {
+      "chapter": "CHAPTER 14: FAN THEORIES FOR PART 1",
+      "headline": "Could Doom Strike the TVA First?",
+      "bullets": [
+        "TVA monitors every Earth simultaneously",
+        "Victor Timely's Loom tech could be repurposed",
+        "Loki and Thor reunion teased for Doomsday"
+      ],
+      "image": "multiverse/assets/comics/incursion_comic.jpg",
+      "narration": "Fans have been debating one huge question all week: how does Avengers Doomsday open? One of the strongest theories is that Victor Von Doom makes his first move inside the TVA itself, or infiltrates the Citadel at the End of Time before Earth-616's Avengers even realize a multiversal war has begun. Think about how devastating that cold open would be: watching Doom walk past drawers full of useless Infinity Stones, disarming TVA Minutemen with a blend of latverian armor and dark sorcery, and confronting Loki on the throne of Yggdrasil. That would immediately establish Doctor Doom as a threat far beyond Thanos and kick off the Incursions we are covering tomorrow in Part 2."
+    },
+    {
+      "chapter": "CHAPTER 15: KEY CHARACTERS TO TRACK",
+      "headline": "Who Holds the Multiverse Together?",
+      "bullets": [
+        "Loki, Mobius, Sylvie & Hunter B-15",
+        "Thor and Loki's long-awaited reunion",
+        "Every TVA clue points toward Secret Wars"
+      ],
+      "image": "multiverse/assets/comics/dcu_earth0_comic.jpg",
+      "narration": "Before we close Part 1, let us spotlight the characters from Endgame and Loki who carry the highest emotional stakes into Avengers Doomsday. First is Loki himself, sitting alone on the throne of Yggdrasil, completely unaware that his brother Thor is still alive on Earth-616 fighting to protect Love, Gorr's daughter. Fans have waited since Infinity War in 2018 for Thor and Loki to reunite, and if Doom attacks Loki's throne, that reunion could be one of the emotional centerpieces of Doomsday. Second are Mobius and Hunter B-15 at the TVA, who now know every major timeline threat across realities. And third is Sylvie, the variant who broke the Sacred Timeline in the first place and still lives freely out on a branched Earth."
+    },
+    {
+      "chapter": "CHAPTER 16: INFINITY STONES VS MULTIVERSE POWER",
+      "headline": "Why the Old Weapons No Longer Matter",
+      "bullets": [
+        "Infinity Stones only work in their home universe",
+        "TVA desk drawers prove their limits",
+        "Doom seeks cosmic-tree level authority"
+      ],
+      "image": "multiverse/assets/comics/magic_tech_comic.jpg",
+      "narration": "One subtle detail from Loki Season 1 explains why Doctor Doom's threat is completely different from Thanos'. In the Infinity Saga, Thanos spent a decade hunting six Infinity Stones because inside a single universe, they make you a god. Yet the moment you step outside that universe into the TVA, or when universes collide in Incursions, Infinity Stones lose their grip over reality. Even in Marvel Comics' Secret Wars, Black Panther wielding an Infinity Gauntlet could not defeat God Emperor Doom when Doom held Beyonders-level power! That is why Doomsday shifts the battlefield from glowing gems to timeline anchors, cosmic relics, and Loki's living Yggdrasil tree."
+    },
+    {
+      "chapter": "CHAPTER 17: QUICK RECAP CHECKLIST",
+      "headline": "Everything Locked In From Part 1",
+      "bullets": [
+        "Time Heist let 2012 Loki escape",
         "Sylvie killed He Who Remains",
-        "Sacred Timeline split into infinite branches",
-        "The Multiverse Saga officially began"
+        "Loki became God of Stories at End of Time"
       ],
-      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\comics\\earth_1218_comic.jpg",
-      "narration": "He Who Remains offered Loki and Sylvie a brutal choice: either kill him and unleash infinite evil variants back onto the multiverse, or take over his throne and keep pruning innocent branches forever. Loki tried to pause and think it through, but Sylvie pushed him through a portal and drove her blade straight through He Who Remains' chest. In that single instant, the Sacred Timeline fractured into thousands of wild branches shooting off in every direction. That moment is the true starting gun of the Multiverse Saga, turning a single controlled universe into an unstoppable collision course."
+      "image": "multiverse/assets/comics/doom_comic.jpg",
+      "narration": "Let us do a rapid sixty-second recap of everything we covered in Part 1 before heading into Part 2 tomorrow. Avengers Endgame's Time Heist proved that removing Infinity Stones creates dark branch realities, and let a 2012 Loki escape with the Tesseract. Arrested by the TVA, Loki teamed up with Sylvie, exposed the Time Keepers as androids, and met He Who Remains at the Citadel at the End of Time. Sylvie killed He Who Remains, unleashing infinite branches and overloading the Temporal Loom. To save trillions of lives, Loki destroyed the Loom, wove the dying timelines into Yggdrasil, and became the God of Stories, leaving him isolated on the exact cosmic throne Doctor Doom wants to claim."
     },
     {
-      "chapter": "CHAPTER 6: LOKI BECOMES GOD OF STORIES",
-      "headline": "Holding Infinite Universes Alive",
-      "bullets": [
-        "Temporal Loom could not handle infinite branches",
-        "Loki mastered time slipping across centuries",
-        "Wove dying timelines into Yggdrasil tree"
-      ],
-      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\comics\\dcu_earth0_comic.jpg",
-      "narration": "In Loki Season 2, the explosion of new branches overloaded the TVA's Temporal Loom, a failsafe designed to destroy every branch except the Sacred Timeline. Loki spent centuries learning to control time slipping, trying everything to save the Loom without sacrificing trillions of lives. Finally, he realized the Loom was never meant to hold infinite freedom. Walking out onto the temporal radiation without a suit, Loki destroyed the Loom, grabbed the dying green timeline strands with his bare hands, and pulled them into a massive living cosmic tree shaped like Yggdrasil. Sitting at the center of time, Loki became the God of Stories, keeping the multiverse alive by sheer will."
-    },
-    {
-      "chapter": "CHAPTER 7: HOW THIS CONNECTS TO DOOMSDAY",
-      "headline": "Why Loki's Throne Is a Target",
-      "bullets": [
-        "TVA shifted from pruning to monitoring",
-        "Loki holds the entire multiverse together",
-        "Victor Von Doom wants cosmic control"
-      ],
-      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\comics\\doom_comic.jpg",
-      "narration": "So why does Loki's sacrifice matter so much for Avengers Doomsday? Because right now, Loki is literally the living battery holding every branch of the multiverse together, while the reformed TVA watches for dangerous threats across realities. In Marvel Comics' Secret Wars, when the multiverse began collapsing through Incursions, Doctor Doom did not wait for heroes to fix it. He hunted down the cosmic power holding reality together, stole it for himself, and forged Battleworld as God Emperor Doom! With Loki sitting unprotected at the End of Time and the TVA watching timelines decay, Victor Von Doom has a clear target."
-    },
-    {
-      "chapter": "CHAPTER 8: COMING TOMORROW IN PART 2",
+      "chapter": "CHAPTER 18: TOMORROW IN PART 2",
       "headline": "Next: Wanda, Spider-Man & Incursions",
       "bullets": [
-        "Part 2 drops tomorrow: Multiverse Cracks Open",
-        "WandaVision, No Way Home, and Doctor Strange 2",
-        "Subscribe so you do not miss Part 2!"
+        "Part 2 drops tomorrow: 15-min deep dive",
+        "WandaVision, No Way Home & Doctor Strange 2",
+        "Subscribe to E0 to 616 and Beyond!"
       ],
-      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\channel_banner.jpg",
-      "narration": "That wraps Part 1 of our four-day countdown to Avengers Doomsday! Tomorrow in Part 2, we are diving into how Wanda Maximoff, Peter Parker, and Doctor Strange accidentally cracked Earth-616 wide open, and what Earth-838's Illuminati revealed about deadly Incursions. Do you think Doctor Doom will target Loki at the End of Time first? Drop your theory in the comments, and please like, comment, and subscribe to E0 to 616 and Beyond so you catch Parts 2, 3, and 4 before Friday!"
+      "image": "multiverse/assets/channel_banner.jpg",
+      "narration": "That wraps Part 1 of our four-day, one-hour Road to Avengers Doomsday countdown! Now that you know how Endgame and Loki broke the Sacred Timeline and put Loki on the throne at the End of Time, tomorrow in Part 2 we jump straight into Earth-616's biggest reality cracks: Wanda Maximoff's Chaos Magic and the Darkhold in WandaVision, Peter Parker's shattered spell in Spider-Man No Way Home, Earth-838's terrifying Incursion warning in Doctor Strange 2, and Monica Rambeau waking up inside the X-Men universe in The Marvels. Do you think Doctor Doom goes after Loki's throne first, or targets Earth-616 directly? Drop your prediction in the comments below, and please like, comment, and subscribe to E0 to 616 and Beyond so you catch Parts 2, 3, and 4 before Friday's full Doomsday breakdown!"
     }
   ]
 }

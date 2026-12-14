@@ -20,6 +20,8 @@ import edge_tts
 import imageio_ffmpeg
 from PIL import Image, ImageDraw, ImageFont
 
+from render_short import normalize_tts_text
+
 WIDTH = 1920
 HEIGHT = 1080
 FPS = 24
@@ -40,7 +42,7 @@ def get_font(size: int, bold: bool = True) -> ImageFont.FreeTypeFont | ImageFont
 async def synth_audio(text: str, voice: str, out_mp3: Path, rate: str = "+0%") -> float:
     for attempt in range(3):
         try:
-            communicate = edge_tts.Communicate(text, voice, rate=rate)
+            communicate = edge_tts.Communicate(normalize_tts_text(text), voice, rate=rate)
             await communicate.save(str(out_mp3))
             break
         except Exception as exc:
@@ -197,30 +199,53 @@ async def build_long(storyboard_path: Path, out_mp4: Path, out_thumb: Path) -> N
             audio_path = tmp_dir / f"ch_{idx:02d}.mp3"
             dur = await synth_audio(ch["narration"], voice, audio_path, rate=rate)
 
-            slide_png = tmp_dir / f"ch_{idx:02d}.png"
-            img_path = Path(ch["image"]) if ch.get("image") else None
-            render_chapter_slide(
-                channel_title=channel_title,
-                chapter_label=ch.get("chapter", ""),
-                headline=ch["headline"],
-                bullets=ch.get("bullets", []),
-                image_path=img_path,
-                accent_rgb=accent_rgb,
-                out_png=slide_png,
-            )
-
-            print(f"[{idx+1}/{len(chapters)}] Encoding {dur:.1f}s widescreen chapter...", flush=True)
+            video_clip = Path(ch["video"]) if ch.get("video") and Path(ch["video"]).exists() else None
             seg_mp4 = tmp_dir / f"ch_{idx:02d}.mp4"
-            subprocess.run(
-                [
-                    ffmpeg, "-y", "-loop", "1", "-framerate", str(FPS),
-                    "-i", str(slide_png), "-i", str(audio_path),
-                    "-vf", f"scale={WIDTH}:{HEIGHT},format=yuv420p",
-                    "-c:v", "libx264", "-preset", "ultrafast", "-tune", "stillimage",
-                    "-c:a", "aac", "-b:a", "192k", "-shortest", str(seg_mp4),
-                ],
-                check=True, capture_output=True,
-            )
+            if video_clip:
+                print(f"[{idx+1}/{len(chapters)}] Encoding {dur:.1f}s widescreen chapter (B-roll)...", flush=True)
+                vf = (
+                    f"scale={WIDTH}:{HEIGHT}:force_original_aspect_ratio=increase,"
+                    f"crop={WIDTH}:{HEIGHT},eq=brightness=-0.10:contrast=1.10,"
+                    f"fade=t=in:st=0:d=0.25,format=yuv420p"
+                )
+                subprocess.run(
+                    [
+                        ffmpeg, "-y", "-stream_loop", "-1", "-i", str(video_clip), "-i", str(audio_path),
+                        "-map", "0:v:0", "-map", "1:a:0",
+                        "-vf", vf, "-r", str(FPS),
+                        "-c:v", "libx264", "-preset", "ultrafast", "-c:a", "aac", "-b:a", "192k",
+                        "-shortest", str(seg_mp4),
+                    ],
+                    check=True, capture_output=True,
+                )
+            else:
+                slide_png = tmp_dir / f"ch_{idx:02d}.png"
+                img_path = Path(ch["image"]) if ch.get("image") else None
+                render_chapter_slide(
+                    channel_title=channel_title,
+                    chapter_label=ch.get("chapter", ""),
+                    headline=ch["headline"],
+                    bullets=ch.get("bullets", []),
+                    image_path=img_path,
+                    accent_rgb=accent_rgb,
+                    out_png=slide_png,
+                )
+                print(f"[{idx+1}/{len(chapters)}] Encoding {dur:.1f}s widescreen chapter (animated slide)...", flush=True)
+                vf = (
+                    f"zoompan=z='min(1.0+0.0005*on,1.08)':d=1:"
+                    f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={WIDTH}x{HEIGHT}:fps={FPS},"
+                    f"fade=t=in:st=0:d=0.25,format=yuv420p"
+                )
+                subprocess.run(
+                    [
+                        ffmpeg, "-y", "-loop", "1", "-framerate", str(FPS),
+                        "-i", str(slide_png), "-i", str(audio_path),
+                        "-vf", vf,
+                        "-c:v", "libx264", "-preset", "ultrafast",
+                        "-c:a", "aac", "-b:a", "192k", "-shortest", str(seg_mp4),
+                    ],
+                    check=True, capture_output=True,
+                )
             seg_videos.append(seg_mp4)
 
         concat_txt = tmp_dir / "concat.txt"

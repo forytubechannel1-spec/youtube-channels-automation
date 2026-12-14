@@ -1,0 +1,74 @@
+name: Weekly Long-Form Videos (4x/Week)
+
+on:
+  schedule:
+    # Runs daily at 08:17 UTC (1:17 PM PKT) — cloud_long.py posts:
+    #   history-facts (Mon/Wed/Fri/Sun) & ai-news (Tue/Thu/Sat/Sun)
+    - cron: '17 8 * * *'
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: "Optional specific channel (history-facts or ai-news)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  generate-and-upload-long:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update && sudo apt-get install -y fonts-dejavu-core
+          pip install -r requirements.txt
+
+      - name: Restore YouTube OAuth & Email Credentials from GitHub Secrets
+        env:
+          CLIENT_SECRET_JSON: ${{ secrets.YT_CLIENT_SECRET_JSON }}
+          TOKEN_HISTORY_JSON: ${{ secrets.YT_TOKEN_HISTORY_JSON }}
+          TOKEN_AI_JSON: ${{ secrets.YT_TOKEN_AI_JSON }}
+          EMAIL_CONFIG_JSON: ${{ secrets.YT_EMAIL_CONFIG_JSON }}
+        run: |
+          mkdir -p pipeline/tokens
+          printf '%s' "$CLIENT_SECRET_JSON" > pipeline/client_secret.json
+          printf '%s' "$TOKEN_HISTORY_JSON" > pipeline/tokens/history-facts.json
+          printf '%s' "$TOKEN_AI_JSON" > pipeline/tokens/ai-news.json
+          printf '%s' "$EMAIL_CONFIG_JSON" > pipeline/email_config.json
+
+      - name: Generate, render, and upload scheduled Long-Form video
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          CHANNEL_INPUT: ${{ github.event.inputs.channel }}
+        run: |
+          set -o pipefail
+          if [ -n "$CHANNEL_INPUT" ]; then
+            python -u pipeline/cloud_long.py --channel "$CHANNEL_INPUT" 2>&1 | tee -a pipeline_run.log
+          else
+            python -u pipeline/cloud_long.py 2>&1 | tee -a pipeline_run.log
+          fi
+
+      - name: Send failure email with logs on hiccup
+        if: failure()
+        run: python -u pipeline/notify_failure.py
+
+      - name: Commit updated storyboards and uploaded_log
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add pipeline/uploaded_log.json history-facts/storyboards/ ai-news/storyboards/
+          git diff --staged --quiet || git commit -m "Weekly Long-Form batch and uploaded_log update"
+          git push

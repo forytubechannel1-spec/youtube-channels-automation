@@ -33,10 +33,20 @@
     "SiSE7hx8bpM",
     "T-NcHLFKA2k",
     "Lr8AejfDB3I",
-    "Be7GaTmkrtU"
+    "Be7GaTmkrtU",
+    "CiPqZMt7PvU"
   ],
   "daily_counts": {
     "2026-12-13": 2,
     "2026-12-14": 2
+  },
+  "channel_patterns": {
+    "ScreenCrush": [
+      {
+        "utc_hour": 21,
+        "type": "long",
+        "title": "The HUNT for Gollum BREAKDOWN - Lord of the Rings Easter Egg"
+      }
+    ]
   }
 }

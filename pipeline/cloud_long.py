@@ -77,6 +77,12 @@ async def generate_and_upload_long(api_key: str, channel_key: str) -> dict | Non
     if channel_key == "history-facts":
         live_context = fetch_history_context()
         angle = "deep-dive historical documentary / untold mystery (high watch-time storytelling)"
+    elif channel_key == "urdu-history":
+        live_context = fetch_history_context()
+        angle = "deep-dive historical documentary in natural Pakistani Urdu (ur-PK-AsadNeural) with Roman Urdu titles/bullets"
+    elif channel_key == "urdu-ai":
+        live_context = fetch_ai_news_context()
+        angle = "deep-dive AI & tech explainer in natural Pakistani Urdu (ur-PK-AsadNeural) with Roman Urdu titles/bullets"
     else:
         live_context = fetch_ai_news_context()
         angle = "deep-dive AI & tech explainer / weekly breakthrough breakdown with practical real-world takeaways"
@@ -196,6 +202,17 @@ async def run(target_channel: str | None = None) -> None:
 
     weekday = dt.datetime.now(dt.timezone.utc).weekday()
     channels = [target_channel] if target_channel else [k for k, days in WEEKLY_SCHEDULE.items() if weekday in days]
+
+    # Cloud milestone check: auto-trigger Urdu Long-Form #1 once urdu-history or urdu-ai hits >= 15 uploaded Shorts
+    if not target_channel:
+        cur_log = load_log()
+        for urdu_ch in ("urdu-history", "urdu-ai"):
+            shorts_done = sum(1 for k in cur_log if k.startswith(f"{urdu_ch}/") and "long_" not in k)
+            has_long = any(k.startswith(f"{urdu_ch}/long_") for k in cur_log)
+            if shorts_done >= 15 and not has_long and urdu_ch not in channels:
+                print(f"[{urdu_ch}] Reached {shorts_done} Shorts! Triggering Urdu Long-Form #1.", flush=True)
+                channels.append(urdu_ch)
+
     if not channels:
         print(f"No Long-Form channels scheduled for weekday={weekday}.", flush=True)
         return

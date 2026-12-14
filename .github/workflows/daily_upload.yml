@@ -9,6 +9,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: repo-main-push
+  cancel-in-progress: false
+
 jobs:
   upload-shorts:
     runs-on: ubuntu-latest
@@ -86,4 +90,5 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add pipeline/uploaded_log.json history-facts/ ai-news/ urdu-history/ urdu-ai/ multiverse/
           git diff --staged --quiet || git commit -m "Daily cloud Shorts batch and uploaded_log update"
+          git pull --rebase --autostash origin main || true
           git push

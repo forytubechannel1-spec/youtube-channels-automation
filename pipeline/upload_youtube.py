@@ -107,6 +107,9 @@ def upload_video(
     try:
         response = _do_insert(privacy_status, publish_at)
     except Exception as exc:
+        err_str = str(exc)
+        if "uploadLimitExceeded" in err_str or "quotaExceeded" in err_str:
+            raise
         if publish_at or privacy_status == "public":
             print(f"Public/scheduled upload rejected ({exc}); falling back to private...", flush=True)
             response = _do_insert("private", None)

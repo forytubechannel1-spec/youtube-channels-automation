@@ -110,10 +110,12 @@ def main() -> None:
         if not vid_dir.exists():
             continue
         meta_files = sorted(vid_dir.glob("*.metadata.json"))
+        # On Sundays, long_form.yml uploads both history-facts & ai-news; cap Shorts to 1 each to stay safely within 10k quota
+        channel_limit = 1 if (now_utc.weekday() == 6 and channel_key in ("history-facts", "ai-news")) else args.per_channel
         count = 0
 
         for mf in meta_files:
-            if count >= args.per_channel:
+            if count >= channel_limit:
                 break
             meta = json.loads(mf.read_text(encoding="utf-8"))
             raw_name = Path(meta["video_file"].replace("\\", "/")).name
@@ -126,13 +128,11 @@ def main() -> None:
 
             publish_at = None
             if channel_key == "multiverse":
-                # Sync with New Rockstars' US Pacific afternoon/evening window (12:30 PM PT = 20:30 UTC, 5:00 PM PT = 01:00 UTC next day)
-                if count == 0:
-                    target_dt = now_utc.replace(hour=20, minute=30, second=0, microsecond=0)
-                    if target_dt <= now_utc:
-                        target_dt += dt.timedelta(days=1)
-                else:
-                    target_dt = (now_utc + dt.timedelta(days=1)).replace(hour=1, minute=0, second=0, microsecond=0)
+                # Sync with New Rockstars' US Pacific window (20:30 UTC, then +4.5h at 01:00 UTC next day)
+                first_dt = now_utc.replace(hour=20, minute=30, second=0, microsecond=0)
+                if first_dt <= now_utc:
+                    first_dt += dt.timedelta(days=1)
+                target_dt = first_dt if count == 0 else (first_dt + dt.timedelta(hours=4, minutes=30))
                 publish_at = target_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
             elif args.stagger_hours > 0 and count > 0:
                 target_dt = now_utc + dt.timedelta(hours=args.stagger_hours * count)
@@ -168,6 +168,20 @@ def main() -> None:
             )
             count += 1
             total_uploaded += 1
+
+    # Prune already-uploaded MP4s older than 2 days from git to prevent repository bloat
+    cutoff = now_utc.timestamp() - 2 * 86400
+    pruned = 0
+    for channel_key in ["history-facts", "ai-news", "urdu-history", "urdu-ai", "multiverse"]:
+        vid_dir = BASE_DIR / channel_key / "videos"
+        if not vid_dir.exists():
+            continue
+        for mp4 in vid_dir.glob("*.mp4"):
+            if f"{channel_key}/{mp4.name}" in log and mp4.stat().st_mtime < cutoff:
+                mp4.unlink(missing_ok=True)
+                pruned += 1
+    if pruned:
+        print(f"Pruned {pruned} old uploaded MP4s to keep repo lean.", flush=True)
 
     if uploaded_items:
         send_email_notification(uploaded_items)

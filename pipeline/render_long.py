@@ -22,7 +22,18 @@ from PIL import Image, ImageDraw, ImageFont
 
 from render_short import normalize_tts_text
 
+BASE_DIR = Path(__file__).resolve().parent.parent
 WIDTH = 1920
+
+
+def _resolve_asset(raw: str | None) -> Path | None:
+    if not raw:
+        return None
+    p = Path(raw)
+    if p.exists():
+        return p
+    rel = BASE_DIR / raw
+    return rel if rel.exists() else None
 HEIGHT = 1080
 FPS = 24
 
@@ -180,10 +191,10 @@ async def build_long(storyboard_path: Path, out_mp4: Path, out_thumb: Path) -> N
     voice = data.get("voice", "en-US-AndrewNeural")
     rate = data.get("rate", "+0%")
     accent_rgb = tuple(data.get("accent_rgb", [0, 212, 255]))
-    bg_music = Path(data["bg_music"]) if data.get("bg_music") and Path(data["bg_music"]).exists() else None
+    bg_music = _resolve_asset(data.get("bg_music"))
     chapters = data["chapters"]
 
-    thumb_img = Path(data["thumbnail_bg"]) if data.get("thumbnail_bg") and Path(data["thumbnail_bg"]).exists() else None
+    thumb_img = _resolve_asset(data.get("thumbnail_bg"))
     out_thumb.parent.mkdir(parents=True, exist_ok=True)
     render_thumbnail(data["thumbnail_title"], data.get("thumbnail_subtitle", ""), thumb_img, accent_rgb, out_thumb)
 
@@ -199,7 +210,7 @@ async def build_long(storyboard_path: Path, out_mp4: Path, out_thumb: Path) -> N
             audio_path = tmp_dir / f"ch_{idx:02d}.mp3"
             dur = await synth_audio(ch["narration"], voice, audio_path, rate=rate)
 
-            video_clip = Path(ch["video"]) if ch.get("video") and Path(ch["video"]).exists() else None
+            video_clip = _resolve_asset(ch.get("video"))
             seg_mp4 = tmp_dir / f"ch_{idx:02d}.mp4"
             if video_clip:
                 print(f"[{idx+1}/{len(chapters)}] Encoding {dur:.1f}s widescreen chapter (B-roll)...", flush=True)
@@ -220,7 +231,7 @@ async def build_long(storyboard_path: Path, out_mp4: Path, out_thumb: Path) -> N
                 )
             else:
                 slide_png = tmp_dir / f"ch_{idx:02d}.png"
-                img_path = Path(ch["image"]) if ch.get("image") else None
+                img_path = _resolve_asset(ch.get("image"))
                 render_chapter_slide(
                     channel_title=channel_title,
                     chapter_label=ch.get("chapter", ""),

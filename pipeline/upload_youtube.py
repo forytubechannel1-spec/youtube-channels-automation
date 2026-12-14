@@ -119,11 +119,14 @@ def upload_video(
     print(f"Uploaded video ID: {video_id} (privacy={actual_privacy}, publishAt={actual_publish_at})", flush=True)
 
     if thumbnail_path and thumbnail_path.exists():
-        youtube.thumbnails().set(
-            videoId=video_id,
-            media_body=MediaFileUpload(str(thumbnail_path)),
-        ).execute()
-        print(f"Uploaded thumbnail: {thumbnail_path}")
+        try:
+            youtube.thumbnails().set(
+                videoId=video_id,
+                media_body=MediaFileUpload(str(thumbnail_path)),
+            ).execute()
+            print(f"Uploaded thumbnail: {thumbnail_path}", flush=True)
+        except Exception as exc:
+            print(f"Warning: could not set custom thumbnail (enable Intermediate Features/phone verification): {exc}", flush=True)
 
     return video_id, actual_privacy, actual_publish_at
 

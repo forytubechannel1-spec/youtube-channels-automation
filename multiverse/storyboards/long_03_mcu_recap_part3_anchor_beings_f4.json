@@ -1,0 +1,78 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "accent_rgb": [244, 63, 94],
+  "bg_music": "multiverse/assets/bg_music.mp3",
+  "thumbnail_bg": "multiverse/assets/comics/anchor_being_comic.jpg",
+  "thumbnail_title": "MCU RECAP PART 3",
+  "thumbnail_subtitle": "ANCHOR BEINGS & FANTASTIC FOUR",
+  "chapters": [
+    {
+      "chapter": "CHAPTER 1: THE FINAL PIECE OF THE PUZZLE",
+      "headline": "2 Days Until Avengers Doomsday",
+      "bullets": [
+        "Part 3 of our Road to Doomsday",
+        "Anchor Beings and timeline decay",
+        "How the Fantastic Four enter the fight"
+      ],
+      "image": "multiverse/assets/comics/anchor_being_comic.jpg",
+      "narration": "We are just two days away from Avengers Doomsday! In Parts 1 and 2, we covered how Endgame, Loki, Wanda, and Spider-Man shattered the Sacred Timeline and triggered Incursions. Today in Part 3, we uncover the ticking time bomb introduced in Deadpool and Wolverine, Anchor Beings, and explain how Marvel's First Family, the Fantastic Four, bridge directly into Doctor Doom's arrival."
+    },
+    {
+      "chapter": "CHAPTER 2: ANCHOR BEINGS EXPLAINED",
+      "headline": "Why One Hero Holds a Universe Together",
+      "bullets": [
+        "Introduced by TVA agent Paradox",
+        "Anchor Being death triggers slow decay",
+        "Takes centuries unless accelerated"
+      ],
+      "image": "multiverse/assets/comics/doom_comic.jpg",
+      "narration": "In Deadpool and Wolverine, rogue TVA agent Paradox kidnapped Wade Wilson and revealed a terrifying secret about how realities survive. Every universe has an Anchor Being, a figure of such massive importance that when they die, their entire timeline begins decaying from the inside out. For Earth-10005, that Anchor Being was Logan, whose heroic sacrifice in the movie Logan doomed his universe to slow unraveling."
+    },
+    {
+      "chapter": "CHAPTER 3: EARTH-616'S ANCHOR CRISIS",
+      "headline": "Did Tony Stark's Death Doomed 616?",
+      "bullets": [
+        "Iron Man sacrificed himself in Endgame",
+        "No clear replacement Anchor confirmed",
+        "Leaves Earth-616 open to Doom"
+      ],
+      "image": "multiverse/assets/comics/magic_tech_comic.jpg",
+      "narration": "Now ask yourself the biggest question heading into Avengers Doomsday: who was Earth-616's Anchor Being? Almost every sign points to Tony Stark, the hero who launched the MCU and sacrificed himself in Endgame. If Earth-616's Anchor Being is gone, our main universe could already be quietly decaying, making it desperate for a savior or vulnerable to someone wearing Tony's face: Victor Von Doom."
+    },
+    {
+      "chapter": "CHAPTER 4: THE VOID AT THE END OF TIME",
+      "headline": "Where Pruned Heroes & Variants Survive",
+      "bullets": [
+        "Trash heap of dead universes",
+        "Home to Cassandra Nova and Alioth",
+        "Major Secret Wars Battleworld parallel"
+      ],
+      "image": "multiverse/assets/comics/incursion_comic.jpg",
+      "narration": "Deadpool and Wolverine also gave us our closest look yet at the Void, the cosmic wasteland at the End of Time where pruned heroes, forgotten Fox characters, and broken timelines are dumped before Alioth devours them. In Marvel Comics, Battleworld in Secret Wars was built from the surviving fragments of destroyed Earths stitched together by Doctor Doom. The Void is essentially the MCU's prototype for Battleworld."
+    },
+    {
+      "chapter": "CHAPTER 5: THE FANTASTIC FOUR CONNECTION",
+      "headline": "A Retro-Futuristic Alternate Earth",
+      "bullets": [
+        "Set in a 1960s-inspired retro world",
+        "Reed Richards is Doom's ultimate rival",
+        "Galactus threat pushes them to 616"
+      ],
+      "image": "multiverse/assets/comics/earth_1218_comic.jpg",
+      "narration": "You cannot tell a Doctor Doom story without the Fantastic Four! Marvel's First Family, Reed Richards, Sue Storm, Johnny Storm, and Ben Grimm, come from a stylized retro-futuristic alternate universe threatened by Galactus. In comics lore, Reed Richards is Victor Von Doom's greatest intellectual rival, and Doom's obsession with proving himself superior to Reed drives almost every scheme he builds. As their world collides with Earth-616, the Fantastic Four become key players in Doomsday."
+    },
+    {
+      "chapter": "CHAPTER 6: COMING TOMORROW IN PART 4",
+      "headline": "Tomorrow: Who Is Doctor Doom?",
+      "bullets": [
+        "Part 4 drops tomorrow on Release Eve",
+        "Full Victor Von Doom comic lore",
+        "Subscribe so you do not miss Part 4!"
+      ],
+      "image": "multiverse/assets/channel_banner.jpg",
+      "narration": "Tomorrow is the final chapter before Avengers Doomsday hits theaters! In Part 4, we break down Victor Von Doom's complete comic origin, how he became God Emperor Doom in Secret Wars, and our biggest predictions for Friday. Please like, comment, and subscribe to E0 to 616 and Beyond!"
+    }
+  ]
+}

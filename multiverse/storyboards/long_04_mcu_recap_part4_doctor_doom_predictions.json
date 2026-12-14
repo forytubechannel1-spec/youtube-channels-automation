@@ -1,0 +1,78 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "accent_rgb": [244, 63, 94],
+  "bg_music": "multiverse/assets/bg_music.mp3",
+  "thumbnail_bg": "multiverse/assets/comics/doom_comic.jpg",
+  "thumbnail_title": "MCU RECAP PART 4",
+  "thumbnail_subtitle": "DOCTOR DOOM & FINAL PREDICTIONS",
+  "chapters": [
+    {
+      "chapter": "CHAPTER 1: RELEASE EVE FINALE",
+      "headline": "Avengers Doomsday Drops Tomorrow!",
+      "bullets": [
+        "Part 4 of our Road to Doomsday",
+        "Victor Von Doom comic-book breakdown",
+        "Final predictions before Friday"
+      ],
+      "image": "multiverse/assets/comics/doom_comic.jpg",
+      "narration": "Avengers Doomsday arrives tomorrow! Across Parts 1, 2, and 3, we traced every timeline fracture from Endgame and Loki to Incursions, Anchor Beings, and the Fantastic Four. Today in our final countdown chapter, we focus on the man at the center of it all: Victor Von Doom, why Robert Downey Junior playing him is bigger than a cameo, and what Secret Wars comics tell us happens next."
+    },
+    {
+      "chapter": "CHAPTER 2: WHO IS VICTOR VON DOOM?",
+      "headline": "Genius Engineering Meets Dark Sorcery",
+      "bullets": [
+        "Monarch of Latveria, scarred prodigy",
+        "Rivals Tony Stark in armor and tech",
+        "Rivals Doctor Strange in mystic arts"
+      ],
+      "image": "multiverse/assets/comics/magic_tech_comic.jpg",
+      "narration": "In Marvel Comics, Victor Von Doom is not a typical conqueror. Born in Latveria, Doom mastered both cutting-edge science and ancient dark sorcery after his mother's soul was trapped in Mephisto's realm. That makes him uniquely terrifying: he builds power armor to rival Iron Man while casting spells strong enough to challenge Doctor Strange. Unlike Thanos, Doom truly believes only his iron rule can save humanity from destroying itself."
+    },
+    {
+      "chapter": "CHAPTER 3: GOD EMPEROR DOOM",
+      "headline": "How Doom Won 2015's Secret Wars",
+      "bullets": [
+        "Multiverse collapsed during final Incursion",
+        "Doom stole Beyonder-level cosmic power",
+        "Built Battleworld from dying Earths"
+      ],
+      "image": "multiverse/assets/comics/incursion_comic.jpg",
+      "narration": "During the 2015 Secret Wars comic event, Earth-616 and Earth-1610 faced the final Incursion, and the Avengers failed to stop it. At the last second, Doctor Doom confronted the Beyonders, stole their godlike power, and salvaged fragments of dead universes into one patchwork planet called Battleworld. Ruling as God Emperor Doom with Doctor Strange as his sheriff, Victor literally became the savior and dictator of reality itself."
+    },
+    {
+      "chapter": "CHAPTER 4: THE RDJ CASTING TWIST",
+      "headline": "Why Doom Wears Tony Stark's Face",
+      "bullets": [
+        "Variant or twisted reflection of Tony",
+        "Exploits the Avengers' deepest grief",
+        "A dark mirror to Endgame's hero"
+      ],
+      "image": "multiverse/assets/comics/anchor_being_comic.jpg",
+      "narration": "When Marvel cast Robert Downey Junior as Victor Von Doom, fans wondered how it would work without erasing Tony Stark's Endgame sacrifice. Think about the emotional devastation: imagine Spider-Man, Doctor Strange, and Pepper Potts facing an unstoppable genius wearing Tony's exact face, claiming he is here to save the multiverse from Incursions by any means necessary. Whether he is from the Fantastic Four's Earth or a dark multiverse branch, that psychological weapon hits harder than any Infinity Stone."
+    },
+    {
+      "chapter": "CHAPTER 5: OUR FINAL DOOMSDAY PREDICTIONS",
+      "headline": "What Happens Tomorrow and Beyond",
+      "bullets": [
+        "Doom targets Loki at the End of Time",
+        "X-Men and Earth-616 collide in an Incursion",
+        "Sets up Battleworld for Secret Wars"
+      ],
+      "image": "multiverse/assets/comics/earth_1218_comic.jpg",
+      "narration": "Here are our three final predictions before tomorrow's premiere. First, Doom learns about the dying timelines and targets Loki's throne at the End of Time. Second, an Incursion erupts between Earth-616 and the X-Men universe where Monica Rambeau is trapped. Third, Doomsday ends on a devastating cliffhanger where Doom seizes cosmic power and leaves the surviving heroes stranded on Battleworld."
+    },
+    {
+      "chapter": "CHAPTER 6: FRIDAY BREAKDOWN COMING",
+      "headline": "Full Doomsday Breakdown Tomorrow!",
+      "bullets": [
+        "Spoiler breakdown & Easter eggs Friday",
+        "Every post-credits scene explained",
+        "Like, comment, and subscribe!"
+      ],
+      "image": "multiverse/assets/channel_banner.jpg",
+      "narration": "That completes our four-part Road to Avengers Doomsday! Tomorrow on release day, we are dropping our full Avengers Doomsday breakdown, Easter eggs, and post-credits analysis right here on E0 to 616 and Beyond. Drop your biggest prediction in the comments, and please like, comment, and subscribe so you do not miss Friday's deep dive!"
+    }
+  ]
+}

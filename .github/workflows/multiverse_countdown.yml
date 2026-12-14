@@ -1,0 +1,57 @@
+name: Multiverse Pre-Doomsday Countdown (Dec 15-17)
+
+on:
+  schedule:
+    # Runs Dec 15, 16, 17 at 09:17 UTC (2:17 PM PKT)
+    - cron: '17 9 15,16,17 12 *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  countdown-long:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update && sudo apt-get install -y fonts-dejavu-core
+          pip install -r requirements.txt
+
+      - name: Restore Multiverse YouTube & Email Credentials
+        env:
+          CLIENT_SECRET_MULTIVERSE_JSON: ${{ secrets.YT_CLIENT_SECRET_MULTIVERSE_JSON }}
+          TOKEN_MULTIVERSE_JSON: ${{ secrets.YT_TOKEN_MULTIVERSE_JSON }}
+          EMAIL_CONFIG_JSON: ${{ secrets.YT_EMAIL_CONFIG_JSON }}
+        run: |
+          mkdir -p pipeline/tokens
+          printf '%s' "$CLIENT_SECRET_MULTIVERSE_JSON" > pipeline/client_secret_multiverse.json
+          printf '%s' "$TOKEN_MULTIVERSE_JSON" > pipeline/tokens/multiverse.json
+          printf '%s' "$EMAIL_CONFIG_JSON" > pipeline/email_config.json
+
+      - name: Render and upload today's Road to Doomsday Long-Form part
+        run: |
+          set -o pipefail
+          python -u pipeline/multiverse_countdown.py 2>&1 | tee -a pipeline_run.log
+
+      - name: Send failure email with logs on hiccup
+        if: failure()
+        run: python -u pipeline/notify_failure.py
+
+      - name: Commit updated uploaded_log
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add pipeline/uploaded_log.json
+          git diff --staged --quiet || git commit -m "Multiverse Pre-Doomsday Countdown upload"
+          git push

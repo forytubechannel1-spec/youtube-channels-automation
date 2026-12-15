@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "THE FINAL DESTINATION",
+      "caption": "Avengers Doomsday leads to a specific planet reset!",
+      "narration": "Avengers Doomsday is leading to one specific location that will reset the entire MCU! We are talking about the patchwork planet known as Battleworld.",
+      "image": "",
+      "video": "/tmp/tmp_za278bl/2026-12-15_03_battleworld_reset_mcu_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "FRAGMENTS OF REALITY",
+      "caption": "Doom creates this world from dying universes!",
+      "narration": "In the comics, Doom creates this world from the fragments of dying universes! He rules as God Emperor Doom while the multiverse collapses.",
+      "image": "/tmp/tmp_za278bl/2026-12-15_03_battleworld_reset_mcu_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "MULTIVERSE REBOOT",
+      "caption": "Marvel is rebuilding the entire sandbox from scratch!",
+      "narration": "This means every movie after Doomsday could take place on this single crazy planet! Marvel is literally rebuilding the entire sandbox from scratch.",
+      "image": "/tmp/tmp_za278bl/2026-12-15_03_battleworld_reset_mcu_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "VARIANT CHAOS",
+      "caption": "Which dead character do you want to return?",
+      "narration": "Which dead character do you want to see return for Battleworld? Tell me below! Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmp_za278bl/2026-12-15_03_battleworld_reset_mcu_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

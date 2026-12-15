@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "COSMIC POWER THEFT",
+      "caption": "Doom has stolen the most powerful energy in history!",
+      "narration": "Did you know Doctor Doom has already stolen the most powerful energy in the cosmos? In the comics, Doom drains the Silver Surfer to become a literal god!",
+      "image": "",
+      "video": "/tmp/tmp_za278bl/2026-12-15_01_doom_steals_cosmic_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "COMIC BOOK LORE",
+      "caption": "Fantastic Four issue fifty seven changed everything!",
+      "narration": "This happened in Fantastic Four fifty seven and it changed Marvel history forever! Doom proved that human technology can trap even a cosmic herald.",
+      "image": "/tmp/tmp_za278bl/2026-12-15_01_doom_steals_cosmic_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "DOOMSDAY IMPLICATIONS",
+      "caption": "Robert Downey Junior is hunting the Surfer next!",
+      "narration": "With Avengers Doomsday coming, this means Robert Downey Junior might hunt down the Silver Surfer first! Stealing the Power Cosmic is how Doom prepares for Secret Wars.",
+      "image": "/tmp/tmp_za278bl/2026-12-15_01_doom_steals_cosmic_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "FINAL VERDICT",
+      "caption": "The Avengers do not stand a single chance!",
+      "narration": "If Victor gets this power, the Avengers do not stand a single chance! Who do you think would win this cosmic fight? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmp_za278bl/2026-12-15_01_doom_steals_cosmic_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

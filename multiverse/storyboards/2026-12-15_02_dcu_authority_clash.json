@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "LETHAL JUSTICE COMING",
+      "caption": "James Gunn is bringing the deadliest team to DC!",
+      "narration": "James Gunn is bringing the deadliest team to the DCU and Superman is not ready! The Authority does not follow the rules that Clark Kent lives by.",
+      "image": "",
+      "video": "/tmp/tmp_za278bl/2026-12-15_02_dcu_authority_clash_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "BRUTAL HERO ORIGINS",
+      "caption": "They fix the world by removing any threat!",
+      "narration": "In the comics, this team fixes the world by removing anyone they see as a threat! They are brutal, efficient, and completely unstoppable.",
+      "image": "/tmp/tmp_za278bl/2026-12-15_02_dcu_authority_clash_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "GODS AND MONSTERS",
+      "caption": "A massive clash of ideals is coming soon!",
+      "narration": "This sets up a massive clash of ideals for Superman and the Gods and Monsters era! Superman might have to fight other heroes to save the world.",
+      "image": "/tmp/tmp_za278bl/2026-12-15_02_dcu_authority_clash_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "MORAL BREAKDOWN",
+      "caption": "Will the DCU be too dark for Clark?",
+      "narration": "Will the DCU be too dark for the Man of Steel? Let me know your thoughts in the comments! Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmp_za278bl/2026-12-15_02_dcu_authority_clash_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

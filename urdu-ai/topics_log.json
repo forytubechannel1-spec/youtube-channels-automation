@@ -32,7 +32,7 @@
   {
     "date": "2026-12-13",
     "format": "short",
-    "topic": "AI Words Nahi Parhta—Tokens Parhta Hai! (45s Explained) #ai #llm #urdu #shorts",
+    "topic": "AI Words Nahi Parhta\u2014Tokens Parhta Hai! (45s Explained) #ai #llm #urdu #shorts",
     "file": "urdu_short_06_tokens_explained.mp4"
   },
   {
@@ -46,5 +46,23 @@
     "format": "short",
     "topic": "Vibe Coding Kya Hai? Bina Syntax Yaad Kiye App Banayein #ai #coding #urdu #shorts",
     "file": "urdu_short_08_vibe_coding_urdu.mp4"
+  },
+  {
+    "date": "2026-12-15",
+    "format": "short",
+    "topic": "Phone Ke Liye AI Driver? Android AI Agents Kya Hain #ai #shorts",
+    "file": "2026-12-15_01_android_ai_driver.mp4"
+  },
+  {
+    "date": "2026-12-15",
+    "format": "short",
+    "topic": "AI Apne Liye Code Kaise Likhta Hai? Aura Explained #ai #coding #shorts",
+    "file": "2026-12-15_02_ai_coding_gym.mp4"
+  },
+  {
+    "date": "2026-12-15",
+    "format": "short",
+    "topic": "AI Agent Par Nazar Kaise Rakhein? AI Firewall Samjhein #ai #security #shorts",
+    "file": "2026-12-15_03_ai_firewall_security.mp4"
   }
 ]

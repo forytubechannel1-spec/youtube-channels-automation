@@ -48,10 +48,10 @@ CHANNEL_CONFIG = {
         "channel_title": "Anjani Tareekh",
         "voice": "ur-PK-AsadNeural",
         "accent_rgb": [212, 175, 55],
-        "niche": "South Asian & Pakistani/Indian history, Partition-era turning points, objective India-Pakistan economic & geopolitical history, Mughal secrets, and world mysteries for Urdu/Hindi audiences",
+        "niche": "South Asian & Pakistani/Indian history, folklore, historical horror & haunted forts, Indus Valley Civilization (Mohenjo-daro/Harappa), Mahabharat & Ramayana lore, arrival of Islam in the subcontinent, Mughal secrets, and objective India-Pakistan historical & economic comparisons",
         "banner": "urdu-history/assets/channel_banner.jpg",
-        "default_tags": ["urdu history", "pakistan india history", "anjani tareekh", "south asia history", "shorts"],
-        "winning_style": "PROVEN VIRAL FORMULA: Focus on high-curiosity South Asian / India-Pakistan historical & economic comparisons (e.g., 1947 Partition decisions, Indus Waters Treaty, why India & Pakistan economies diverged, Mughal secrets) using balanced, factual storytelling—no hate or abuse so ads stay 100% monetizable.",
+        "default_tags": ["urdu history", "anjani tareekh", "indus valley", "south asia history", "urdu horror", "shorts"],
+        "winning_style": "PROVEN VIRAL FORMULA: Rotate across high-curiosity Pakistani & Indian pillars: (1) South Asian folklore & haunted historical forts/mysteries, (2) Indus Valley Civilization & ancient epics (Mahabharat/Ramayana cultural lore), (3) Arrival of Islam in the subcontinent & Mughal secrets, (4) Objective India-Pakistan Partition & economic history—always factual and advertiser-friendly.",
         "language": "Urdu",
     },
     "urdu-ai": {

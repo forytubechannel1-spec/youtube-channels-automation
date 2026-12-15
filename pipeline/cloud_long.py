@@ -81,7 +81,7 @@ async def generate_and_upload_long(api_key: str, channel_key: str) -> dict | Non
         angle = "deep-dive historical documentary / untold mystery (high watch-time storytelling)"
     elif channel_key == "urdu-history":
         live_context = fetch_history_context()
-        angle = "deep-dive historical documentary in natural Pakistani Urdu (ur-PK-AsadNeural) with Roman Urdu titles/bullets"
+        angle = "deep-dive 'Story, Origin & Inquiry' documentary + non-political fact-debunking in calm dramatic Pakistani Urdu (ur-PK-AsadNeural) covering South Asian folklore, epics, Indus Valley, or historical mysteries (skip any government politics)"
     elif channel_key == "urdu-ai":
         live_context = fetch_ai_news_context()
         angle = "deep-dive AI & tech explainer in natural Pakistani Urdu (ur-PK-AsadNeural) with Roman Urdu titles/bullets"

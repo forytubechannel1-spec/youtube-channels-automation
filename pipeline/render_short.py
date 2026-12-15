@@ -116,11 +116,13 @@ def write_ass_subtitles(
     words: list[dict],
     duration: float,
     accent_rgb: tuple[int, int, int],
+    style: str = "default",
 ) -> None:
     """Create an ASS subtitle file with top header + phrase-synced bold captions."""
     r, g, b = accent_rgb
     # ASS uses &HBBGGRR
     ass_accent = f"&H00{b:02X}{g:02X}{r:02X}"
+    cap_color = "&H0000E5FF" if style == "mythic" else "&H00FFFFFF"
 
     lines = [
         "[Script Info]",
@@ -132,7 +134,7 @@ def write_ass_subtitles(
         "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
         f"Style: Badge,Arial,36,{ass_accent},&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,0,8,60,60,90,1",
         "Style: Header,Arial,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,8,60,60,220,1",
-        "Style: Caption,Arial,68,&H00FFFFFF,&H0000FFFF,&H00000000,&H99000000,-1,0,0,0,100,100,0,0,1,5,2,2,60,60,360,1",
+        f"Style: Caption,Arial,68,{cap_color},&H0000FFFF,&H00000000,&H99000000,-1,0,0,0,100,100,0,0,1,5,2,2,60,60,360,1",
         "",
         "[Events]",
         "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
@@ -243,14 +245,16 @@ async def build_short(storyboard_path: Path, out_mp4: Path) -> None:
             dur, words = await synth_segment_with_words(seg["narration"], voice, audio_path, rate=seg_rate, pitch=seg_pitch)
 
             ass_path = tmp_dir / f"seg_{idx:02d}.ass"
+            caption_text = seg["caption"].upper() if style == "mythic" else seg["caption"]
             write_ass_subtitles(
                 ass_path=ass_path,
                 channel_title=channel_title,
                 header=seg.get("header", ""),
-                caption=seg["caption"],
+                caption=caption_text,
                 words=words,
                 duration=dur,
                 accent_rgb=accent_rgb,
+                style=style,
             )
 
             video_clip = Path(seg["video"]) if seg.get("video") and Path(seg["video"]).exists() else None
@@ -259,11 +263,12 @@ async def build_short(storyboard_path: Path, out_mp4: Path) -> None:
 
             print(f"[{idx+1}/{len(segments)}] Encoding {dur:.1f}s segment ({'B-roll' if video_clip else 'image'})...", flush=True)
             if video_clip:
-                eq_filter = (
-                    "eq=brightness=-0.06:contrast=1.16:saturation=1.28,vignette=PI/4,fade=t=in:st=0:d=0.16:color=white"
-                    if style == "comic"
-                    else "eq=brightness=-0.10,fade=t=in:st=0:d=0.12"
-                )
+                if style == "comic":
+                    eq_filter = "eq=brightness=-0.06:contrast=1.16:saturation=1.28,vignette=PI/4,fade=t=in:st=0:d=0.16:color=white"
+                elif style == "mythic":
+                    eq_filter = "eq=brightness=-0.08:contrast=1.16:saturation=1.18,vignette=PI/4,fade=t=in:st=0:d=0.20"
+                else:
+                    eq_filter = "eq=brightness=-0.10,fade=t=in:st=0:d=0.12"
                 vf = (
                     f"scale={WIDTH}:{HEIGHT}:force_original_aspect_ratio=increase,"
                     f"crop={WIDTH}:{HEIGHT},{eq_filter},format=yuv420p,ass='{ass_escaped}'"
@@ -294,7 +299,20 @@ async def build_short(storyboard_path: Path, out_mp4: Path) -> None:
                             f"x='iw/2-(iw/zoom/2)+16*sin(on/18)':y='ih/2-(ih/zoom/2)+10*cos(on/22)':"
                             f"s={WIDTH}x{HEIGHT}:fps={FPS}"
                         )
-                    else:
+                    elif style == "mythic":
+                    zp = (
+                        f"zoompan=z='min(1.0+0.0008*on,1.10)':d=1:"
+                        f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':"
+                        f"s={WIDTH}x{HEIGHT}:fps={FPS}"
+                    )
+                    vf = f"{zp},vignette=PI/4,fade=t=in:st=0:d=0.20,format=yuv420p,ass='{ass_escaped}'"
+                    cmd = [
+                        ffmpeg, "-y", "-loop", "1", "-framerate", str(FPS), "-i", str(slide_png), "-i", str(audio_path),
+                        "-vf", vf,
+                        "-c:v", "libx264", "-preset", "ultrafast", "-c:a", "aac", "-b:a", "192k",
+                        "-shortest", str(seg_mp4),
+                    ]
+                else:
                         zp = (
                             f"zoompan=z='max(1.20-0.0016*on,1.04)':d=1:"
                             f"x='iw/2-(iw/zoom/2)-18*sin(on/20)':y='ih/2-(ih/zoom/2)':"
@@ -304,6 +322,19 @@ async def build_short(storyboard_path: Path, out_mp4: Path) -> None:
                         f"{zp},vignette=PI/4,fade=t=in:st=0:d=0.16:color=white,"
                         f"format=yuv420p,ass='{ass_escaped}'"
                     )
+                    cmd = [
+                        ffmpeg, "-y", "-loop", "1", "-framerate", str(FPS), "-i", str(slide_png), "-i", str(audio_path),
+                        "-vf", vf,
+                        "-c:v", "libx264", "-preset", "ultrafast", "-c:a", "aac", "-b:a", "192k",
+                        "-shortest", str(seg_mp4),
+                    ]
+                elif style == "mythic":
+                    zp = (
+                        f"zoompan=z='min(1.0+0.0008*on,1.10)':d=1:"
+                        f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':"
+                        f"s={WIDTH}x{HEIGHT}:fps={FPS}"
+                    )
+                    vf = f"{zp},vignette=PI/4,fade=t=in:st=0:d=0.20,format=yuv420p,ass='{ass_escaped}'"
                     cmd = [
                         ffmpeg, "-y", "-loop", "1", "-framerate", str(FPS), "-i", str(slide_png), "-i", str(audio_path),
                         "-vf", vf,

@@ -48,11 +48,13 @@ CHANNEL_CONFIG = {
         "channel_title": "Anjani Tareekh",
         "voice": "ur-PK-AsadNeural",
         "accent_rgb": [212, 175, 55],
-        "niche": "South Asian & Pakistani/Indian history, folklore, historical horror & haunted forts, Indus Valley Civilization (Mohenjo-daro/Harappa), Mahabharat & Ramayana lore, arrival of Islam in the subcontinent, Mughal secrets, and objective India-Pakistan historical & economic comparisons",
+        "niche": "South Asian & Pakistani/Indian history, folklore, historical horror & haunted forts, Indus Valley Civilization (Mohenjo-daro/Harappa), Mahabharat & Ramayana historical/cultural lore, arrival of Islam in the subcontinent, Mughal secrets, and non-political fact-debunking mysteries",
         "banner": "urdu-history/assets/channel_banner.jpg",
         "default_tags": ["urdu history", "anjani tareekh", "indus valley", "south asia history", "urdu horror", "shorts"],
-        "winning_style": "PROVEN VIRAL FORMULA: Rotate across high-curiosity Pakistani & Indian pillars: (1) South Asian folklore & haunted historical forts/mysteries, (2) Indus Valley Civilization & ancient epics (Mahabharat/Ramayana cultural lore), (3) Arrival of Islam in the subcontinent & Mughal secrets, (4) Objective India-Pakistan Partition & economic history—always factual and advertiser-friendly.",
+        "winning_style": "PROVEN VIRAL FORMULA: Blend @thinksome_'s 'Story, Origin & Inquiry' mythic campfire storytelling (deliberate, suspenseful short clauses) with non-political @dhruvrathee-style fact-debunking ('Mystery -> Evidence -> Real Truth -> Inquiry'). NEVER include political criticism against any government. Rotate across folklore/haunted forts, Indus Valley & epics, arrival of Islam/Mughals, and factual South Asian comparisons.",
         "language": "Urdu",
+        "rate": "-4%",
+        "style": "mythic",
     },
     "urdu-ai": {
         "channel_title": "AI Urdu Brief",
@@ -513,7 +515,7 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
             meta_path = vid_dir / f"{stem}.metadata.json"
 
             art_path = None
-            if channel_key == "history-facts" and item.get("art_query"):
+            if channel_key in ("history-facts", "urdu-history") and item.get("art_query"):
                 art_path = fetch_met_art_image(item["art_query"], art_tmp_dir / f"{stem}.jpg", used_urls=used_media)
 
             segments = []

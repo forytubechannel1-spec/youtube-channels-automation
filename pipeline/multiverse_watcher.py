@@ -244,15 +244,18 @@ async def main() -> None:
             patterns.append({"utc_hour": pub_dt.hour, "type": "short" if is_short else "long", "title": entry["title"][:60]})
             state["channel_patterns"][h] = patterns[-30:]
 
-            # Only react to actual Marvel / DC / multiverse drops within the last 3 hours (under 2/day cap)
+            # Prioritize Marvel/MCU/Doomsday always; only react to DC when it's a major movie/trailer/casting event
             topic_text = (entry["title"] + " " + entry.get("description", "")).lower()
-            marvel_dc_terms = (
+            marvel_terms = (
                 "marvel", "mcu", "avengers", "doomsday", "doom", "secret wars", "spider-man", "spiderman",
                 "x-men", "xmen", "fantastic four", "loki", "wanda", "scarlet witch", "deadpool", "wolverine",
-                "doctor strange", "thor", "captain america", "iron man", "multiverse", "dc ", "dcu",
-                "superman", "batman", "justice league", "snyder", "latcham", "james gunn",
+                "doctor strange", "thor", "captain america", "iron man", "multiverse", "battleworld",
             )
-            if not any(term in topic_text for term in marvel_dc_terms):
+            dc_terms = ("dc ", "dcu", "superman", "batman", "justice league", "snyder", "latcham", "james gunn", "man of tomorrow")
+            dc_major_event = ("trailer", "teaser", "release", "cast", "confirmed", "official", "man of tomorrow", "the batman")
+            is_marvel = any(t in topic_text for t in marvel_terms)
+            is_major_dc = any(t in topic_text for t in dc_terms) and any(e in topic_text for e in dc_major_event)
+            if not (is_marvel or is_major_dc):
                 state["seen_ids"].append(vid)
                 continue
 

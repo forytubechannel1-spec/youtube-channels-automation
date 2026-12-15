@@ -68,10 +68,10 @@ CHANNEL_CONFIG = {
         "channel_title": "E0 to 616 & Beyond",
         "voice": "en-US-AndrewNeural",
         "accent_rgb": [244, 63, 94],
-        "niche": "Marvel MCU (Avengers: Doomsday, Earth-616), DCU (Earth-0), comic book lore, Easter eggs, and pop culture breakdowns",
+        "niche": "Marvel MCU primary (85-90%: Avengers: Doomsday, Doctor Doom, Secret Wars, Earth-616, Fantastic Four, X-Men), plus occasional major DCU movie updates (10-15%: Earth-0, Superman, The Batman)",
         "banner": "multiverse/assets/channel_banner.jpg",
-        "default_tags": ["mcu", "avengers doomsday", "dcu", "marvel", "dc", "easter eggs", "shorts"],
-        "winning_style": "Use HIGH-ENERGY New Rockstars / ScreenCrush / Heavy Spoilers / ComicVerse breakdown pacing: punchy short sentences with exclamation marks for hype! (1) 3s mind-blowing hidden-detail or comic-twist hook, (2) comic-book lore connection, (3) huge Avengers: Doomsday / DCU implication, (4) original commentary only—never copy any creator.",
+        "default_tags": ["mcu", "avengers doomsday", "doctor doom", "marvel", "secret wars", "easter eggs", "shorts"],
+        "winning_style": "Use HIGH-ENERGY New Rockstars / ScreenCrush / Heavy Spoilers / ComicVerse breakdown pacing: punchy short sentences with exclamation marks for hype! Keep 85-90% of Shorts focused on Marvel MCU & Avengers: Doomsday, and only 10-15% on major DCU movie news. (1) 3s mind-blowing hidden-detail or comic-twist hook, (2) comic-book lore connection, (3) huge Avengers: Doomsday implication, (4) original commentary only—never copy any creator.",
         "rate": "+10%",
         "pitch": "+0Hz",
         "style": "comic",
@@ -440,7 +440,7 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
         context_label = "Real historical events from Wikipedia On This Day (use or inspire from these where interesting)"
     elif channel_key == "multiverse":
         live_context = []
-        context_label = "Focus on Avengers: Doomsday, Doctor Doom, Secret Wars, DCU Superman/Gods and Monsters, and comic-book Easter eggs"
+        context_label = "Prioritize Avengers: Doomsday, Doctor Doom, Secret Wars, Fantastic Four, X-Men, and Earth-616 (~85-90%), with only occasional major DCU movie updates (~10-15%)"
     else:
         live_context = fetch_ai_news_context()
         context_label = "Recent trending AI & tech headlines from Hacker News (use or inspire from these where interesting)"

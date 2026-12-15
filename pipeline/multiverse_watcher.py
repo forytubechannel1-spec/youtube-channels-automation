@@ -244,7 +244,18 @@ async def main() -> None:
             patterns.append({"utc_hour": pub_dt.hour, "type": "short" if is_short else "long", "title": entry["title"][:60]})
             state["channel_patterns"][h] = patterns[-30:]
 
-            # Only react if published within the last 3 hours and under 2/day cap
+            # Only react to actual Marvel / DC / multiverse drops within the last 3 hours (under 2/day cap)
+            topic_text = (entry["title"] + " " + entry.get("description", "")).lower()
+            marvel_dc_terms = (
+                "marvel", "mcu", "avengers", "doomsday", "doom", "secret wars", "spider-man", "spiderman",
+                "x-men", "xmen", "fantastic four", "loki", "wanda", "scarlet witch", "deadpool", "wolverine",
+                "doctor strange", "thor", "captain america", "iron man", "multiverse", "dc ", "dcu",
+                "superman", "batman", "justice league", "snyder", "latcham", "james gunn",
+            )
+            if not any(term in topic_text for term in marvel_dc_terms):
+                state["seen_ids"].append(vid)
+                continue
+
             age_hours = (now_utc - pub_dt).total_seconds() / 3600.0
             if age_hours <= 3.0 and today_count < 2 and api_key:
                 print(f"New video detected from @{h}: {entry['title']} (age={age_hours:.2f}h)", flush=True)

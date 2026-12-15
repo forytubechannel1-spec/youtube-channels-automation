@@ -48,18 +48,20 @@ CHANNEL_CONFIG = {
         "channel_title": "Anjani Tareekh",
         "voice": "ur-PK-AsadNeural",
         "accent_rgb": [212, 175, 55],
-        "niche": "fascinating untold history, ancient civilizations, and surprising historical facts for Pakistani/Indian audiences",
+        "niche": "South Asian & Pakistani/Indian history, Partition-era turning points, objective India-Pakistan economic & geopolitical history, Mughal secrets, and world mysteries for Urdu/Hindi audiences",
         "banner": "urdu-history/assets/channel_banner.jpg",
-        "default_tags": ["urdu history", "anjani tareekh", "history facts urdu", "tareekh", "shorts"],
+        "default_tags": ["urdu history", "pakistan india history", "anjani tareekh", "south asia history", "shorts"],
+        "winning_style": "PROVEN VIRAL FORMULA: Focus on high-curiosity South Asian / India-Pakistan historical & economic comparisons (e.g., 1947 Partition decisions, Indus Waters Treaty, why India & Pakistan economies diverged, Mughal secrets) using balanced, factual storytelling—no hate or abuse so ads stay 100% monetizable.",
         "language": "Urdu",
     },
     "urdu-ai": {
         "channel_title": "AI Urdu Brief",
         "voice": "ur-PK-AsadNeural",
         "accent_rgb": [0, 212, 255],
-        "niche": "AI breakthroughs, AI agents, and useful AI tools explained simply for Pakistani/Indian audiences",
+        "niche": "Practical free AI tools, ChatGPT/Gemini tricks, AI study & freelancing tips, and real-world tech breakthroughs explained simply in Urdu",
         "banner": "urdu-ai/assets/channel_banner.jpg",
-        "default_tags": ["ai urdu", "ai news urdu", "artificial intelligence urdu", "tech urdu", "shorts"],
+        "default_tags": ["ai tools urdu", "chatgpt urdu", "free ai tools", "ai urdu", "shorts"],
+        "winning_style": "PROVEN VIRAL FORMULA: Focus on useful, everyday AI tools and tricks Pakistani & Indian viewers actually search for (free AI apps, student/freelancer hacks, voice/video AI tricks)—avoid obscure ML developer jargon like quantization or KV cache.",
         "language": "Urdu",
     },
     "multiverse": {
@@ -273,27 +275,36 @@ def fetch_ai_news_context() -> list[str]:
 
 
 def fetch_top_performing_videos(channel_key: str, uploaded_log: dict[str, str], api_key: str) -> list[str]:
-    """Fetch public view counts for uploaded videos of a channel via OAuth and return top performers."""
-    vid_ids: list[tuple[str, str]] = []
+    """Fetch public view counts from YouTube watch pages (no OAuth readonly scope needed)."""
+    import re
+
+    vid_items: list[tuple[str, str]] = []
     for key, vid_id in uploaded_log.items():
         if key.startswith(f"{channel_key}/"):
-            vid_ids.append((key.split("/", 1)[1], vid_id))
-    if not vid_ids:
+            vid_items.append((key.split("/", 1)[1], vid_id))
+    if not vid_items:
         return []
 
     ranked: list[tuple[int, str]] = []
-    try:
-        from upload_youtube import get_youtube_service
-
-        youtube = get_youtube_service(channel_key)
-        resp = youtube.videos().list(part="snippet,statistics", id=",".join(vid for _, vid in vid_ids[-50:])).execute()
-        for item in resp.get("items", []):
-            title = item.get("snippet", {}).get("title", "")
-            views = int(item.get("statistics", {}).get("viewCount", 0))
-            if title:
-                ranked.append((views, title))
-    except Exception as exc:
-        print(f"Warning: could not fetch YouTube stats for {channel_key}: {exc}", flush=True)
+    for fname, vid_id in vid_items[-20:]:
+        meta_path = BASE_DIR / channel_key / "videos" / f"{Path(fname).stem}.metadata.json"
+        title = fname
+        if meta_path.exists():
+            try:
+                title = json.loads(meta_path.read_text(encoding="utf-8")).get("title", fname)
+            except Exception:
+                pass
+        try:
+            req = urllib.request.Request(
+                f"https://www.youtube.com/watch?v={vid_id}",
+                headers={"User-Agent": "Mozilla/5.0"},
+            )
+            html = urllib.request.urlopen(req, timeout=8).read().decode("utf-8", "ignore")
+            m = re.search(r'"viewCount":"(\d+)"', html)
+            views = int(m.group(1)) if m else 0
+            ranked.append((views, title))
+        except Exception:
+            continue
     ranked.sort(reverse=True)
     return [f"{title} ({views} views)" for views, title in ranked[:5]]
 

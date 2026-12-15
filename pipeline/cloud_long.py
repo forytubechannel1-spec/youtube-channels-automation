@@ -102,7 +102,7 @@ async def generate_and_upload_long(api_key: str, channel_key: str) -> dict | Non
         f"Do NOT repeat these topics: {used_titles[-20:]}.\n"
         "Return strict JSON with keys:\n"
         "- 'slug': short lowercase underscore slug (e.g. 'lost_library_of_alexandria')\n"
-        "- 'title': compelling SEO YouTube title under 85 chars (no #shorts)\n"
+        "- 'title': HIGH-CTR curiosity/listicle YouTube title under 85 chars (e.g. '7 Ancient Mysteries Science Still Cannot Explain' or '5 AI Tools That Replace Hours of Work'—never abstract academic titles; no #shorts)\n"
         "- 'description': 2-3 sentence engaging summary with 4 hashtags\n"
         "- 'tags': list of 6 relevant tags\n"
         "- 'thumbnail_title': 3-5 bold uppercase words for the thumbnail\n"

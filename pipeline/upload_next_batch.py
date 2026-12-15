@@ -135,7 +135,9 @@ def main() -> None:
                 target_dt = first_dt if count == 0 else (first_dt + dt.timedelta(hours=4, minutes=30))
                 publish_at = target_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
             elif args.stagger_hours > 0 and count > 0:
-                target_dt = now_utc + dt.timedelta(hours=args.stagger_hours * count)
+                # Urdu channels target PKT/IST evening prime time (6:17 PM + 10:17 PM PKT = 4h gap)
+                stagger = 4 if channel_key in ("urdu-history", "urdu-ai") else args.stagger_hours
+                target_dt = now_utc + dt.timedelta(hours=stagger * count)
                 publish_at = target_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
 
             print(f"Uploading {key} (publish_at={publish_at or 'immediate'})...", flush=True)

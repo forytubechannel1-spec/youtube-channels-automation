@@ -37,12 +37,13 @@
     "CiPqZMt7PvU",
     "D8TGqHnrWqo",
     "JL3WZXWsuSg",
-    "0KK3Z41erFU"
+    "0KK3Z41erFU",
+    "5mNLGXQCt9c"
   ],
   "daily_counts": {
     "2026-12-13": 2,
     "2026-12-14": 2,
-    "2026-12-15": 1
+    "2026-12-15": 2
   },
   "channel_patterns": {
     "ScreenCrush": [
@@ -67,6 +68,13 @@
         "utc_hour": 0,
         "type": "long",
         "title": "One FINAL Video Before We See Avengers Doomsday\u2026"
+      }
+    ],
+    "heavyspoilers": [
+      {
+        "utc_hour": 15,
+        "type": "long",
+        "title": "DUNE AWAKENING JUST HAD A MASSIVE UPDATE"
       }
     ]
   }

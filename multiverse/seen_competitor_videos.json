@@ -39,7 +39,8 @@
     "JL3WZXWsuSg",
     "0KK3Z41erFU",
     "5mNLGXQCt9c",
-    "CxIuUdAModE"
+    "CxIuUdAModE",
+    "X2UpI-T03j8"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -52,6 +53,11 @@
         "utc_hour": 21,
         "type": "long",
         "title": "The HUNT for Gollum BREAKDOWN - Lord of the Rings Easter Egg"
+      },
+      {
+        "utc_hour": 22,
+        "type": "long",
+        "title": "Everything You Need to Know About Reed Richards and Dr.Doom "
       }
     ],
     "NewRockstars": [

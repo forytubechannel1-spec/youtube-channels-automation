@@ -36,11 +36,13 @@
     "Be7GaTmkrtU",
     "CiPqZMt7PvU",
     "D8TGqHnrWqo",
-    "JL3WZXWsuSg"
+    "JL3WZXWsuSg",
+    "0KK3Z41erFU"
   ],
   "daily_counts": {
     "2026-12-13": 2,
-    "2026-12-14": 2
+    "2026-12-14": 2,
+    "2026-12-15": 1
   },
   "channel_patterns": {
     "ScreenCrush": [
@@ -60,6 +62,11 @@
         "utc_hour": 22,
         "type": "long",
         "title": "NEW ROCKSTARS RUSSO BROTHERS INTERVIEW! Avengers Doomsday, D"
+      },
+      {
+        "utc_hour": 0,
+        "type": "long",
+        "title": "One FINAL Video Before We See Avengers Doomsday\u2026"
       }
     ]
   }

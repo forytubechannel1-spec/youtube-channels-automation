@@ -78,7 +78,7 @@ async def generate_and_upload_long(api_key: str, channel_key: str) -> dict | Non
 
     if channel_key == "history-facts":
         live_context = fetch_history_context()
-        angle = "deep-dive historical documentary / untold mystery (high watch-time storytelling)"
+        angle = "BeyondTheOrigins-style ~10-14 min mystery documentary (archaeological anomalies, ancient engineering, lost cities). Title MUST capitalize final focal word like 'Ancient Civilizations Had Air Conditioning and Central HEATING' or 'This Civilization Burned Its Own Cities Every 80 YEARS'"
     elif channel_key == "urdu-history":
         live_context = fetch_history_context()
         angle = "deep-dive 'Story, Origin & Inquiry' documentary + non-political fact-debunking in calm dramatic Pakistani Urdu (ur-PK-AsadNeural) covering South Asian folklore, epics, Indus Valley, or historical mysteries (skip any government politics)"
@@ -87,7 +87,7 @@ async def generate_and_upload_long(api_key: str, channel_key: str) -> dict | Non
         angle = "deep-dive AI & tech explainer in natural Pakistani Urdu (ur-PK-AsadNeural) with Roman Urdu titles/bullets"
     else:
         live_context = fetch_ai_news_context()
-        angle = "deep-dive AI & tech explainer / weekly breakthrough breakdown with practical real-world takeaways"
+        angle = "Matt Wolfe (@mreflow)-style AI News & free AI tools roundup/deep-dive. Title MUST follow high-CTR templates like 'AI News: 5 Breakthroughs That Blew My Mind This Week' or 'Insane Free AI Tools Nobody Is Talking About'—never abstract titles"
 
     uploaded_log = load_log()
     top_videos = fetch_top_performing_videos(channel_key, uploaded_log, api_key)

@@ -29,6 +29,8 @@ from cloud_generate import (
     fetch_met_art_image,
     fetch_pixabay_video,
     fetch_top_performing_videos,
+    load_used_media,
+    save_used_media,
 )
 from render_long import build_long
 from upload_next_batch import load_log, save_log, send_email_notification
@@ -131,9 +133,10 @@ async def generate_and_upload_long(api_key: str, channel_key: str) -> dict | Non
 
     with tempfile.TemporaryDirectory() as tmp:
         tmp_dir = Path(tmp)
+        used_media = load_used_media(channel_key)
         art_path = None
         if channel_key == "history-facts" and data.get("art_query"):
-            art_path = fetch_met_art_image(data["art_query"], tmp_dir / "art.jpg")
+            art_path = fetch_met_art_image(data["art_query"], tmp_dir / "art.jpg", used_urls=used_media)
 
         chapters_out = []
         for idx, ch in enumerate(chapters_in[:8]):
@@ -142,7 +145,7 @@ async def generate_and_upload_long(api_key: str, channel_key: str) -> dict | Non
             # Alternate B-roll video chapters (odd) and animated slide chapters (even) for high visual retention
             if idx % 2 == 1 and broll_q and (pexels_key or pixabay_key):
                 clip_out = tmp_dir / f"broll_{idx}.mp4"
-                broll_path = fetch_landscape_pexels_video(pexels_key, broll_q, clip_out) or fetch_pixabay_video(pixabay_key, broll_q, clip_out)
+                broll_path = fetch_landscape_pexels_video(pexels_key, broll_q, clip_out) or fetch_pixabay_video(pixabay_key, broll_q, clip_out, used_urls=used_media)
 
             img_str = str(art_path) if (art_path and idx % 2 == 0) else (str(banner_path) if banner_path.exists() else "")
             chapters_out.append(
@@ -185,6 +188,7 @@ async def generate_and_upload_long(api_key: str, channel_key: str) -> dict | Non
         )
         uploaded_log[f"{channel_key}/{stem}.mp4"] = vid_id
         save_log(uploaded_log)
+        save_used_media(channel_key, used_media)
         return {
             "channel": channel_key,
             "title": data["title"],

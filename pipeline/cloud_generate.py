@@ -103,20 +103,40 @@ def fetch_history_context() -> list[str]:
     return events
 
 
-def fetch_met_art_image(query: str, out_path: Path) -> Path | None:
+def load_used_media(channel_key: str) -> set[str]:
+    """Load previously used image/video URLs for a channel to avoid repeating thumbnails or B-roll."""
+    p = BASE_DIR / channel_key / "used_media.json"
+    if p.exists():
+        try:
+            return set(json.loads(p.read_text(encoding="utf-8")))
+        except Exception:
+            pass
+    return set()
+
+
+def save_used_media(channel_key: str, used: set[str]) -> None:
+    p = BASE_DIR / channel_key / "used_media.json"
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(sorted(used)[-500:], indent=2), encoding="utf-8")
+
+
+def fetch_met_art_image(query: str, out_path: Path, used_urls: set[str] | None = None) -> Path | None:
     """Download a public-domain historical artwork image from The Met Museum API."""
+    if used_urls is None:
+        used_urls = set()
     q = urllib.parse.quote(query)
     search_data = fetch_json(f"https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&q={q}")
     if not search_data or not search_data.get("objectIDs"):
         return None
-    for obj_id in search_data["objectIDs"][:5]:
+    for obj_id in search_data["objectIDs"][:8]:
         obj = fetch_json(f"https://collectionapi.metmuseum.org/public/collection/v1/objects/{obj_id}")
         img_url = (obj or {}).get("primaryImageSmall") or (obj or {}).get("primaryImage")
-        if img_url and (obj or {}).get("isPublicDomain"):
+        if img_url and img_url not in used_urls and (obj or {}).get("isPublicDomain"):
             try:
                 req = urllib.request.Request(img_url, headers={"User-Agent": "YouTubeAutomationBot/1.0"})
                 with urllib.request.urlopen(req, timeout=20) as r:
                     out_path.write_bytes(r.read())
+                used_urls.add(img_url)
                 return out_path
             except Exception:
                 continue
@@ -183,45 +203,55 @@ def fetch_comic_image(
     return None
 
 
-def fetch_pexels_video(api_key: str, query: str, out_path: Path) -> Path | None:
+def fetch_pexels_video(api_key: str, query: str, out_path: Path, used_urls: set[str] | None = None) -> Path | None:
     """Download a vertical HD stock video clip from Pexels Video API."""
     if not api_key:
         return None
+    if used_urls is None:
+        used_urls = set()
     q = urllib.parse.quote(query)
-    url = f"https://api.pexels.com/videos/search?query={q}&orientation=portrait&per_page=3"
+    url = f"https://api.pexels.com/videos/search?query={q}&orientation=portrait&per_page=8"
     try:
         req = urllib.request.Request(url, headers={"Authorization": api_key, "User-Agent": "YouTubeAutomationBot/1.0"})
         with urllib.request.urlopen(req, timeout=20) as resp:
             data = json.loads(resp.read().decode("utf-8"))
         for vid in data.get("videos", []):
+            vid_key = f"pexels:{vid.get('id')}"
+            if vid_key in used_urls:
+                continue
             files = sorted(vid.get("video_files", []), key=lambda f: f.get("width", 0))
             for vf in files:
                 if vf.get("file_type") == "video/mp4" and 480 <= vf.get("width", 0) <= 1080:
                     vreq = urllib.request.Request(vf["link"], headers={"User-Agent": "YouTubeAutomationBot/1.0"})
                     with urllib.request.urlopen(vreq, timeout=30) as vr:
                         out_path.write_bytes(vr.read())
+                    used_urls.add(vid_key)
                     return out_path
     except Exception as exc:
         print(f"Warning: Pexels video fetch failed for '{query}': {exc}", flush=True)
     return None
 
 
-def fetch_pixabay_video(api_key: str, query: str, out_path: Path) -> Path | None:
+def fetch_pixabay_video(api_key: str, query: str, out_path: Path, used_urls: set[str] | None = None) -> Path | None:
     """Download a stock video clip from Pixabay Video API."""
     if not api_key:
         return None
+    if used_urls is None:
+        used_urls = set()
     q = urllib.parse.quote(query)
-    url = f"https://pixabay.com/api/videos/?key={api_key}&q={q}&per_page=3"
+    url = f"https://pixabay.com/api/videos/?key={api_key}&q={q}&per_page=8"
     data = fetch_json(url)
     if not data:
         return None
     for hit in data.get("hits", []):
+        vid_key = f"pixabay:{hit.get('id')}"
         vurl = (hit.get("videos", {}).get("medium") or {}).get("url")
-        if vurl:
+        if vurl and vid_key not in used_urls:
             try:
                 req = urllib.request.Request(vurl, headers={"User-Agent": "YouTubeAutomationBot/1.0"})
                 with urllib.request.urlopen(req, timeout=30) as vr:
                     out_path.write_bytes(vr.read())
+                used_urls.add(vid_key)
                 return out_path
             except Exception:
                 continue
@@ -461,6 +491,7 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
     pixabay_key = os.environ.get("PIXABAY_API_KEY", "").strip()
 
     rendered = 0
+    used_media = load_used_media(channel_key)
     with tempfile.TemporaryDirectory() as art_tmp:
         art_tmp_dir = Path(art_tmp)
         for idx, item in enumerate(shorts[:count]):
@@ -472,10 +503,9 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
 
             art_path = None
             if channel_key == "history-facts" and item.get("art_query"):
-                art_path = fetch_met_art_image(item["art_query"], art_tmp_dir / f"{stem}.jpg")
+                art_path = fetch_met_art_image(item["art_query"], art_tmp_dir / f"{stem}.jpg", used_urls=used_media)
 
             segments = []
-            used_comic_urls: set[str] = set()
             for s_idx, seg in enumerate(item["segments"][:4]):
                 broll_path = None
                 comic_path = None
@@ -483,13 +513,16 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
                 comic_q = seg.get("comic_query", "")
                 if channel_key == "multiverse" and s_idx in (1, 2) and (comic_q or broll_q):
                     comic_out = art_tmp_dir / f"{stem}_comic_{s_idx}.jpg"
-                    comic_path = fetch_comic_image(comic_q or broll_q, comic_out, pixabay_key=pixabay_key, used_urls=used_comic_urls)
+                    comic_path = fetch_comic_image(comic_q or broll_q, comic_out, pixabay_key=pixabay_key, used_urls=used_media)
                 if not comic_path and broll_q and (pexels_key or pixabay_key):
                     clip_out = art_tmp_dir / f"{stem}_s{s_idx}.mp4"
-                    broll_path = fetch_pexels_video(pexels_key, broll_q, clip_out) or fetch_pixabay_video(pixabay_key, broll_q, clip_out)
+                    broll_path = (
+                        fetch_pexels_video(pexels_key, broll_q, clip_out, used_urls=used_media)
+                        or fetch_pixabay_video(pixabay_key, broll_q, clip_out, used_urls=used_media)
+                    )
                 if channel_key == "multiverse" and not broll_path and not comic_path and (comic_q or broll_q):
                     comic_out = art_tmp_dir / f"{stem}_comic_{s_idx}.jpg"
-                    comic_path = fetch_comic_image(comic_q or broll_q, comic_out, pixabay_key=pixabay_key, used_urls=used_comic_urls)
+                    comic_path = fetch_comic_image(comic_q or broll_q, comic_out, pixabay_key=pixabay_key, used_urls=used_media)
 
                 img = ""
                 if comic_path:
@@ -543,6 +576,7 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
             rendered += 1
 
     topics_log_path.write_text(json.dumps(existing_topics, indent=2), encoding="utf-8")
+    save_used_media(channel_key, used_media)
     return rendered
 
 

@@ -22,6 +22,8 @@ from cloud_generate import (
     fetch_comic_image,
     fetch_pexels_video,
     fetch_pixabay_video,
+    load_used_media,
+    save_used_media,
 )
 from render_short import build_short
 from upload_next_batch import load_log, save_log, send_email_notification
@@ -126,7 +128,7 @@ async def react_to_video(api_key: str, handle: str, entry: dict) -> dict | None:
     with tempfile.TemporaryDirectory() as tmp:
         tmp_dir = Path(tmp)
         segments = []
-        used_comic_urls: set[str] = set()
+        used_comic_urls = load_used_media("multiverse")
         for s_idx, seg in enumerate(item["segments"][:4]):
             broll_path = None
             comic_path = None
@@ -137,7 +139,10 @@ async def react_to_video(api_key: str, handle: str, entry: dict) -> dict | None:
                 comic_path = fetch_comic_image(comic_q or broll_q, comic_out, pixabay_key=pixabay_key, used_urls=used_comic_urls)
             if not comic_path and broll_q and (pexels_key or pixabay_key):
                 clip_out = tmp_dir / f"{stem}_s{s_idx}.mp4"
-                broll_path = fetch_pexels_video(pexels_key, broll_q, clip_out) or fetch_pixabay_video(pixabay_key, broll_q, clip_out)
+                broll_path = (
+                    fetch_pexels_video(pexels_key, broll_q, clip_out, used_urls=used_comic_urls)
+                    or fetch_pixabay_video(pixabay_key, broll_q, clip_out, used_urls=used_comic_urls)
+                )
             if not broll_path and not comic_path and (comic_q or broll_q):
                 comic_out = tmp_dir / f"{stem}_comic_{s_idx}.jpg"
                 comic_path = fetch_comic_image(comic_q or broll_q, comic_out, pixabay_key=pixabay_key, used_urls=used_comic_urls)
@@ -195,6 +200,7 @@ async def react_to_video(api_key: str, handle: str, entry: dict) -> dict | None:
     log = load_log()
     log[f"multiverse/{mp4_path.name}"] = vid_id
     save_log(log)
+    save_used_media("multiverse", used_comic_urls)
 
     return {"channel": "multiverse", "title": item["title"], "video_id": vid_id, "privacy": priv, "publish_at": p_at}
 

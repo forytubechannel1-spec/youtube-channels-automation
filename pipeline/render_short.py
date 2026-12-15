@@ -299,20 +299,7 @@ async def build_short(storyboard_path: Path, out_mp4: Path) -> None:
                             f"x='iw/2-(iw/zoom/2)+16*sin(on/18)':y='ih/2-(ih/zoom/2)+10*cos(on/22)':"
                             f"s={WIDTH}x{HEIGHT}:fps={FPS}"
                         )
-                    elif style == "mythic":
-                    zp = (
-                        f"zoompan=z='min(1.0+0.0008*on,1.10)':d=1:"
-                        f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':"
-                        f"s={WIDTH}x{HEIGHT}:fps={FPS}"
-                    )
-                    vf = f"{zp},vignette=PI/4,fade=t=in:st=0:d=0.20,format=yuv420p,ass='{ass_escaped}'"
-                    cmd = [
-                        ffmpeg, "-y", "-loop", "1", "-framerate", str(FPS), "-i", str(slide_png), "-i", str(audio_path),
-                        "-vf", vf,
-                        "-c:v", "libx264", "-preset", "ultrafast", "-c:a", "aac", "-b:a", "192k",
-                        "-shortest", str(seg_mp4),
-                    ]
-                else:
+                    else:
                         zp = (
                             f"zoompan=z='max(1.20-0.0016*on,1.04)':d=1:"
                             f"x='iw/2-(iw/zoom/2)-18*sin(on/20)':y='ih/2-(ih/zoom/2)':"

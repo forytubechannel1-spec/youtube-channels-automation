@@ -38,7 +38,8 @@
     "D8TGqHnrWqo",
     "JL3WZXWsuSg",
     "0KK3Z41erFU",
-    "5mNLGXQCt9c"
+    "5mNLGXQCt9c",
+    "CxIuUdAModE"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -68,6 +69,11 @@
         "utc_hour": 0,
         "type": "long",
         "title": "One FINAL Video Before We See Avengers Doomsday\u2026"
+      },
+      {
+        "utc_hour": 20,
+        "type": "long",
+        "title": "DUNE RECAP: Everything You Need To Know Before Dune Part 3"
       }
     ],
     "heavyspoilers": [

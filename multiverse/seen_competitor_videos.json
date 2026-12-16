@@ -40,12 +40,15 @@
     "0KK3Z41erFU",
     "5mNLGXQCt9c",
     "CxIuUdAModE",
-    "X2UpI-T03j8"
+    "X2UpI-T03j8",
+    "fPdAW3FOJE8",
+    "ZEkraXWYYL4"
   ],
   "daily_counts": {
     "2026-12-13": 2,
     "2026-12-14": 2,
-    "2026-12-15": 2
+    "2026-12-15": 2,
+    "2026-12-16": 2
   },
   "channel_patterns": {
     "ScreenCrush": [
@@ -58,6 +61,11 @@
         "utc_hour": 22,
         "type": "long",
         "title": "Everything You Need to Know About Reed Richards and Dr.Doom "
+      },
+      {
+        "utc_hour": 23,
+        "type": "long",
+        "title": "Our real NO SPOILER thoughts on Avengers: Doomsday"
       }
     ],
     "NewRockstars": [
@@ -80,6 +88,11 @@
         "utc_hour": 20,
         "type": "long",
         "title": "DUNE RECAP: Everything You Need To Know Before Dune Part 3"
+      },
+      {
+        "utc_hour": 23,
+        "type": "long",
+        "title": "AVENGERS DOOMSDAY REVIEW (No Spoilers)"
       }
     ],
     "heavyspoilers": [

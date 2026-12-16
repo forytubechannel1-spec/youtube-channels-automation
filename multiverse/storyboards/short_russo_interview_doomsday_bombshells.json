@@ -1,0 +1,43 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [244, 63, 94],
+  "bg_music": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\bg_music.mp3",
+  "segments": [
+    {
+      "header": "RUSSO BOMBSHELL",
+      "caption": "The Russo Brothers just revealed why RDJ's Doctor Doom changes everything!",
+      "narration": "The Russo Brothers and Kevin Feige just dropped three massive bombshells about Avengers Doomsday in their new interviews with Erik Voss!",
+      "rate": "+14%",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\comics\\doom_comic.jpg",
+      "video": ""
+    },
+    {
+      "header": "NEW MASK SAME TASK",
+      "caption": "Feige confirmed RDJ's Victor Von Doom is NOT a Tony Stark variant.",
+      "narration": "First, Kevin Feige confirmed Robert Downey Junior's Victor Von Doom is not a Tony Stark variant, while the Russos teased how putting a hero's face behind Doom's mask will shock fans!",
+      "rate": "+6%",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\comics\\magic_tech_comic.jpg",
+      "video": ""
+    },
+    {
+      "header": "STEVE ROGERS RETURNS",
+      "caption": "Marvel turned down Chris Evans pitches for 7 years before cracking Doomsday.",
+      "narration": "Second, Marvel turned down Chris Evans pitches for seven years until the Russos cracked a story that directly challenges Steve Rogers' Endgame ending!",
+      "rate": "+6%",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\comics\\anchor_being_comic.jpg",
+      "video": ""
+    },
+    {
+      "header": "LIKE & SUBSCRIBE",
+      "caption": "Excited for Steve Rogers vs Doctor Doom? Comment below and subscribe!",
+      "narration": "Plus, Feige confirmed Secret Wars already started early crossboarding shoots! Are you ready for Steve Rogers vs Doctor Doom? Comment below, and please like, comment, and subscribe!",
+      "rate": "+10%",
+      "image": "C:\\Users\\Robert Albert\\.gemini\\antigravity\\scratch\\youtube-channels\\multiverse\\assets\\channel_banner.jpg",
+      "video": ""
+    }
+  ]
+}

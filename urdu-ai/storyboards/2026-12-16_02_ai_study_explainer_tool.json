@@ -1,0 +1,47 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "STUDY SMARTER",
+      "caption": "Mushkil articles aur books se ab darna kaisa?",
+      "narration": "Kya aapko mushkil English articles parhte hue bar bar dictionary dekhni parhti hai? Ab AI aapka ye kaam bohat asaan kar dega.",
+      "image": "",
+      "video": "/tmp/tmp189huv9_/2026-12-16_02_ai_study_explainer_tool_s0.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "CONTEXT IS KING",
+      "caption": "AI sirf meaning nahi, poora concept samjhata hai.",
+      "narration": "Naye AI explainer tools sirf lafz ka matlab nahi batate balkay uske peechay ki poori kahani aur context asaan Urdu mein samjhate hain.",
+      "image": "",
+      "video": "/tmp/tmp189huv9_/2026-12-16_02_ai_study_explainer_tool_s1.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "EASY LEARNING",
+      "caption": "Web browser mein hi har mushkil ka hal.",
+      "narration": "Aap kisi bhi mushkil concept par click karein aur AI usay foran ek ustad ki tarah simplify kar ke pesh kar dega.",
+      "image": "",
+      "video": "/tmp/tmp189huv9_/2026-12-16_02_ai_study_explainer_tool_s2.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "MASTER ANY SUBJECT",
+      "caption": "Kya aap ye tool apni parhai mein istemal karenge?",
+      "narration": "Ye tool students aur professionals ke liye ek nemat se kam nahi hai. Kya aap ye tool apni parhai mein istemal karenge? Video ko like, comment aur channel ko subscribe zaroor karein!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/channel_banner.jpg",
+      "video": "/tmp/tmp189huv9_/2026-12-16_02_ai_study_explainer_tool_s3.mp4",
+      "rate": "+0%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/bg_music.mp3"
+}

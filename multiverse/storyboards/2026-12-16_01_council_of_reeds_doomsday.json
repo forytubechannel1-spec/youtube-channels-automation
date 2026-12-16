@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "DOOM HUNTS REED",
+      "caption": "Doctor Doom did not just find the multiverse he hunted it!",
+      "narration": "In the comics, Doctor Doom did not just stumble upon the multiverse! He actively hunted down every version of himself and his rivals across space and time!",
+      "image": "",
+      "video": "/tmp/tmp7g6ex_3a/2026-12-16_01_council_of_reeds_doomsday_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "THE COUNCIL FALLS",
+      "caption": "The Council of Reeds consists of hundreds of Mr. Fantastics!",
+      "narration": "The Council of Reeds is a group of hundreds of variants of Reed Richards who think they can solve everything! But their arrogance always leads to total disaster!",
+      "image": "/tmp/tmp7g6ex_3a/2026-12-16_01_council_of_reeds_doomsday_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "DOOMSDAY IS COMING",
+      "caption": "Doom might wipe out every variant of Reed Richards!",
+      "narration": "Avengers Doomsday could show Robert Downey Junior wiping out the entire Council to prove he is the only one who can save reality! This changes the stakes for Earth Six One Six!",
+      "image": "/tmp/tmp7g6ex_3a/2026-12-16_01_council_of_reeds_doomsday_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "THE ULTIMATE THREAT",
+      "caption": "If Doom kills the smartest men alive who can stop him?",
+      "narration": "If Doom eliminates the smartest men in the multiverse, who is left to challenge his new world order? Do you think the Fantastic Four can stop him? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmp7g6ex_3a/2026-12-16_01_council_of_reeds_doomsday_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

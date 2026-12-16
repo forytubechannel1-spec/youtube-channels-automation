@@ -1,0 +1,47 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "MONEY MOVES",
+      "caption": "Market ki hazaron khabrein ab AI filter karega.",
+      "narration": "Finance ki duniya mein har roz hazaron khabrein aati hain jo aam aadmi ke liye samajhna bohat mushkil hota hai.",
+      "image": "",
+      "video": "/tmp/tmp189huv9_/2026-12-16_03_ai_finance_news_analyzer_s0.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "SMART ANALYSIS",
+      "caption": "AI batayega kaunsi khabar aapke liye aham hai.",
+      "narration": "Naye AI financial analyzers in khabron ko scan kar ke batate hain ke kaunsi news stocks ya crypto par asar andaz hogi.",
+      "image": "",
+      "video": "/tmp/tmp189huv9_/2026-12-16_03_ai_finance_news_analyzer_s1.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "STOP LOSSES",
+      "caption": "Nuqsan se bachein aur behtar faisle karein.",
+      "narration": "Ye tools aapko bade naye trends seconds mein bata dete hain taake aap jald baazi mein koi ghalat faisla na kar bethein.",
+      "image": "",
+      "video": "/tmp/tmp189huv9_/2026-12-16_03_ai_finance_news_analyzer_s2.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "FIN-TECH FUTURE",
+      "caption": "Kya aap investment ke liye AI par bharosa karenge?",
+      "narration": "AI ki ye taqat ab har kisi ke liye asani se available hai. Kya aap investment ke liye AI par bharosa karenge? Video ko like, comment aur channel ko subscribe zaroor karein!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/channel_banner.jpg",
+      "video": "/tmp/tmp189huv9_/2026-12-16_03_ai_finance_news_analyzer_s3.mp4",
+      "rate": "+0%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/bg_music.mp3"
+}

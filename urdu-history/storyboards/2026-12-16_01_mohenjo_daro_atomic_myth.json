@@ -1,0 +1,47 @@
+{
+  "channel_title": "Anjani Tareekh",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "-4%",
+  "pitch": "+0Hz",
+  "style": "mythic",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "SKELETONS IN STREETS",
+      "caption": "Mohenjo-daro ki galiyon mein bikhray dhanchon ka raaz kya hai?",
+      "narration": "\u0645\u0648\u06c1\u0646\u062c\u0648\u062f\u0627\u0691\u0648 \u06a9\u06cc \u06af\u0644\u06cc\u0648\u06ba \u0645\u06cc\u06ba \u0628\u06a9\u06be\u0631\u06d2 \u06c1\u0648\u0626\u06d2 \u06cc\u06c1 \u0688\u06be\u0627\u0646\u0686\u06d2 \u06a9\u06cc\u0627 \u06a9\u0633\u06cc \u0642\u062f\u06cc\u0645 \u0627\u06cc\u0679\u0645\u06cc \u062f\u06be\u0645\u0627\u06a9\u06d2 \u06a9\u0627 \u0646\u062a\u06cc\u062c\u06c1 \u062a\u06be\u06d2\u061f",
+      "image": "",
+      "video": "/tmp/tmpsa522ngw/2026-12-16_01_mohenjo_daro_atomic_myth_s0.mp4",
+      "rate": "-4%"
+    },
+    {
+      "header": "RADIATION CLAIMS",
+      "caption": "Log kehte hain yahan radioactive raakh mili thi.",
+      "narration": "\u0627\u0646\u0679\u0631\u0646\u06cc\u0679 \u067e\u0631 \u0645\u0634\u06c1\u0648\u0631 \u06c1\u06d2 \u06a9\u06c1 \u06cc\u06c1\u0627\u06ba \u062a\u0627\u0628\u06a9\u0627\u0631\u06cc \u06a9\u06d2 \u0627\u062b\u0631\u0627\u062a \u0645\u0644\u06d2 \u06c1\u06cc\u06ba \u062c\u0648 \u0635\u0631\u0641 \u0627\u06cc\u0679\u0645\u06cc \u062d\u0645\u0644\u06d2 \u0633\u06d2 \u0645\u0645\u06a9\u0646 \u06c1\u06cc\u06ba\u06d4",
+      "image": "",
+      "video": "/tmp/tmpsa522ngw/2026-12-16_01_mohenjo_daro_atomic_myth_s1.mp4",
+      "rate": "-4%"
+    },
+    {
+      "header": "SCIENTIFIC TRUTH",
+      "caption": "Sainsi tehqeeq ne is baat ko bilkul ghalat sabit kiya.",
+      "narration": "\u0644\u06cc\u06a9\u0646 \u062d\u0642\u06cc\u0642\u062a \u06cc\u06c1 \u06c1\u06d2 \u06a9\u06c1 \u06cc\u06c1 \u0688\u06be\u0627\u0646\u0686\u06d2 \u0645\u062e\u062a\u0644\u0641 \u0627\u062f\u0648\u0627\u0631 \u06a9\u06d2 \u06c1\u06cc\u06ba \u0627\u0648\u0631 \u062a\u0627\u0628\u06a9\u0627\u0631\u06cc \u06a9\u0627 \u06a9\u0648\u0626\u06cc \u0633\u0627\u0626\u0646\u0633\u06cc \u062b\u0628\u0648\u062a \u0646\u06c1\u06cc\u06ba \u0645\u0644\u0627\u06d4",
+      "image": "",
+      "video": "/tmp/tmpsa522ngw/2026-12-16_01_mohenjo_daro_atomic_myth_s2.mp4",
+      "rate": "-4%"
+    },
+    {
+      "header": "THE REAL END",
+      "caption": "Shayad qudrati afaat ne is azeem shehar ko khatam kiya.",
+      "narration": "\u06a9\u06cc\u0627 \u06cc\u06c1 \u0634\u06c1\u0631 \u0633\u06cc\u0644\u0627\u0628 \u06cc\u0627 \u0628\u062f\u0644\u062a\u06d2 \u0645\u0648\u0633\u0645 \u06a9\u06cc \u0648\u062c\u06c1 \u0633\u06d2 \u062e\u062a\u0645 \u06c1\u0648\u0627\u061f \u0648\u06cc\u0688\u06cc\u0648 \u06a9\u0648 \u0644\u0627\u0626\u06a9\u060c \u06a9\u0645\u0646\u0679 \u0627\u0648\u0631 \u0686\u06cc\u0646\u0644 \u06a9\u0648 \u0633\u0628\u0633\u06a9\u0631\u0627\u0626\u0628 \u0636\u0631\u0648\u0631 \u06a9\u0631\u06cc\u06ba!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-history/assets/channel_banner.jpg",
+      "video": "/tmp/tmpsa522ngw/2026-12-16_01_mohenjo_daro_atomic_myth_s3.mp4",
+      "rate": "-4%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-history/assets/bg_music.mp3"
+}

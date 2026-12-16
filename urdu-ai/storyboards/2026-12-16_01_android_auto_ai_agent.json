@@ -1,0 +1,47 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "FUTURE OF PHONES",
+      "caption": "Ab phone ko touch karne ki zaroorat nahi padegi!",
+      "narration": "Kya aap jaante hain ke ab aise AI agents aa chuke hain jo aapka mobile khud chala sakte hain? Ye technology mobile istemal karne ka tareeqa badal degi.",
+      "image": "",
+      "video": "/tmp/tmp189huv9_/2026-12-16_01_android_auto_ai_agent_s0.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "NO ROOT NEEDED",
+      "caption": "Bina root ya PC ke apps control karein.",
+      "narration": "In agents ko na PC chahiye aur na hi koi mushkil setting. Ye aapki screen ko dekh kar insaanon ki tarah button daba sakte hain.",
+      "image": "",
+      "video": "/tmp/tmp189huv9_/2026-12-16_01_android_auto_ai_agent_s1.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "PERSONAL ASSISTANT",
+      "caption": "Zaroori kaam ab AI khud karega.",
+      "narration": "Bas ek command dein aur ye AI aapke liye email likh sakta hai ya kisi bhi app se data nikaal kar save kar sakta hai.",
+      "image": "",
+      "video": "/tmp/tmp189huv9_/2026-12-16_01_android_auto_ai_agent_s2.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "SMART AUTOMATION",
+      "caption": "Kya aap apna mobile AI ke hawale karenge?",
+      "narration": "Ye technology future mein hamare personal assistants ban jayenge. Kya aap apna phone AI ke hawale karenge? Video ko like, comment aur channel ko subscribe zaroor karein!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/channel_banner.jpg",
+      "video": "/tmp/tmp189huv9_/2026-12-16_01_android_auto_ai_agent_s3.mp4",
+      "rate": "+0%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/bg_music.mp3"
+}

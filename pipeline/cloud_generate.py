@@ -585,9 +585,14 @@ async def generate_for_channel(api_key: str, channel_key: str, count: int = 3) -
             )
 
             print(f"Rendering cloud Short: {channel_key}/{stem}.mp4", flush=True)
-            await build_short(sb_path, mp4_path)
-            existing_topics.append({"date": today, "format": "short", "topic": item["title"], "file": mp4_path.name})
-            rendered += 1
+            try:
+                await build_short(sb_path, mp4_path)
+                existing_topics.append({"date": today, "format": "short", "topic": item["title"], "file": mp4_path.name})
+                rendered += 1
+            except Exception as exc:
+                print(f"Warning: failed rendering {channel_key}/{stem}.mp4 ({exc}); skipping.", flush=True)
+                mp4_path.unlink(missing_ok=True)
+                meta_path.unlink(missing_ok=True)
 
     topics_log_path.write_text(json.dumps(existing_topics, indent=2), encoding="utf-8")
     save_used_media(channel_key, used_media)
@@ -609,7 +614,10 @@ async def main() -> None:
         print(f"[{channel_key}] total={len(all_mp4s)}, unuploaded={len(unuploaded)}", flush=True)
 
         if len(unuploaded) < 3:
-            await generate_for_channel(api_key, channel_key, count=3)
+            try:
+                await generate_for_channel(api_key, channel_key, count=3)
+            except Exception as exc:
+                print(f"Warning: generation failed for {channel_key} ({exc}); continuing.", flush=True)
 
 
 if __name__ == "__main__":

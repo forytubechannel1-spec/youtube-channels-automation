@@ -74,11 +74,16 @@ async def synth_segment_with_words(
     words: list[dict] = []
     audio_chunks: list[bytes] = []
 
-    for attempt in range(5):
+    clean_text = normalize_tts_text(text)
+    alt_voice = "ur-IN-SalmanNeural" if voice.startswith("ur-") else "en-US-BrianNeural"
+    last_exc: Exception | None = None
+
+    for attempt in range(4):
         try:
             words = []
             audio_chunks = []
-            communicate = edge_tts.Communicate(normalize_tts_text(text), voice, rate=rate, pitch=pitch)
+            cur_voice = voice if attempt < 2 else alt_voice
+            communicate = edge_tts.Communicate(clean_text, cur_voice, rate=rate, pitch=pitch)
             async for chunk in communicate.stream():
                 if chunk["type"] == "audio":
                     audio_chunks.append(chunk["data"])
@@ -86,14 +91,24 @@ async def synth_segment_with_words(
                     start = chunk["offset"] / 10_000_000.0
                     dur = chunk["duration"] / 10_000_000.0
                     words.append({"text": chunk["text"], "start": start, "end": start + dur})
-            break
+            if audio_chunks:
+                out_mp3.write_bytes(b"".join(audio_chunks))
+                break
         except Exception as exc:
-            if attempt == 4:
-                raise
+            last_exc = exc
             print(f"TTS retry {attempt+1}/4 after error: {exc}", flush=True)
-            await asyncio.sleep(2 * (attempt + 1))
+            await asyncio.sleep(4 * (attempt + 1))
+    else:
+        # Emergency fallback via gTTS if edge-tts throttles the runner IP
+        try:
+            from gtts import gTTS
 
-    out_mp3.write_bytes(b"".join(audio_chunks))
+            lang = "ur" if voice.startswith("ur-") else "en"
+            print(f"Falling back to gTTS (lang={lang}) after edge-tts throttle...", flush=True)
+            gTTS(text=clean_text, lang=lang).save(str(out_mp3))
+            words = []
+        except Exception as gtts_exc:
+            raise last_exc or gtts_exc
 
     ffmpeg = imageio_ffmpeg.get_ffmpeg_exe()
     proc = subprocess.run([ffmpeg, "-i", str(out_mp3)], capture_output=True, text=True)

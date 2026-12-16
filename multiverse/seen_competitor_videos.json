@@ -43,7 +43,8 @@
     "X2UpI-T03j8",
     "fPdAW3FOJE8",
     "ZEkraXWYYL4",
-    "Li4yDhUzcsA"
+    "Li4yDhUzcsA",
+    "wxyt8k-BIFk"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -106,6 +107,13 @@
         "utc_hour": 0,
         "type": "long",
         "title": "DUNE Part 3 Ending Explained, Easter Eggs, Film Analysis, Me"
+      }
+    ],
+    "comicverseog": [
+      {
+        "utc_hour": 5,
+        "type": "long",
+        "title": "Avengers Doomsday Movie Review (Spoiler Free)"
       }
     ]
   }

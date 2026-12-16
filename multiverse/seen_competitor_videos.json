@@ -44,7 +44,8 @@
     "fPdAW3FOJE8",
     "ZEkraXWYYL4",
     "Li4yDhUzcsA",
-    "wxyt8k-BIFk"
+    "wxyt8k-BIFk",
+    "_Yml4ZjD5xg"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -114,6 +115,11 @@
         "utc_hour": 5,
         "type": "long",
         "title": "Avengers Doomsday Movie Review (Spoiler Free)"
+      },
+      {
+        "utc_hour": 12,
+        "type": "long",
+        "title": "Dune 3 Movie Review (Spoiler Free)"
       }
     ]
   }

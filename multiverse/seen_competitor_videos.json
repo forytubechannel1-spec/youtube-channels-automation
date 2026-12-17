@@ -48,13 +48,15 @@
     "_Yml4ZjD5xg",
     "Zq6Zj4Amhtc",
     "pZNmOG94CRY",
-    "FOYD549-VMg"
+    "FOYD549-VMg",
+    "mfgLIVLP3Mg"
   ],
   "daily_counts": {
     "2026-12-13": 2,
     "2026-12-14": 2,
     "2026-12-15": 2,
-    "2026-12-16": 2
+    "2026-12-16": 2,
+    "2026-12-17": 1
   },
   "channel_patterns": {
     "ScreenCrush": [
@@ -109,6 +111,11 @@
         "utc_hour": 23,
         "type": "long",
         "title": "AVENGERS DOOMSDAY REVIEW (No Spoilers)"
+      },
+      {
+        "utc_hour": 0,
+        "type": "long",
+        "title": "AVENGERS DOOMSDAY ENDING EXPLAINED | Post-Credit Scene | Sec"
       }
     ],
     "heavyspoilers": [

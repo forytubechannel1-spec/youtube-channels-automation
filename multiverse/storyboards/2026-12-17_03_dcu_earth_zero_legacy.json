@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "NOT THE FIRST",
+      "caption": "Superman is joining a world that is already full of heroes!",
+      "narration": "James Gunn is making a massive change to Superman by giving him a world that is already full of superheroes! This is the secret of Earth Zero!",
+      "image": "",
+      "video": "/tmp/tmpub51ar1k/2026-12-17_03_dcu_earth_zero_legacy_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "GOLDEN AGE LEGACY",
+      "caption": "The Justice Society existed since the second World War!",
+      "narration": "Unlike the old movies, this Superman is joining a world where the Justice Society has existed since the second World War. There is already a legacy!",
+      "image": "/tmp/tmpub51ar1k/2026-12-17_03_dcu_earth_zero_legacy_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "LIVED IN UNIVERSE",
+      "caption": "Superman has to live up to the heroes of the past!",
+      "narration": "This means Superman has to live up to the heroes that came before him. It creates a completely different dynamic than the lone hero story we usually see!",
+      "image": "/tmp/tmpub51ar1k/2026-12-17_03_dcu_earth_zero_legacy_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "A NEW DYNAMIC",
+      "caption": "Earth Zero feels historic from the very first day!",
+      "narration": "This world feels lived in and full of history from day one. Do you think a veteran superhero world is better than a brand new one? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpub51ar1k/2026-12-17_03_dcu_earth_zero_legacy_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

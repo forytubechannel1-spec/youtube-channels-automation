@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "THE MULTIVERSE BRIDGE",
+      "caption": "The Fantastic Four have a device that will end the Multiverse!",
+      "narration": "The Fantastic Four are bringing a device that will accidentally end the Marvel Multiverse! It is called The Bridge and it sees everything!",
+      "image": "",
+      "video": "/tmp/tmpub51ar1k/2026-12-17_02_ff_bridge_mcu_doom_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "OBSERVING THE END",
+      "caption": "Reed Richards built this to watch other universes die!",
+      "narration": "In the comics, Reed Richards built this to watch other universes. But he accidentally learned that every single reality was dying in a chain reaction!",
+      "image": "/tmp/tmpub51ar1k/2026-12-17_02_ff_bridge_mcu_doom_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "TRIGGERING INCURSIONS",
+      "caption": "Looking through the Bridge causes the collision of worlds!",
+      "narration": "This device will likely be how the Fantastic Four find Earth 616 in the MCU. However, looking through the Bridge causes the very Incursion that leads to Secret Wars!",
+      "image": "/tmp/tmpub51ar1k/2026-12-17_02_ff_bridge_mcu_doom_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "REED\u2019S DARK TRUTH",
+      "caption": "Their search for a home will destroy our world!",
+      "narration": "Their desperate search for a new home will be the reason our world is destroyed. Is Reed Richards secretly the real villain of the Multiverse Saga? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpub51ar1k/2026-12-17_02_ff_bridge_mcu_doom_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

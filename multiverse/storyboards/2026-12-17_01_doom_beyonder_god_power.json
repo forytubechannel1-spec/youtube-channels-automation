@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "GOD KILLER DOOM",
+      "caption": "Doom did not just fight the Avengers; he killed the Beyonders!",
+      "narration": "Did you know Doctor Doom did not just fight the Avengers in the comics? He actually wiped out the omnipotent Beyonders to steal their power!",
+      "image": "",
+      "video": "/tmp/tmpub51ar1k/2026-12-17_01_doom_beyonder_god_power_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "THE MOLECULE BOMB",
+      "caption": "Doom used the Molecule Man as a living cosmic bomb!",
+      "narration": "This cosmic heist was only possible because Doom used the Molecule Man as a living bomb. This transformed Victor into the terrifying God Emperor Doom!",
+      "image": "/tmp/tmpub51ar1k/2026-12-17_01_doom_beyonder_god_power_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "RDJ DOOM REVEAL",
+      "caption": "Robert Downey Jr. will play a version of Doom who rewrites reality!",
+      "narration": "In Avengers Doomsday, this means Robert Downey Jr. is not just playing a villain. He is becoming a literal god who can rewrite the entire history of the MCU!",
+      "image": "/tmp/tmpub51ar1k/2026-12-17_01_doom_beyonder_god_power_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "THANOS WAS NOTHING",
+      "caption": "This power makes the Infinity Gauntlet look like a toy!",
+      "narration": "This level of power makes Thanos look like a minor threat. Will the Avengers even stand a chance against a man who controls reality itself? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpub51ar1k/2026-12-17_01_doom_beyonder_god_power_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

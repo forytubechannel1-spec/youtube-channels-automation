@@ -49,14 +49,15 @@
     "Zq6Zj4Amhtc",
     "pZNmOG94CRY",
     "FOYD549-VMg",
-    "mfgLIVLP3Mg"
+    "mfgLIVLP3Mg",
+    "F6YRFBTfh0Q"
   ],
   "daily_counts": {
     "2026-12-13": 2,
     "2026-12-14": 2,
     "2026-12-15": 2,
     "2026-12-16": 2,
-    "2026-12-17": 1
+    "2026-12-17": 2
   },
   "channel_patterns": {
     "ScreenCrush": [
@@ -145,6 +146,11 @@
         "utc_hour": 12,
         "type": "long",
         "title": "Dune 3 Movie Review (Spoiler Free)"
+      },
+      {
+        "utc_hour": 13,
+        "type": "long",
+        "title": "Avengers Doomsday Ending & Post Credits Explained!"
       }
     ]
   }

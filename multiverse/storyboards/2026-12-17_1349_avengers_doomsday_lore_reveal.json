@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "DOOM IS HERE",
+      "caption": "Forget everything you think you know about the Avengers!",
+      "narration": "Robert Downey Junior is back but not as the hero we remember! Doctor Doom is the only one who can save the dying multiverse from a total collapse!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmp6cdxz7ia/2026-12-17_1349_avengers_doomsday_lore_reveal_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "INCURSIONS ARE COMING",
+      "caption": "The collision of worlds is inevitable and Earth 616 is next!",
+      "narration": "Incursions are wiping out every single reality across the board. The Avengers are playing catch up while Doom is already ten steps ahead of them!",
+      "image": "/tmp/tmp6cdxz7ia/2026-12-17_1349_avengers_doomsday_lore_reveal_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "GOD EMPEROR DOOM",
+      "caption": "He is not just a villain he is the new creator!",
+      "narration": "This is not just a fight for survival because Doom wants to reshape existence in his own image! He will become the God Emperor of a brand new Battleworld!",
+      "image": "/tmp/tmp6cdxz7ia/2026-12-17_1349_avengers_doomsday_lore_reveal_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "THE FINAL STAND",
+      "caption": "Will the heroes accept a world ruled by Victor?",
+      "narration": "Can the Avengers stop a man who has already won? Is Doctor Doom actually the hero this broken multiverse needs right now? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmp6cdxz7ia/2026-12-17_1349_avengers_doomsday_lore_reveal_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

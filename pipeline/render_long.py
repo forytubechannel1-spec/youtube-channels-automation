@@ -20,7 +20,7 @@ import edge_tts
 import imageio_ffmpeg
 from PIL import Image, ImageDraw, ImageFont
 
-from render_short import normalize_tts_text
+from render_short import normalize_tts_text, synth_segment_with_words
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 WIDTH = 1920
@@ -51,25 +51,8 @@ def get_font(size: int, bold: bool = True) -> ImageFont.FreeTypeFont | ImageFont
 
 
 async def synth_audio(text: str, voice: str, out_mp3: Path, rate: str = "+0%") -> float:
-    for attempt in range(3):
-        try:
-            communicate = edge_tts.Communicate(normalize_tts_text(text), voice, rate=rate)
-            await communicate.save(str(out_mp3))
-            break
-        except Exception as exc:
-            if attempt == 2:
-                raise
-            print(f"TTS retry {attempt+1}/2: {exc}", flush=True)
-            await asyncio.sleep(2 * (attempt + 1))
-
-    ffmpeg = imageio_ffmpeg.get_ffmpeg_exe()
-    proc = subprocess.run([ffmpeg, "-i", str(out_mp3)], capture_output=True, text=True)
-    for line in proc.stderr.splitlines():
-        if "Duration:" in line:
-            dur_str = line.split("Duration:")[1].split(",")[0].strip()
-            h, m, s = dur_str.split(":")
-            return int(h) * 3600 + int(m) * 60 + float(s)
-    return 10.0
+    dur, _ = await synth_segment_with_words(text, voice, out_mp3, rate=rate)
+    return dur
 
 
 def make_widescreen_bg(image_path: Path | None, accent_rgb: tuple[int, int, int]) -> Image.Image:

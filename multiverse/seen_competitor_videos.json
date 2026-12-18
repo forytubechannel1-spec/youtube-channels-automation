@@ -58,7 +58,8 @@
     "-K7ZVqlhQDk",
     "JXYru3DPtHc",
     "Hc4TxNAjoQM",
-    "qIKLnH7uZGg"
+    "qIKLnH7uZGg",
+    "mksIzpS1aHI"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -109,6 +110,11 @@
         "utc_hour": 20,
         "type": "long",
         "title": "Colton\u2019s thoughts on Avengers: Doomsday"
+      },
+      {
+        "utc_hour": 23,
+        "type": "long",
+        "title": "Avengers: Doomsday BREAKDOWN - Every Marvel Easter Egg You M"
       }
     ],
     "NewRockstars": [

@@ -55,7 +55,8 @@
     "uSJdP00HHk0",
     "qhntxsTrLvU",
     "eoZ_6fx1hXU",
-    "-K7ZVqlhQDk"
+    "-K7ZVqlhQDk",
+    "JXYru3DPtHc"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -63,7 +64,7 @@
     "2026-12-15": 2,
     "2026-12-16": 2,
     "2026-12-17": 2,
-    "2026-12-18": 1
+    "2026-12-18": 2
   },
   "channel_patterns": {
     "ScreenCrush": [
@@ -182,6 +183,11 @@
         "utc_hour": 13,
         "type": "long",
         "title": "Avengers Doomsday Ending & Post Credits Explained!"
+      },
+      {
+        "utc_hour": 15,
+        "type": "long",
+        "title": "Avengers Doomsday Spoiler Talk"
       }
     ]
   }

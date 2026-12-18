@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "UNTOUCHABLE REALITY",
+      "caption": "One place in the multiverse is safe from Doom!",
+      "narration": "There is one place in the multiverse that even Doctor Doom cannot touch! The White Hot Room is the heart of the Phoenix Force.",
+      "image": "",
+      "video": "/tmp/tmpn3hpr3ts/2026-12-18_02_white_hot_room_xmen_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "PHOENIX POWER",
+      "caption": "This cosmic realm exists completely outside of space!",
+      "narration": "It exists completely outside of space and time. As Earth 616 begins to collapse, this could be the only lifeboat left for the Mutants.",
+      "image": "/tmp/tmpn3hpr3ts/2026-12-18_02_white_hot_room_xmen_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "MUTANT LIFEBOAT",
+      "caption": "The X Men have a secret escape from Doomsday!",
+      "narration": "This sets up a massive cosmic conflict for the climax of Secret Wars! Doom might have the power of a god, but the Phoenix is nature.",
+      "image": "/tmp/tmpn3hpr3ts/2026-12-18_02_white_hot_room_xmen_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "COSMIC CLASH",
+      "caption": "Can the Phoenix Force stop God King Doom?",
+      "narration": "Can the Phoenix Force protect the X Men from the power of God King Doom? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpn3hpr3ts/2026-12-18_02_white_hot_room_xmen_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

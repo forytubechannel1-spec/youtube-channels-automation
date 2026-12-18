@@ -1,0 +1,47 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "DOCUMENTATION KI MUSIBAT",
+      "caption": "Coding asaan hai par uski documentation bohat boring hai!",
+      "narration": "Coding to sab kar lete hain magar us ki documentation likhna sab se thaka daine wala kaam hai. Computer science ke students aksar is se bhagte hain.",
+      "image": "",
+      "video": "/tmp/tmpornjgqxn/2026-12-18_02_docgen_ai_documentation_s0.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "DOCGEN HAI SOLUTION",
+      "caption": "Docgen tool aap ke liye poora project explain kar dega.",
+      "narration": "Docgen aik aisa AI tool hai jo local AI models ka istemal kar ke aap ki poori coding ki documentation khud tayar kar deta hai. Ye minto mein sab samjha deta hai.",
+      "image": "",
+      "video": "/tmp/tmpornjgqxn/2026-12-18_02_docgen_ai_documentation_s1.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "DATA BHI SAFE RAHEGA",
+      "caption": "Ye tool aap ke laptop par bina internet ke chalta hai.",
+      "narration": "Is ki sab se achi baat ye hai ke ye local hai. Is ka matlab hai ke aap ka code kisi server par nahi jata aur aap ka data bilkul mehfooz rehta hai.",
+      "image": "",
+      "video": "/tmp/tmpornjgqxn/2026-12-18_02_docgen_ai_documentation_s2.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "STUDY HACK TRY KAREIN",
+      "caption": "Kya aap ko documentation likhna pasand hai ya nahi?",
+      "narration": "Kya aap bhi apne assignments ke liye is tool ka istemal karenge? Video ko like, comment aur channel ko subscribe zaroor karein!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/channel_banner.jpg",
+      "video": "/tmp/tmpornjgqxn/2026-12-18_02_docgen_ai_documentation_s3.mp4",
+      "rate": "+0%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/bg_music.mp3"
+}

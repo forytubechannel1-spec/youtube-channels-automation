@@ -1,0 +1,47 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "AI MODELS KA JHANJHAT",
+      "caption": "Alag alag AI models istemal karna ab mushkil nahi raha.",
+      "narration": "Kya aap bhi kabhi ChatGPT aur kabhi Gemini ke darmiyan phans jate hain? Respan aik aisa open source gateway hai jo saray AI models ko aik jagah le aata hai.",
+      "image": "",
+      "video": "/tmp/tmpornjgqxn/2026-12-18_03_respan_ai_gateway_s0.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "RESPAN KYA HAI",
+      "caption": "Ye tool aap ke liye AI models ko control karta hai.",
+      "narration": "Respan dar-asal aik bridge ki tarah kaam karta hai. Is mein aap plugins laga kar mukhtalif AI tools ko aik he system se chala sakte hain jo bohat asaan hai.",
+      "image": "",
+      "video": "/tmp/tmpornjgqxn/2026-12-18_03_respan_ai_gateway_s1.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "DEVELOPERS KE LIYE ASANI",
+      "caption": "Bina kisi rukawat ke naye AI features shamil karein.",
+      "narration": "Agar aap naye AI tools bana rahe hain to Respan aap ki bohat madad karega. Is se naye plugins shamil karna aur system ko upar le jana bohat asaan ho jata hai.",
+      "image": "",
+      "video": "/tmp/tmpornjgqxn/2026-12-18_03_respan_ai_gateway_s2.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "AAP KA FAVOURITE AI?",
+      "caption": "Aap ka pasandida AI model konsa hai?",
+      "narration": "Kya aap ko lagta hai ke aik he app mein saray AI models hone chahiyen? Video ko like, comment aur channel ko subscribe zaroor karein!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/channel_banner.jpg",
+      "video": "/tmp/tmpornjgqxn/2026-12-18_03_respan_ai_gateway_s3.mp4",
+      "rate": "+0%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/bg_music.mp3"
+}

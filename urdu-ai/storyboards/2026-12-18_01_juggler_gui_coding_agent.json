@@ -1,0 +1,47 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "CODING KA DARR KHATAM",
+      "caption": "Ab screen design karne ke liye coding ki zaroorat nahi!",
+      "narration": "Kya aap bhi apps banana chahte hain magar coding se darr lagta hai? Juggler aik naya open source tool hai jo aap ke liye GUI yani interface khud design karta hai.",
+      "image": "",
+      "video": "/tmp/tmpornjgqxn/2026-12-18_01_juggler_gui_coding_agent_s0.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "JUGGLER KAISE CHALTA HAI",
+      "caption": "Sirf batayein ke aap ko kya chahiye aur AI design karega.",
+      "narration": "Ye tool sirf code nahi likhta balkay screen par cheezon ko khud set karta hai. Aap ko bas batana hai ke button kahan ho aur rang kaisa ho!",
+      "image": "",
+      "video": "/tmp/tmpornjgqxn/2026-12-18_01_juggler_gui_coding_agent_s1.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "FREELANCING MEIN FAIDA",
+      "caption": "Freelancers ab minto mein client ke liye apps bana sakte hain.",
+      "narration": "Freelancers ke liye ye kisi tohfay se kam nahi kyunke ab ghabraye baghair professional interfaces jaldi banaye ja sakte hain. Is se aap ka waqt aur mehnat dono bachengi.",
+      "image": "",
+      "video": "/tmp/tmpornjgqxn/2026-12-18_01_juggler_gui_coding_agent_s2.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "AAP KYA BANAYENGE?",
+      "caption": "Kya aap is AI tool ko try karna chahenge?",
+      "narration": "Agar aap ko moka mile to aap konsi app sab se pehle banayenge? Video ko like, comment aur channel ko subscribe zaroor karein!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/channel_banner.jpg",
+      "video": "/tmp/tmpornjgqxn/2026-12-18_01_juggler_gui_coding_agent_s3.mp4",
+      "rate": "+0%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/bg_music.mp3"
+}

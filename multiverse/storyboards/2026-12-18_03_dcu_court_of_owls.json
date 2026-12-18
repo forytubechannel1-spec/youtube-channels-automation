@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "SECRET RULERS",
+      "caption": "Gotham City belongs to a secret society!",
+      "narration": "Gotham City does not belong to Batman or the Joker! The Court of Owls has ruled from the shadows for centuries.",
+      "image": "",
+      "video": "/tmp/tmpn3hpr3ts/2026-12-18_03_dcu_court_of_owls_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "UNDEAD ASSASSINS",
+      "caption": "Undead assassins called Talons control the city!",
+      "narration": "They use a network of undead assassins called Talons. These killers are the ultimate physical challenge for a new Batman on Earth 0.",
+      "image": "/tmp/tmpn3hpr3ts/2026-12-18_03_dcu_court_of_owls_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "GOTHAM REBOOT",
+      "caption": "This is how James Gunn reboots Batman!",
+      "narration": "This is exactly how James Gunn can reboot the Gotham mythos. It moves the story away from the usual villains and introduces a deeper conspiracy.",
+      "image": "/tmp/tmpn3hpr3ts/2026-12-18_03_dcu_court_of_owls_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "NEW BATMAN",
+      "caption": "Will the Court of Owls appear in movies?",
+      "narration": "Do you want to see the Court of Owls in the new DCU movies? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpn3hpr3ts/2026-12-18_03_dcu_court_of_owls_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

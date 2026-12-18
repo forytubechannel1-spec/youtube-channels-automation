@@ -54,14 +54,16 @@
     "hEY6S__24kM",
     "uSJdP00HHk0",
     "qhntxsTrLvU",
-    "eoZ_6fx1hXU"
+    "eoZ_6fx1hXU",
+    "-K7ZVqlhQDk"
   ],
   "daily_counts": {
     "2026-12-13": 2,
     "2026-12-14": 2,
     "2026-12-15": 2,
     "2026-12-16": 2,
-    "2026-12-17": 2
+    "2026-12-17": 2,
+    "2026-12-18": 1
   },
   "channel_patterns": {
     "ScreenCrush": [
@@ -158,6 +160,11 @@
         "utc_hour": 16,
         "type": "long",
         "title": "I Can\u2019t Believe What Happens in Avengers Doomsday (Spoiler R"
+      },
+      {
+        "utc_hour": 14,
+        "type": "long",
+        "title": "AVENGERS DOOMSDAY Credits Scenes Explained And How They Set "
       }
     ],
     "comicverseog": [

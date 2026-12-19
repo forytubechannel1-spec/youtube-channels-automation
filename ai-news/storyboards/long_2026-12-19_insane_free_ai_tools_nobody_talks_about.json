@@ -1,0 +1,112 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "thumbnail_title": "INSANE FREE AI TOOLS",
+  "thumbnail_subtitle": "THEY TRIED TO BAN THIS",
+  "thumbnail_bg": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+  "chapters": [
+    {
+      "chapter": "CHAPTER 1: THE BANNED AGENT",
+      "headline": "A Wild Week for Open Source AI",
+      "bullets": [
+        "Indie developers outpacing tech giants",
+        "Mobile agents spark store controversies",
+        "Free local tools changing workflows"
+      ],
+      "narration": "Welcome back to Neural Brief! This week has been absolutely wild for open-source AI and developer breakthroughs. We are seeing tools pop up that feel like pure science fiction, from agents that tap through mobile apps to local firewalls that protect your computer while an AI writes software. A massive developer controversy kicked off this week when an indie team built an Android assistant that controls every app on your phone without rooting or tethering to a computer. Suddenly, Google removed it from the Play Store because it did exactly what Gemini was promised to do, but faster and completely locally. In this video, we are breaking down the most incredible free and open-source tools that just dropped. Whether you want to automate tedious smartphone chores, secure your terminal, or watch autonomous agents fix their own codebases, these projects will completely change how you work with artificial intelligence. Let us jump right into the first mind-blowing project!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": ""
+    },
+    {
+      "chapter": "CHAPTER 2: NATIVE PHONE AUTOMATION",
+      "headline": "AI Agents Navigating Real Smartphones",
+      "bullets": [
+        "Controls phone apps without rooting",
+        "Reads screens and taps coordinates",
+        "Free open alternative to big tech"
+      ],
+      "narration": "Let us dive deeper into the mobile AI assistant that rattled Google. For years, operating an Android device through software meant setting up ADB connections, developer cables, or rooting your device. Now, open-source developers have figured out how to use Android accessibility services and native screen parsing models to let an agent tap, swipe, and input text across any application. You can literally tell your phone to book an Uber, message a friend, or order lunch, and the model reads the pixel layout, calculates button coordinates, and executes the sequence right in front of your eyes. While Big Tech companies keep promising this functionality in future subscription tiers, the open-source community proved it can run seamlessly today. The developer community quickly mirrored the codebase after the store removal, making it freely accessible for anyone wanting to tinker with autonomous phone navigation. It demonstrates just how fast consumer mobile automation is moving beyond cloud lock-in.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmp_chf6px0/broll_1.mp4"
+    },
+    {
+      "chapter": "CHAPTER 3: THE LOCAL AGENT FIREWALL",
+      "headline": "Protecting Your System From Coding Agents",
+      "bullets": [
+        "Monitors terminal commands in real time",
+        "Prevents catastrophic accidental deletions",
+        "Completely private with zero cloud telemetry"
+      ],
+      "narration": "Next up is a massive breakthrough for anyone running coding agents like Claude or AutoGPT locally. As these agents gain permission to execute terminal commands, edit files, and pull remote dependencies, the security risk becomes terrifying. One hallucinated command could wipe your home directory or leak sensitive API credentials. Enter the new open-source local firewall built specifically for AI coding agents. Think of it as an intelligent gatekeeper that intercepts every bash command, file modification, and network request before it touches your operating system. It evaluates the agent's intent in real time, sandbox-testing risky operations and flagging malicious network calls before damage occurs. Best of all, it runs completely on your machine without sending telemetry to external cloud services. For developers who want to leave autonomous coding loops running overnight without waking up to a bricked operating system, this utility is an absolute game-changer that you can install in minutes.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": ""
+    },
+    {
+      "chapter": "CHAPTER 4: THE JUGGLER INTERFACE",
+      "headline": "Visual Coding Agent Built for Speed",
+      "bullets": [
+        "Created by JUCE framework mastermind",
+        "Interactive canvas replaces chat windows",
+        "Ultra lightweight and open source"
+      ],
+      "narration": "Our next tool comes from Julian Storer, the legendary creator of the JUCE audio framework. He just unveiled Juggler, an open-source graphical user interface coding agent that rethinks how programmers interact with language models. Most coding agents either hide inside your terminal or demand clumsy web interfaces. Juggler provides a blazing-fast visual canvas where you can inspect code trees, orchestrate simultaneous agent tasks, and watch diffs update interactively. Instead of treating code generation as a black box chat window, it turns your workflow into an interactive visual cockpit. The tool is lightweight, open source, and built with performance in mind, proving that developer tools do not need bloated electron wrappers to deliver next-generation experiences. If you have been frustrated with sluggish editor plugins and want an agile workbench designed specifically for rapid agent collaboration, Juggler offers a refreshing and lightning-fast alternative that completely elevates your daily productivity.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmp_chf6px0/broll_3.mp4"
+    },
+    {
+      "chapter": "CHAPTER 5: SELF-HEALING HARNESSES",
+      "headline": "Aura: Code That Repairs Itself",
+      "bullets": [
+        "Autonomous multi-turn debugging loop",
+        "Dogfooded during its own creation",
+        "Outperforms traditional one-shot generation"
+      ],
+      "narration": "Have you ever heard of an AI harness that fixes its own bugs before shipping? That brings us to Aura, an experimental coding harness designed around autonomous dogfooding. While standard LLM wrappers simply pass prompts back and forth, Aura generates code, captures compiler errors, analyzes stack traces, and iterates on itself until tests pass cleanly. During its initial development, the creator actually used early versions of Aura to write, debug, and optimize the framework itself. By treating continuous self-repair as the central loop, it dramatically reduces the human intervention needed during complex refactoring tasks. The open-source repository demonstrates how multi-turn agent feedback loops outperform simple one-shot generation every single time. It points directly toward a future where software harnesses can maintain legacy codebases, update dependencies, and resolve regression failures without needing human engineers to hold their hands through every step of the process.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": ""
+    },
+    {
+      "chapter": "CHAPTER 6: HIGH-SPEED RUST GATEWAY",
+      "headline": "Respan: Blazing Fast AI Routing",
+      "bullets": [
+        "Near-zero latency LLM routing engine",
+        "Modular plugin architecture for filters",
+        "Open source alternative to closed services"
+      ],
+      "narration": "Routing requests across multiple AI models is usually slow, messy, and resource intensive. That is why Respan, a new Y Combinator backed open-source project written in Rust, caught my attention this week. Respan acts as a hyper-fast, modular AI gateway that sits between your applications and your inference providers. Because it is written in Rust, the latency overhead is practically zero, allowing companies and hobbyists to route requests, manage fallbacks, and balance loads with incredible efficiency. Its plugin architecture means you can easily inject custom caching, rate limiting, and security filters directly into your API stream. Instead of being locked into a single proprietary gateway, you can deploy this binary locally or in your private cloud within seconds. For anyone building scalable agent swarms or high-volume applications that demand instant token delivery and reliable uptime, Respan solves one of the biggest infrastructure headaches in modern AI.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmp_chf6px0/broll_5.mp4"
+    },
+    {
+      "chapter": "CHAPTER 7: EMBEDDED WEB INTELLIGENCE",
+      "headline": "Smart Frameworks and Screen Explainers",
+      "bullets": [
+        "Go web apps with integrated agents",
+        "Contextual screen explanations replace dictionaries",
+        "Micro-features transforming daily web tasks"
+      ],
+      "narration": "We also have exciting progress on the frontend development side with Neui. Neui is a brand-new Go web framework that comes with a built-in AI agent wired directly into the application state. Instead of bolting external chatbots onto a completed website, Neui allows the agent to observe your database schema, handle component reactivity, and dynamically respond to user events. In parallel, developers are creating contextual screen explainers that completely replace outdated browser dictionary extensions. By capturing on-screen context rather than isolated vocabulary words, these lightweight utilities explain complex technical phrases, financial charts, and code snippets in plain English on demand. Both of these tools highlight how artificial intelligence is shifting from standalone chat bubbles into deeply integrated micro-features that make everyday digital work smoother. Best of all, both projects are entirely community driven and freely available to experiment with today.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": ""
+    },
+    {
+      "chapter": "CHAPTER 8: THE OPEN SOURCE SURGE",
+      "headline": "Why Indie Builders Are Winning",
+      "bullets": [
+        "Independent developers moving faster than labs",
+        "Free local tools empowering creators",
+        "Autonomous workflows available right now"
+      ],
+      "narration": "Looking at all these breakthroughs together reveals a clear pattern. The true velocity in artificial intelligence right now is not just coming from giant corporate frontier labs, but from independent open-source builders creating practical tools. We now have agents that operate mobile operating systems, native developer firewalls that ensure our safety, and visual cockpits that make autonomous coding accessible to everyone. The barrier to entry for building complex, reliable software workflows is collapsing in real time. You do not need massive corporate budgets or private API access to start harnessing these capabilities today. Every tool we covered is freely accessible for you to download, fork, and test on your own hardware right now. Which of these tools are you most excited to try in your daily routine? Please like, comment your thoughts below, and subscribe for more deep dives!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmp_chf6px0/broll_7.mp4"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

@@ -63,7 +63,8 @@
     "vXFfFQrjWRY",
     "kjn4FkyzzJk",
     "udesMKjR1uA",
-    "gK2axNeRMIY"
+    "gK2axNeRMIY",
+    "A78uiTpbv6w"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -231,6 +232,11 @@
         "utc_hour": 15,
         "type": "long",
         "title": "Avengers Doomsday Spoiler Talk"
+      },
+      {
+        "utc_hour": 15,
+        "type": "long",
+        "title": "What is Avengers Secret Wars?"
       }
     ]
   }

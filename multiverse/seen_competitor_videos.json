@@ -59,7 +59,8 @@
     "JXYru3DPtHc",
     "Hc4TxNAjoQM",
     "qIKLnH7uZGg",
-    "mksIzpS1aHI"
+    "mksIzpS1aHI",
+    "vXFfFQrjWRY"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -67,7 +68,8 @@
     "2026-12-15": 2,
     "2026-12-16": 2,
     "2026-12-17": 2,
-    "2026-12-18": 2
+    "2026-12-18": 2,
+    "2026-12-19": 1
   },
   "channel_patterns": {
     "ScreenCrush": [
@@ -157,6 +159,11 @@
         "utc_hour": 21,
         "type": "long",
         "title": "AVENGERS DOOMSDAY OPENING SCENE BREAKDOWN | Cameos Explained"
+      },
+      {
+        "utc_hour": 2,
+        "type": "long",
+        "title": "AVENGERS DOOMSDAY BREAKDOWN! 300 Easter Eggs & Details You M"
       }
     ],
     "heavyspoilers": [

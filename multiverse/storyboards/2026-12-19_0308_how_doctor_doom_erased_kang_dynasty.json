@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "DOOM DESTROYED KANG",
+      "caption": "Doctor Doom did not just arrive, he erased Kang!",
+      "narration": "Everyone is buzzing about Doctor Doom in Avengers Doomsday! But did you realize Victor Von Doom likely conquered the Kang Dynasty before the story even began?",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpov6pbgvp/2026-12-19_0308_how_doctor_doom_erased_kang_dynasty_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "SECRET WARS LORE",
+      "caption": "In the comics, Doom steals godlike power from cosmic entities!",
+      "narration": "In the classic Secret Wars comic run, Doom never negotiates with multiversal rivals. He steals the power of the Beyonders and bends reality directly to his iron will!",
+      "image": "/tmp/tmpov6pbgvp/2026-12-19_0308_how_doctor_doom_erased_kang_dynasty_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "BATTLEWORLD EMPIRE RISES",
+      "caption": "Battleworld is built from the fractured ashes of Kang empire!",
+      "narration": "The Marvel Cinematic Universe is setting up God Emperor Doom to salvage the dying multiverse into Battleworld! That means the Council of Kangs was turned into fuel for his absolute throne!",
+      "image": "/tmp/tmpov6pbgvp/2026-12-19_0308_how_doctor_doom_erased_kang_dynasty_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "THE ULTIMATE RULER",
+      "caption": "Can any Avenger survive the wrath of God Emperor Doom?",
+      "narration": "Is Doctor Doom a far more terrifying threat to the multiverse than Kang ever was? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpov6pbgvp/2026-12-19_0308_how_doctor_doom_erased_kang_dynasty_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

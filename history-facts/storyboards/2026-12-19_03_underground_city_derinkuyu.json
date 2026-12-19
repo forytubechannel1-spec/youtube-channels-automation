@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "BASEMENT SECRET",
+      "caption": "A simple home renovation uncovered a massive hidden ancient civilization.",
+      "narration": "In 1963, a Turkish man knocked down a basement wall while chasing his runaway chickens. He found a dark passageway leading into an underground lost world.",
+      "image": "",
+      "video": "/tmp/tmpdj0fv7p8/2026-12-19_03_underground_city_derinkuyu_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "18 STORIES DEEP",
+      "caption": "Derinkuyu plunges 280 feet deep beneath the earth surface.",
+      "narration": "It was Derinkuyu, an ancient underground city carved eighteen stories deep into solid volcanic rock. It had ventilation shafts, wells, and thousands of living rooms.",
+      "image": "",
+      "video": "/tmp/tmpdj0fv7p8/2026-12-19_03_underground_city_derinkuyu_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "ANCIENT BUNKER",
+      "caption": "Twenty thousand people hid here during devastating enemy invasions.",
+      "narration": "Up to twenty thousand people lived here at once to hide from foreign invaders. Giant rolling stone doors could seal off the corridors instantly from the inside.",
+      "image": "",
+      "video": "/tmp/tmpdj0fv7p8/2026-12-19_03_underground_city_derinkuyu_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "LOST WORLDS",
+      "caption": "Massive subterranean complexes still remain unexplored across the globe.",
+      "narration": "Would you have the courage to explore this dark underground labyrinth? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpdj0fv7p8/2026-12-19_03_underground_city_derinkuyu_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

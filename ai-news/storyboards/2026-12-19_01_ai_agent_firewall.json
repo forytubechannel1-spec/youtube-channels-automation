@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "UNCHECKED AI RISKS",
+      "caption": "Autonomous coding agents have direct access to your local machine.",
+      "narration": "Autonomous AI coding agents are amazing, but giving an AI full terminal access can be dangerous. One hallucinated command could wipe your local database or expose your secret passwords.",
+      "image": "",
+      "video": "/tmp/tmp3eo1sx1i/2026-12-19_01_ai_agent_firewall_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "THE DIGITAL PLAYPEN",
+      "caption": "A local firewall traps the AI inside a safe sandbox.",
+      "narration": "Developers are now using local AI firewalls. Think of it like a playpen for a toddler, letting the agent test out ideas without touching your real furniture.",
+      "image": "",
+      "video": "/tmp/tmp3eo1sx1i/2026-12-19_01_ai_agent_firewall_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "INSPECTING EVERY MOVE",
+      "caption": "The gateway blocks dangerous network requests and system commands instantly.",
+      "narration": "The firewall intercepts every command before it runs. If the AI tries to download unknown scripts or read private keys, the guardrail instantly shuts it down.",
+      "image": "",
+      "video": "/tmp/tmp3eo1sx1i/2026-12-19_01_ai_agent_firewall_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "SAFE AI AUTONOMY",
+      "caption": "You get full autonomous power without risking your system.",
+      "narration": "This lets you unleash autonomous agents safely on any laptop. Would you trust an AI agent with full terminal access on your computer? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmp3eo1sx1i/2026-12-19_01_ai_agent_firewall_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

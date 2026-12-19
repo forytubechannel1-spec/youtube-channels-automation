@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "THE HEIST",
+      "caption": "The most famous trophy in football vanished into thin air.",
+      "narration": "In 1983, the legendary Jules Rimet World Cup trophy was stolen from a bulletproof display case in Rio de Janeiro. The thieves only needed a wooden crowbar.",
+      "image": "",
+      "video": "/tmp/tmpdj0fv7p8/2026-12-19_02_stolen_world_cup_mystery_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "BULLETPROOF BLUNDER",
+      "caption": "Thieves easily pried open the wooden backing behind bulletproof glass.",
+      "narration": "The front glass was bulletproof, but the wooden back was completely unprotected. Four men pried it off and walked away with solid gold.",
+      "image": "",
+      "video": "/tmp/tmpdj0fv7p8/2026-12-19_02_stolen_world_cup_mystery_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "MELTED FOREVER",
+      "caption": "Investigators believe the priceless relic was melted into gold bars.",
+      "narration": "Police captured the suspects, but the original trophy was gone. Rumors spread that the legendary relic was melted down and sold as gold bars.",
+      "image": "",
+      "video": "/tmp/tmpdj0fv7p8/2026-12-19_02_stolen_world_cup_mystery_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "LOST TREASURE",
+      "caption": "The genuine historic trophy has never been seen again.",
+      "narration": "Do you think the original trophy is still hidden out there somewhere? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpdj0fv7p8/2026-12-19_02_stolen_world_cup_mystery_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

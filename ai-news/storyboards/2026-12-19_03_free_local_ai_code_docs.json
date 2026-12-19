@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "DOCUMENTATION HELL",
+      "caption": "Writing documentation is every developer's most hated chore.",
+      "narration": "Writing documentation is the single most hated task in software engineering. Thousands of lines of code get pushed every day without a single helpful note.",
+      "image": "",
+      "video": "/tmp/tmp3eo1sx1i/2026-12-19_03_free_local_ai_code_docs_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "AN IN HOUSE LIBRARIAN",
+      "caption": "Offline AI tools act like an instant in-house librarian.",
+      "narration": "New open source command line tools now hook directly into small local models. Think of it like hiring an instant librarian who reads every dusty file in your archive.",
+      "image": "",
+      "video": "/tmp/tmp3eo1sx1i/2026-12-19_03_free_local_ai_code_docs_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "ZERO CLOUD LEAKS",
+      "caption": "Everything runs entirely offline on your own machine.",
+      "narration": "Because the model runs entirely on your own device, your proprietary code never touches an external cloud server. It indexes your entire repository in seconds and writes clean markdown.",
+      "image": "",
+      "video": "/tmp/tmp3eo1sx1i/2026-12-19_03_free_local_ai_code_docs_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "RECLAIM YOUR TIME",
+      "caption": "Automate tedious manual writing with zero subscription fees.",
+      "narration": "You get complete, readable documentation without spending hours typing manual comments. Do you prefer reading AI docs or digging into raw code? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmp3eo1sx1i/2026-12-19_03_free_local_ai_code_docs_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "ICE IN DESERTS",
+      "caption": "Ancient Persians froze water in the middle of scorching deserts.",
+      "narration": "Ancient Persians built working refrigerators in the desert over 2,400 years ago. These massive domed structures were called Yakhchals.",
+      "image": "",
+      "video": "/tmp/tmpdj0fv7p8/2026-12-19_01_ancient_persian_refrigerators_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "GENIUS AIRFLOW",
+      "caption": "Clever wind catchers channeled chilled night air deep underground.",
+      "narration": "They channeled cold mountain water into deep subterranean chambers. Clever wind catchers pulled hot air up while dropping the temperatures inside below freezing.",
+      "image": "",
+      "video": "/tmp/tmpdj0fv7p8/2026-12-19_01_ancient_persian_refrigerators_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "SUMMER ICE CREAM",
+      "caption": "Thick insulated walls kept ice frozen all summer long.",
+      "narration": "The walls were made of a heat resistant mortar composed of sand, clay, and animal hair. This kept ice completely solid even during blazing desert summers.",
+      "image": "",
+      "video": "/tmp/tmpdj0fv7p8/2026-12-19_01_ancient_persian_refrigerators_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "ANCIENT TECH",
+      "caption": "Royals enjoyed chilled desserts centuries before modern electricity existed.",
+      "narration": "Could modern builders learn from these zero energy ancient coolers? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpdj0fv7p8/2026-12-19_01_ancient_persian_refrigerators_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

@@ -1,0 +1,47 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "CHATGPT KA PROBLEM",
+      "caption": "ChatGPT ko har bar shuru se samjhana parta hai.",
+      "narration": "\u06a9\u06cc\u0627 \u0622\u067e \u06c1\u0631 \u0628\u0627\u0631 \u0686\u06cc\u0679 \u062c\u06cc \u067e\u06cc \u0679\u06cc \u06a9\u0648 \u0628\u062a\u0627\u062a\u06d2 \u06c1\u06cc\u06ba \u06a9\u06c1 \u0622\u067e \u0637\u0627\u0644\u0628 \u0639\u0644\u0645 \u06c1\u06cc\u06ba \u06cc\u0627 \u0641\u0631\u06cc \u0644\u0627\u0646\u0633\u0631\u061f \u06cc\u06c1 \u0648\u0642\u062a \u06a9\u0627 \u0633\u0628 \u0633\u06d2 \u0628\u0691\u0627 \u0636\u06cc\u0627\u0639 \u06c1\u06d2\u06d4",
+      "image": "",
+      "video": "/tmp/tmpe30n_bws/2026-12-19_01_chatgpt_custom_instructions_hack_s0.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "CUSTOM INSTRUCTIONS TRICK",
+      "caption": "Settings mein Custom Instructions ka feature use karein.",
+      "narration": "\u0686\u06cc\u0679 \u062c\u06cc \u067e\u06cc \u0679\u06cc \u06a9\u06cc \u0633\u06cc\u0679\u0646\u06af\u0632 \u0645\u06cc\u06ba \u062c\u0627\u0626\u06cc\u06ba \u0627\u0648\u0631 \u06a9\u0633\u0679\u0645 \u0627\u0646\u0633\u0679\u0631\u06a9\u0634\u0646\u0632 \u0622\u0646 \u06a9\u0631\u06cc\u06ba\u06d4 \u06cc\u06c1\u0627\u06ba \u0627\u06d2 \u0622\u0626\u06cc \u06a9\u0648 \u0635\u0631\u0641 \u0627\u06cc\u06a9 \u0628\u0627\u0631 \u0628\u062a\u0627\u0626\u06cc\u06ba \u06a9\u06c1 \u0622\u067e \u06a9\u0627 \u067e\u0631\u0648\u0641\u06cc\u0634\u0646 \u06a9\u06cc\u0627 \u06c1\u06d2 \u0627\u0648\u0631 \u062c\u0648\u0627\u0628 \u06a9\u0633 \u0627\u0646\u062f\u0627\u0632 \u0645\u06cc\u06ba \u0686\u0627\u06c1\u06cc\u06d2\u06d4",
+      "image": "",
+      "video": "/tmp/tmpe30n_bws/2026-12-19_01_chatgpt_custom_instructions_hack_s1.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "INSTANT PERFECT ANSWERS",
+      "caption": "Ab AI bina faltu intro ke direct jawab dega.",
+      "narration": "\u0627\u0633 \u06a9\u06d2 \u0628\u0639\u062f \u0686\u06cc\u0679 \u062c\u06cc \u067e\u06cc \u0679\u06cc \u0622\u067e \u06a9\u06d2 \u0628\u06cc\u06a9 \u06af\u0631\u0627\u0624\u0646\u0688 \u06a9\u0648 \u06cc\u0627\u062f \u0631\u06a9\u06be\u06d2 \u06af\u0627\u06d4 \u0622\u067e \u06a9\u0648 \u0646\u06c1 \u0644\u0645\u0628\u06cc \u067e\u0631\u0627\u0645\u067e\u0679 \u0644\u06a9\u06be\u0646\u06cc \u067e\u0691\u06d2 \u06af\u06cc \u0627\u0648\u0631 \u0646\u06c1 \u0628\u0627\u0631 \u0628\u0627\u0631 \u0648\u0636\u0627\u062d\u062a \u06a9\u0631\u0646\u06cc \u067e\u0691\u06d2 \u06af\u06cc\u06d4",
+      "image": "",
+      "video": "/tmp/tmpe30n_bws/2026-12-19_01_chatgpt_custom_instructions_hack_s2.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "TRY IT TODAY",
+      "caption": "Kia aap ne yeh trick pehle try ki thi?",
+      "narration": "\u06a9\u06cc\u0627 \u0622\u067e \u0646\u06d2 \u06a9\u0628\u06be\u06cc \u06a9\u0633\u0679\u0645 \u0627\u0646\u0633\u0679\u0631\u06a9\u0634\u0646\u0632 \u06a9\u0627 \u0641\u06cc\u0686\u0631 \u0622\u0632\u0645\u0627\u06cc\u0627 \u06c1\u06d2\u061f \u06a9\u0645\u0646\u0679\u0633 \u0645\u06cc\u06ba \u0628\u062a\u0627\u0626\u06cc\u06ba\u06d4 \u0648\u06cc\u0688\u06cc\u0648 \u06a9\u0648 \u0644\u0627\u0626\u06a9\u060c \u06a9\u0645\u0646\u0679 \u0627\u0648\u0631 \u0686\u06cc\u0646\u0644 \u06a9\u0648 \u0633\u0628\u0633\u06a9\u0631\u0627\u0626\u0628 \u0636\u0631\u0648\u0631 \u06a9\u0631\u06cc\u06ba!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/channel_banner.jpg",
+      "video": "/tmp/tmpe30n_bws/2026-12-19_01_chatgpt_custom_instructions_hack_s3.mp4",
+      "rate": "+0%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/bg_music.mp3"
+}

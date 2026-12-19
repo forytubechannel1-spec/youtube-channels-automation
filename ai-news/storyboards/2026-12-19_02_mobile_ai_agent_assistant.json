@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "HANDS FREE PHONES",
+      "caption": "You can now make AI operate your smartphone apps directly.",
+      "narration": "Imagine telling your phone to order dinner, and an AI taps through your food apps to do it automatically. You never even have to touch the screen.",
+      "image": "",
+      "video": "/tmp/tmp3eo1sx1i/2026-12-19_02_mobile_ai_agent_assistant_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "THE DIGITAL PASSENGER",
+      "caption": "It works like handing your phone to a fast assistant.",
+      "narration": "Instead of using expensive APIs, new mobile agents use built in accessibility tools. It is like handing your phone to an assistant sitting right next to you.",
+      "image": "",
+      "video": "/tmp/tmp3eo1sx1i/2026-12-19_02_mobile_ai_agent_assistant_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "READING THE SCREEN",
+      "caption": "The agent reads UI elements and triggers real touch gestures.",
+      "narration": "The AI reads every button and text field on your screen in real time. It calculates exactly where to scroll and click, bypassing app restrictions entirely.",
+      "image": "",
+      "video": "/tmp/tmp3eo1sx1i/2026-12-19_02_mobile_ai_agent_assistant_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "THE FUTURE POCKET",
+      "caption": "Mobile AI agents will completely change how we use apps.",
+      "narration": "Soon, you might never manually click an app icon again. What is the first boring phone task you would hand over to an AI? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmp3eo1sx1i/2026-12-19_02_mobile_ai_agent_assistant_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

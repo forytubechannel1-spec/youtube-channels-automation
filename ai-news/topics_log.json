@@ -26,7 +26,7 @@
   {
     "date": "2026-12-04",
     "format": "short",
-    "topic": "Why AI Keeps Acing Tests—Yet Still Makes Silly Mistakes #ai #ainews #shorts",
+    "topic": "Why AI Keeps Acing Tests\u2014Yet Still Makes Silly Mistakes #ai #ainews #shorts",
     "file": "short_15_ai_benchmarks_saturation.mp4"
   },
   {
@@ -68,7 +68,7 @@
   {
     "date": "2026-12-07",
     "format": "short",
-    "topic": "Why AI Doesn't Read Words—It Reads Tokens #ai #llm #ainews #shorts",
+    "topic": "Why AI Doesn't Read Words\u2014It Reads Tokens #ai #llm #ainews #shorts",
     "file": "short_22_tokens_explained.mp4"
   },
   {
@@ -178,5 +178,23 @@
     "format": "short",
     "topic": "Vector Databases Explained in 45 Seconds (AI's Long-Term Memory) #ai #vectordb #shorts",
     "file": "short_40_vector_databases_explained.mp4"
+  },
+  {
+    "date": "2026-12-19",
+    "format": "short",
+    "topic": "How to Stop AI Coding Agents From Ruining Your PC #ai #coding #shorts",
+    "file": "2026-12-19_01_ai_agent_firewall.mp4"
+  },
+  {
+    "date": "2026-12-19",
+    "format": "short",
+    "topic": "This AI Taps and Navigates Your Phone For You #ai #android #shorts",
+    "file": "2026-12-19_02_mobile_ai_agent_assistant.mp4"
+  },
+  {
+    "date": "2026-12-19",
+    "format": "short",
+    "topic": "This Free Local AI Writes All Your Code Docs #ai #developer #shorts",
+    "file": "2026-12-19_03_free_local_ai_code_docs.mp4"
   }
 ]

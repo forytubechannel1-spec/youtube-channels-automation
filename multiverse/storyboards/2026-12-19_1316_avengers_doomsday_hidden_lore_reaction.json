@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "THE DOOM REVEAL",
+      "caption": "The first Doomsday reactions change everything we expected!",
+      "narration": "Reactions to Avengers Doomsday are blowing up the internet! Everyone thinks Robert Downey Jr is playing an evil Tony Stark variant, but the real comic truth is far more terrifying!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpno2wf07i/2026-12-19_1316_avengers_doomsday_hidden_lore_reaction_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "SECRET WARS LORE",
+      "caption": "Doom is trying to rescue the multiverse from total collapse!",
+      "narration": "In the legendary Secret Wars comics, Victor Von Doom steals cosmic energy from the Beyonders. He creates Battleworld because the multiverse was already dying!",
+      "image": "/tmp/tmpno2wf07i/2026-12-19_1316_avengers_doomsday_hidden_lore_reaction_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "A DESPERATE SAVIOR",
+      "caption": "Earth Six One Six might just be collateral damage!",
+      "narration": "Doom does not see himself as a tyrant! He views our heroes as reckless fools who are accelerating universal destruction!",
+      "image": "/tmp/tmpno2wf07i/2026-12-19_1316_avengers_doomsday_hidden_lore_reaction_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "DOOM WAS RIGHT",
+      "caption": "Will our heroes survive the wrath of God Emperor Doom?",
+      "narration": "Will Doctor Doom actually save the MCU before destroying it? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpno2wf07i/2026-12-19_1316_avengers_doomsday_hidden_lore_reaction_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

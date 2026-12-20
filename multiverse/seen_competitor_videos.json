@@ -66,7 +66,8 @@
     "gK2axNeRMIY",
     "A78uiTpbv6w",
     "1KqYJxUS9wU",
-    "xrhu7qoVxtY"
+    "xrhu7qoVxtY",
+    "SLvb3AU2Oy0"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -76,7 +77,7 @@
     "2026-12-17": 2,
     "2026-12-18": 2,
     "2026-12-19": 2,
-    "2026-12-20": 1
+    "2026-12-20": 2
   },
   "channel_patterns": {
     "ScreenCrush": [
@@ -134,6 +135,11 @@
         "utc_hour": 14,
         "type": "long",
         "title": "Jump into the Doom Strike event: bit.ly/scmsfs2 - use code D"
+      },
+      {
+        "utc_hour": 13,
+        "type": "long",
+        "title": "Without this Scene, Spider-Man: Brand New Day Doesn't Work"
       }
     ],
     "NewRockstars": [

@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "ONE TINY MACHINE",
+      "caption": "One tiny machine changed human history forever.",
+      "narration": "In 1951, a machine in Idaho changed our world forever. It became the first nuclear reactor to generate usable electricity.",
+      "image": "",
+      "video": "/tmp/tmpunmj1wws/2026-12-20_01_first_nuclear_power_bulbs_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "MODEST BEGINNINGS",
+      "caption": "This reactor powered the first atomic city.",
+      "narration": "Despite the massive scientific breakthrough, the output was actually very small. The reactor only produced enough energy to light four simple bulbs.",
+      "image": "",
+      "video": "/tmp/tmpunmj1wws/2026-12-20_01_first_nuclear_power_bulbs_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "POWER FOR PEACE",
+      "caption": "It only lit four simple light bulbs.",
+      "narration": "This experiment proved that atomic power could be used for peace. It paved the way for the massive energy grids we use today.",
+      "image": "",
+      "video": "/tmp/tmpunmj1wws/2026-12-20_01_first_nuclear_power_bulbs_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "A GLOBAL REVOLUTION",
+      "caption": "This humble start changed how we live.",
+      "narration": "From four bulbs to powering entire cities, this small machine started a revolution. Is nuclear energy the best path for our future? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpunmj1wws/2026-12-20_01_first_nuclear_power_bulbs_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

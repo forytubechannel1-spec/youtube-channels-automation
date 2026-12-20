@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "METROPOLIS SECRETS",
+      "caption": "Superman is not the only alien living in the city!",
+      "narration": "Superman is not the only alien living in Metropolis! The DCU is hiding a massive secret right in the middle of the city.",
+      "image": "",
+      "video": "/tmp/tmp2k5h813h/2026-12-20_03_dcu_phantom_zone_refugees_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "PHANTOM ZONE",
+      "caption": "The Phantom Zone is full of dangerous survivors in hiding!",
+      "narration": "In the comics, Earth 0 is home to dozens of refugees who escaped from the Phantom Zone. These survivors live in disguise while they wait for the right moment to strike.",
+      "image": "/tmp/tmp2k5h813h/2026-12-20_03_dcu_phantom_zone_refugees_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "SECRET INVASION",
+      "caption": "A secret invasion might be happening right under our noses!",
+      "narration": "This means James Gunn is setting up a secret invasion before the Justice League even forms. Every background character could be a hidden enemy for the Man of Steel!",
+      "image": "/tmp/tmp2k5h813h/2026-12-20_03_dcu_phantom_zone_refugees_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "ALIEN REFUGEES",
+      "caption": "This makes every character a potential threat to Superman!",
+      "narration": "Who do you think is hiding in plain sight? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmp2k5h813h/2026-12-20_03_dcu_phantom_zone_refugees_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

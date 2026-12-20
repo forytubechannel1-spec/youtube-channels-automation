@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "A BOLD STAND",
+      "caption": "This hero fought a war early.",
+      "narration": "One year before the United States joined the war, a comic book hero took a stand. Captain America made his first appearance in December 1940.",
+      "image": "",
+      "video": "/tmp/tmpunmj1wws/2026-12-20_03_captain_america_debut_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "THE PROPHETIC PUNCH",
+      "caption": "The first cover showed a bold punch.",
+      "narration": "The artwork showed the hero punching a famous dictator right in the face. At the time, this was a massive political risk that many people hated.",
+      "image": "",
+      "video": "/tmp/tmpunmj1wws/2026-12-20_03_captain_america_debut_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "DANGEROUS ART",
+      "caption": "Creators received threats for this political art.",
+      "narration": "The creators even received death threats and needed police protection in their own office. They were determined to show the world that someone had to fight back.",
+      "image": "",
+      "video": "/tmp/tmpunmj1wws/2026-12-20_03_captain_america_debut_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "SYMBOL OF HOPE",
+      "caption": "It became a symbol of global hope.",
+      "narration": "This single image turned a fictional character into a real symbol of hope for millions. Should entertainment always stay out of politics? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpunmj1wws/2026-12-20_03_captain_america_debut_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

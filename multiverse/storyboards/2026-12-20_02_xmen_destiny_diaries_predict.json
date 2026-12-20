@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "THE HIDDEN HISTORY",
+      "caption": "The X Men already know how the MCU ends!",
+      "narration": "The X Men have a secret weapon that can stop Doctor Doom! It is not a claw or a blast, it is a set of books.",
+      "image": "",
+      "video": "/tmp/tmp2k5h813h/2026-12-20_02_xmen_destiny_diaries_predict_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "DESTINY DIARIES",
+      "caption": "Destiny wrote books that predict every major multiverse event!",
+      "narration": "The mutant named Destiny wrote diaries that detail every major event in history before it happens. These diaries likely predict the exact moment Earth 616 collides with other worlds.",
+      "image": "/tmp/tmp2k5h813h/2026-12-20_02_xmen_destiny_diaries_predict_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "MUTANT SURVIVAL",
+      "caption": "The mutants are hiding to survive the coming Secret Wars!",
+      "narration": "This means the mutants are the only ones who know how to survive the coming Secret Wars. They are playing a much longer game than the Avengers.",
+      "image": "/tmp/tmp2k5h813h/2026-12-20_02_xmen_destiny_diaries_predict_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "STOPPING DOOM",
+      "caption": "These diaries are the key to stopping Doctor Doom!",
+      "narration": "Could the X Men be the ones to finally take the throne from Doom? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmp2k5h813h/2026-12-20_02_xmen_destiny_diaries_predict_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

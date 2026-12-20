@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "WAR WITHOUT FIGHTING",
+      "caption": "This king won a war without fighting.",
+      "narration": "In 1852, a powerful British army marched to conquer a kingdom in southern Africa. King Moshoeshoe realized that a direct battle would lead to total destruction.",
+      "image": "",
+      "video": "/tmp/tmpunmj1wws/2026-12-20_02_king_moshoeshoe_diplomacy_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "THE IMPOSSIBLE CHOICE",
+      "caption": "He faced a massive British invasion force.",
+      "narration": "After a fierce initial clash, the king did something that shocked the British commanders. He did not call for more soldiers or plan a surprise attack.",
+      "image": "",
+      "video": "/tmp/tmpunmj1wws/2026-12-20_02_king_moshoeshoe_diplomacy_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "A POWERFUL LETTER",
+      "caption": "His letter of praise stopped the army.",
+      "narration": "Instead, he sent a humble letter praising the bravery of the British troops. He asked for peace and offered to work together rather than continue the conflict.",
+      "image": "",
+      "video": "/tmp/tmpunmj1wws/2026-12-20_02_king_moshoeshoe_diplomacy_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "WISDOM OVER WEAPONS",
+      "caption": "Kindness turned an enemy into a friend.",
+      "narration": "The British were so impressed by his wisdom that they signed a peace treaty and left. Is kindness a more powerful weapon than a sword? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpunmj1wws/2026-12-20_02_king_moshoeshoe_diplomacy_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

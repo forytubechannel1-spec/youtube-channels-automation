@@ -67,7 +67,9 @@
     "A78uiTpbv6w",
     "1KqYJxUS9wU",
     "xrhu7qoVxtY",
-    "SLvb3AU2Oy0"
+    "SLvb3AU2Oy0",
+    "u0XBIY8aAtE",
+    "hM592rJzZhY"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -192,6 +194,11 @@
         "utc_hour": 23,
         "type": "long",
         "title": "AVENGERS SECRET WARS: Who Will Return & In What Form?"
+      },
+      {
+        "utc_hour": 16,
+        "type": "long",
+        "title": "Is Everyone WRONG About Avengers Doomsday?"
       }
     ],
     "heavyspoilers": [
@@ -256,6 +263,11 @@
         "utc_hour": 15,
         "type": "long",
         "title": "What is Avengers Secret Wars?"
+      },
+      {
+        "utc_hour": 16,
+        "type": "long",
+        "title": "Everything they CUT from Avengers Doomsday!"
       }
     ]
   }

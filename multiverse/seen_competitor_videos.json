@@ -64,7 +64,8 @@
     "kjn4FkyzzJk",
     "udesMKjR1uA",
     "gK2axNeRMIY",
-    "A78uiTpbv6w"
+    "A78uiTpbv6w",
+    "1KqYJxUS9wU"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -73,7 +74,8 @@
     "2026-12-16": 2,
     "2026-12-17": 2,
     "2026-12-18": 2,
-    "2026-12-19": 2
+    "2026-12-19": 2,
+    "2026-12-20": 1
   },
   "channel_patterns": {
     "ScreenCrush": [
@@ -178,6 +180,11 @@
         "utc_hour": 2,
         "type": "long",
         "title": "AVENGERS DOOMSDAY BREAKDOWN! 300 Easter Eggs & Details You M"
+      },
+      {
+        "utc_hour": 23,
+        "type": "long",
+        "title": "AVENGERS SECRET WARS: Who Will Return & In What Form?"
       }
     ],
     "heavyspoilers": [

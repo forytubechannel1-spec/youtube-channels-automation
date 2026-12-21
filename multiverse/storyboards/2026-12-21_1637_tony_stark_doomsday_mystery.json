@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "THE BIG REVEAL",
+      "caption": "RDJ is back but not as Iron Man!",
+      "narration": "Robert Downey Junior is returning to the Marvel Cinematic Universe as Victor von Doom! Fans are desperate to know if this is a Stark variant or a new villain.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpduod3c5z/2026-12-21_1637_tony_stark_doomsday_mystery_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "INFAMOUS IRON MAN",
+      "caption": "Is he the Infamous Iron Man?",
+      "narration": "In comic history, Doom once took the Iron Man mantle for redemption. This movie might flip that concept by showing a Tony Stark who chose a darker path!",
+      "image": "/tmp/tmpduod3c5z/2026-12-21_1637_tony_stark_doomsday_mystery_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "MULTIVERSE CHAOS",
+      "caption": "Earth 616 faces a familiar face!",
+      "narration": "Imagine the horror of the Avengers seeing their dead friend\u2019s face on the greatest villain ever. This psychological warfare changes everything for the Secret Wars buildup.",
+      "image": "/tmp/tmpduod3c5z/2026-12-21_1637_tony_stark_doomsday_mystery_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "FINAL VERDICT",
+      "caption": "Who is behind the mask?",
+      "narration": "Do you think he is a Tony variant or just a Doom who looks like him? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpduod3c5z/2026-12-21_1637_tony_stark_doomsday_mystery_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

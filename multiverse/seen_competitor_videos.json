@@ -70,7 +70,8 @@
     "SLvb3AU2Oy0",
     "u0XBIY8aAtE",
     "hM592rJzZhY",
-    "HOzgpA4bBd0"
+    "HOzgpA4bBd0",
+    "2-3_DLoT5B8"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -81,7 +82,7 @@
     "2026-12-18": 2,
     "2026-12-19": 2,
     "2026-12-20": 2,
-    "2026-12-21": 1
+    "2026-12-21": 2
   },
   "channel_patterns": {
     "ScreenCrush": [
@@ -275,6 +276,11 @@
         "utc_hour": 16,
         "type": "long",
         "title": "Everything they CUT from Avengers Doomsday!"
+      },
+      {
+        "utc_hour": 15,
+        "type": "long",
+        "title": "Who is Tony Stark in Doomsday?"
       }
     ]
   }

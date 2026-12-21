@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "KRYPTONIAN DATA LEAK",
+      "caption": "The Fortress of Solitude hides a future secret!",
+      "narration": "Superman's new Fortress in the DCU hides a massive secret about the future of Earth! It is not just a base for Clark Kent.",
+      "image": "",
+      "video": "/tmp/tmpxvn2l9qf/2026-12-21_03_dcu_superman_time_capsule_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "EARTH ZERO LEGACY",
+      "caption": "Krypton and Earth are linked by destiny.",
+      "narration": "DC comics lore suggests that Krypton and Earth are linked by more than just a rocket ship. Some timelines show Krypton as a future Earth!",
+      "image": "/tmp/tmpxvn2l9qf/2026-12-21_03_dcu_superman_time_capsule_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "GUNN'S NEW DIRECTION",
+      "caption": "The Fortress contains tech from a dead timeline.",
+      "narration": "James Gunn is hinting that the Fortress of Solitude contains technology from a predestined Earth 0 timeline. This changes the entire history of the DCU!",
+      "image": "/tmp/tmpxvn2l9qf/2026-12-21_03_dcu_superman_time_capsule_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "HEROIC REVELATION",
+      "caption": "Superman is the protector of a doomed future!",
+      "narration": "This makes Superman a protector of both our present and a dark future he must prevent! Will Superman change history? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpxvn2l9qf/2026-12-21_03_dcu_superman_time_capsule_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

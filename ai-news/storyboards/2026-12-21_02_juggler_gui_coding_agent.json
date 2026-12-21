@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "CODES LIKE MAGIC",
+      "caption": "Most AI tools just give you text that you must copy.",
+      "narration": "Most AI tools just give you blocks of text you have to copy and paste. But a new open source tool called Juggler is changing the game forever.",
+      "image": "",
+      "video": "/tmp/tmpgcd1kycp/2026-12-21_02_juggler_gui_coding_agent_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "GHOST IN MACHINE",
+      "caption": "It actually clicks buttons and writes code in your apps.",
+      "narration": "It is a GUI agent that actually clicks buttons and writes code inside your favorite apps. Think of it like a digital ghost that haunts your keyboard to finish your projects.",
+      "image": "",
+      "video": "/tmp/tmpgcd1kycp/2026-12-21_02_juggler_gui_coding_agent_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "OPEN SOURCE POWER",
+      "caption": "You can download this for free and start building today.",
+      "narration": "You simply describe the app you want and watch the AI build it in real time right on your desktop. It is completely open source and built by the creator of JUCE.",
+      "image": "",
+      "video": "/tmp/tmpgcd1kycp/2026-12-21_02_juggler_gui_coding_agent_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "BUILD APPS FAST",
+      "caption": "The era of manual coding is quickly coming to an end.",
+      "narration": "This makes software development as easy as explaining an idea to a friend. Are you ready to let an AI take over your mouse? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmpgcd1kycp/2026-12-21_02_juggler_gui_coding_agent_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "THE STARK FACE",
+      "caption": "You think Victor Von Doom is just hiding scars?",
+      "narration": "You think Victor Von Doom is just hiding physical scars? In Avengers Doomsday, the mask serves a much darker purpose for the multiverse!",
+      "image": "",
+      "video": "/tmp/tmpxvn2l9qf/2026-12-21_01_doom_tony_stark_curse_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "COMIC CURSE REVEALED",
+      "caption": "The Infamous Iron Man comic run changes everything.",
+      "narration": "The Infamous Iron Man comic run shows that the legacy of Tony Stark is a multiversal constant. Doom is not just taking the suit. He is hijacking a symbol!",
+      "image": "/tmp/tmpxvn2l9qf/2026-12-21_01_doom_tony_stark_curse_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "DOOMSDAY PROTOCOL",
+      "caption": "Tony's face is now a weapon of psychological war.",
+      "narration": "Robert Downey Jr playing Doom means Tony's face is now the ultimate weapon. He uses the hero's image to manipulate the Avengers of Earth 616!",
+      "image": "/tmp/tmpxvn2l9qf/2026-12-21_01_doom_tony_stark_curse_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "MULTIVERSE SHATTERED",
+      "caption": "Doom is erasing every version of Tony Stark!",
+      "narration": "Doom is erasing every version of Tony to ensure he is the only genius left standing! Is the mask hiding a face or a dead legacy? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpxvn2l9qf/2026-12-21_01_doom_tony_stark_curse_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

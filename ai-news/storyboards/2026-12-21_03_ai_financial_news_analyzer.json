@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "HACK YOUR MONEY",
+      "caption": "Most people lose money because they miss the news.",
+      "narration": "Stop wasting hours scrolling through boring financial news and stock updates. A new free AI tool just launched that analyzes the entire market in seconds.",
+      "image": "",
+      "video": "/tmp/tmpgcd1kycp/2026-12-21_03_ai_financial_news_analyzer_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "READS EVERYTHING FAST",
+      "caption": "It reads thousands of articles so you do not have to.",
+      "narration": "It filters out the hype to find the actual facts that impact your wallet. It is like having a billionaire stock broker who works for you twenty four hours a day.",
+      "image": "",
+      "video": "/tmp/tmpgcd1kycp/2026-12-21_03_ai_financial_news_analyzer_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "TRUTH FROM NOISE",
+      "caption": "This AI spots trends before they hit the mainstream media.",
+      "narration": "You get the signal without all the noise from social media. It identifies hidden patterns in financial reports that humans usually blink and miss.",
+      "image": "",
+      "video": "/tmp/tmpgcd1kycp/2026-12-21_03_ai_financial_news_analyzer_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "FREE WEALTH TOOL",
+      "caption": "Use AI to get an edge in the modern stock market.",
+      "narration": "This tool levels the playing field between you and the big hedge funds. How much time would this save you every single day? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmpgcd1kycp/2026-12-21_03_ai_financial_news_analyzer_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

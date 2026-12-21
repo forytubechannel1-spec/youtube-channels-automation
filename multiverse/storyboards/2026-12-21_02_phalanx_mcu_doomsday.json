@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "TECHNO ORGANIC HORROR",
+      "caption": "Doctor Doom is using more than just magic!",
+      "narration": "Doctor Doom is not just using magic to build his new Battleworld! He is using a techno organic virus to stitch the multiverse together!",
+      "image": "",
+      "video": "/tmp/tmpxvn2l9qf/2026-12-21_02_phalanx_mcu_doomsday_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "PHALANX COVENANT LORE",
+      "caption": "The Phalanx is a hive mind that consumes worlds.",
+      "narration": "The Phalanx is a terrifying hive mind from X-Men lore that consumes entire planets. In the comics, this tech is nearly unstoppable!",
+      "image": "/tmp/tmpxvn2l9qf/2026-12-21_02_phalanx_mcu_doomsday_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "MUTANT EXTINCTION EVENT",
+      "caption": "Doom can now assimilate Earth 616 instantly.",
+      "narration": "If Doom controls the Phalanx in Avengers Doomsday, he can assimilate all of Earth 616 without firing a single shot! This changes the stakes forever.",
+      "image": "/tmp/tmpxvn2l9qf/2026-12-21_02_phalanx_mcu_doomsday_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "SECRET WARS RISE",
+      "caption": "This turns Doomsday into a race against time!",
+      "narration": "This turns the next Avengers movie into a high stakes race against a digital god! Do you think the X-Men will join the fight? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpxvn2l9qf/2026-12-21_02_phalanx_mcu_doomsday_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

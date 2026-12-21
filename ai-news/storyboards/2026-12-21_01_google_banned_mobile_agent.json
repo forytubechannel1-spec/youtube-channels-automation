@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "GOOGLE BANNED THIS",
+      "caption": "Google just blocked a powerful new AI from the app store.",
+      "narration": "You will not find this on the Play Store anymore. A new AI agent was recently banned by Google for doing things Gemini simply cannot do yet.",
+      "image": "",
+      "video": "/tmp/tmpgcd1kycp/2026-12-21_01_google_banned_mobile_agent_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "APPS ON AUTOPILOT",
+      "caption": "It navigates your phone exactly like a real person does.",
+      "narration": "Imagine an assistant that actually navigates your apps without needing a PC or a root connection. It is like having a tiny digital human living inside your screen to handle your chores.",
+      "image": "",
+      "video": "/tmp/tmpgcd1kycp/2026-12-21_01_google_banned_mobile_agent_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "TOTAL PRIVACY SECURED",
+      "caption": "This tool runs locally so your data stays on your phone.",
+      "narration": "This tool interacts with buttons and menus just like you do. Because it runs locally, it does not have to send your screen data to a massive corporate server.",
+      "image": "",
+      "video": "/tmp/tmpgcd1kycp/2026-12-21_01_google_banned_mobile_agent_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "FUTURE OF MOBILE",
+      "caption": "AI is moving from chatbots to actual action takers.",
+      "narration": "We are moving past simple chat into an era where AI actually uses your phone for you. Would you trust an AI to control your banking apps? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmpgcd1kycp/2026-12-21_01_google_banned_mobile_agent_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

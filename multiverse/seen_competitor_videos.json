@@ -73,7 +73,8 @@
     "HOzgpA4bBd0",
     "2-3_DLoT5B8",
     "M1xE140n_uA",
-    "td4JZgOA_jQ"
+    "td4JZgOA_jQ",
+    "M0zdOXVxb3s"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -147,6 +148,11 @@
         "utc_hour": 13,
         "type": "long",
         "title": "Without this Scene, Spider-Man: Brand New Day Doesn't Work"
+      },
+      {
+        "utc_hour": 22,
+        "type": "long",
+        "title": "What Does Avengers Doomsday's Ending Tell Us About Avengers "
       }
     ],
     "NewRockstars": [

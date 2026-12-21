@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "DOOM IS SAVIOR?",
+      "caption": "Doom is not your average villain!",
+      "narration": "Robert Downey Junior is back but not as Iron Man. Many fans hate the plot holes in Avengers Doomsday.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmphs86a6ci/2026-12-21_1442_doom_lore_explained_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "THE COLLAPSE BEGINS",
+      "caption": "The Incursions are destroying everything!",
+      "narration": "The comic lore proves Doom is actually the hero here. This is about the total collapse of the Multiverse.",
+      "image": "/tmp/tmphs86a6ci/2026-12-21_1442_doom_lore_explained_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "REALITY IS BREAKING",
+      "caption": "Every plot hole is an intentional choice.",
+      "narration": "He is not just a villain who wants power. He is the only one who can stop the Incursions.",
+      "image": "/tmp/tmphs86a6ci/2026-12-21_1442_doom_lore_explained_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "ULTIMATE SACRIFICE?",
+      "caption": "Is Doom the savior we need?",
+      "narration": "If the MCU follows the 2015 Secret Wars run then every plot hole is actually a dying timeline. Are you team Iron Man or team Doctor Doom? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmphs86a6ci/2026-12-21_1442_doom_lore_explained_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

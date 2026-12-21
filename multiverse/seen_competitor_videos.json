@@ -69,7 +69,8 @@
     "xrhu7qoVxtY",
     "SLvb3AU2Oy0",
     "u0XBIY8aAtE",
-    "hM592rJzZhY"
+    "hM592rJzZhY",
+    "HOzgpA4bBd0"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -79,7 +80,8 @@
     "2026-12-17": 2,
     "2026-12-18": 2,
     "2026-12-19": 2,
-    "2026-12-20": 2
+    "2026-12-20": 2,
+    "2026-12-21": 1
   },
   "channel_patterns": {
     "ScreenCrush": [
@@ -236,6 +238,11 @@
         "utc_hour": 12,
         "type": "long",
         "title": "Salem's Lot Breakdown | Early Video For Members"
+      },
+      {
+        "utc_hour": 14,
+        "type": "long",
+        "title": "WHY AVENGERS DOOMSDAY SUCKED"
       }
     ],
     "comicverseog": [

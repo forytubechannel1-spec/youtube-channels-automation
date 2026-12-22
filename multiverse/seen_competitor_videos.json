@@ -75,7 +75,8 @@
     "M1xE140n_uA",
     "td4JZgOA_jQ",
     "M0zdOXVxb3s",
-    "giYIZc4DoIg"
+    "giYIZc4DoIg",
+    "xbdnJdgumes"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -86,7 +87,8 @@
     "2026-12-18": 2,
     "2026-12-19": 2,
     "2026-12-20": 2,
-    "2026-12-21": 2
+    "2026-12-21": 2,
+    "2026-12-22": 1
   },
   "channel_patterns": {
     "ScreenCrush": [
@@ -268,6 +270,11 @@
         "utc_hour": 21,
         "type": "long",
         "title": "New #Terminator #4k Steelbook released the day that Lance pa"
+      },
+      {
+        "utc_hour": 14,
+        "type": "long",
+        "title": "What REALLY went wrong on Avengers Doomsday"
       }
     ],
     "comicverseog": [

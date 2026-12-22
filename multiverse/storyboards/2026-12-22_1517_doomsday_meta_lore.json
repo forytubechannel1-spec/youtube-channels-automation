@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "PRODUCTION CHAOS EXPOSED",
+      "caption": "Avengers Doomsday is facing massive production hurdles!",
+      "narration": "Avengers Doomsday is reportedly a total production disaster! But what if the chaos behind the scenes is actually the ultimate Doctor Doom lore flex?",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpa0mallrh/2026-12-22_1517_doomsday_meta_lore_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "DOOM HIJACKS REALITY",
+      "caption": "Doom always seizes control during multiversal collapse.",
+      "narration": "Marvel pivoted from Kang to Doom in a huge hurry. In the comics, Victor Von Doom often hijacks the narrative when the multiverse starts falling apart!",
+      "image": "/tmp/tmpa0mallrh/2026-12-22_1517_doomsday_meta_lore_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "THE ULTIMATE VARIANT",
+      "caption": "Robert Downey Jr might be pruning the MCU himself.",
+      "narration": "Robert Downey Jr is not just playing a simple variant. He might be pruning the timeline of these production errors to build his own Battleworld!",
+      "image": "/tmp/tmpa0mallrh/2026-12-22_1517_doomsday_meta_lore_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "THE FINAL RESET",
+      "caption": "Is this messy production a secret reset for Marvel?",
+      "narration": "Is Marvel using this real world chaos to reset the entire MCU for Secret Wars? Do you think Robert Downey Jr can save this movie from its own production problems? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpa0mallrh/2026-12-22_1517_doomsday_meta_lore_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

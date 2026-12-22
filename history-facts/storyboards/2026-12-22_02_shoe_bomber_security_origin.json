@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "TERROR IN MID AIR",
+      "caption": "In 2001 a passenger tried to destroy a transatlantic flight.",
+      "narration": "In December 2001, Richard Reid boarded a flight from Paris to Miami. High over the Atlantic, he attempted to light a fuse protruding from his sneaker.",
+      "image": "",
+      "video": "/tmp/tmpdwr9e9qt/2026-12-22_02_shoe_bomber_security_origin_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "THE FAILED DETONATION",
+      "caption": "His shoes were packed with explosives but failed to light.",
+      "narration": "Passengers noticed the smell of sulfur and saw Reid struggling with matches. The explosives were damp from sweat, which prevented a massive explosion from occurring mid flight.",
+      "image": "",
+      "video": "/tmp/tmpdwr9e9qt/2026-12-22_02_shoe_bomber_security_origin_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "PASSENGERS FIGHT BACK",
+      "caption": "Heroic passengers and crew tackled the attacker to the floor.",
+      "narration": "The flight crew and passengers used belts and restraints to subdue him. He was held down until the plane made an emergency landing in Boston under fighter jet escort.",
+      "image": "",
+      "video": "/tmp/tmpdwr9e9qt/2026-12-22_02_shoe_bomber_security_origin_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "AIRPORT SECURITY CHANGED",
+      "caption": "This event is why we still remove our shoes today.",
+      "narration": "This single failed attack changed global travel forever. To this day, millions of travelers must remove their shoes at security because of this one man. Do you find airport security too strict? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpdwr9e9qt/2026-12-22_02_shoe_bomber_security_origin_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

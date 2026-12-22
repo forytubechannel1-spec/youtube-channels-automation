@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "MONKEY STEALS CAMERA",
+      "caption": "A macaque in Indonesia stole a camera and took a selfie.",
+      "narration": "In 2011, a photographer left his camera in the Indonesian jungle. A macaque monkey grabbed it and accidentally snapped a perfect self-portrait that went viral around the world.",
+      "image": "",
+      "video": "/tmp/tmpdwr9e9qt/2026-12-22_01_monkey_selfie_legal_battle_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "THE LEGAL BATTLE",
+      "caption": "A massive lawsuit claimed the monkey owned the copyright.",
+      "narration": "Animal rights groups sued on behalf of the monkey. They argued that because the monkey pressed the shutter button, he should legally own the image rights and the royalties.",
+      "image": "",
+      "video": "/tmp/tmpdwr9e9qt/2026-12-22_01_monkey_selfie_legal_battle_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "NO HUMAN AUTHOR",
+      "caption": "The US Copyright Office made a historic ruling in 2014.",
+      "narration": "The government eventually stepped in to settle the debate. They ruled that works created by animals cannot be copyrighted because there is no human author involved.",
+      "image": "",
+      "video": "/tmp/tmpdwr9e9qt/2026-12-22_01_monkey_selfie_legal_battle_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "CREATIVE OWNERSHIP CHANGED",
+      "caption": "This bizarre case redefined who can own art today.",
+      "narration": "This ruling ensures that nature cannot own intellectual property. It remains one of the weirdest legal cases in modern history. Should animals be allowed to own their art? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpdwr9e9qt/2026-12-22_01_monkey_selfie_legal_battle_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

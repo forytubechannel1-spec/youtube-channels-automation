@@ -1,0 +1,47 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "BAAR BAAR SAMJHANA?",
+      "caption": "Kya AI ko baar baar samjhana parta hai?",
+      "narration": "Kya aap thak gaye hain ChatGPT ko har baar apna introduction aur kaam karne ka style dobara batate hue?",
+      "image": "",
+      "video": "/tmp/tmpp3yhwi7y/2026-12-22_03_chatgpt_memory_feature_s0.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "MEMORY FEATURE",
+      "caption": "ChatGPT ab sab yaad rakhega.",
+      "narration": "Ab ChatGPT mein Memory feature aa gaya hai jo aapki preferences aur purani baaton ko hamesha ke liye yaad rakhta hai.",
+      "image": "",
+      "video": "/tmp/tmpp3yhwi7y/2026-12-22_03_chatgpt_memory_feature_s1.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "SMART ASSISTANT",
+      "caption": "Har baar personalized jawab payein.",
+      "narration": "Aapka coding style ho ya writing tone, AI ab aapko behtar samajhta hai aur har baar perfect jawab deta hai.",
+      "image": "",
+      "video": "/tmp/tmpp3yhwi7y/2026-12-22_03_chatgpt_memory_feature_s2.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "MANAGE PRIVACY",
+      "caption": "Settings mein memory manage karein.",
+      "narration": "Aap jab chahein settings mein ja kar is memory ko delete ya customize bhi kar sakte hain. Kya aapne ise on kiya? Video ko like, comment aur channel ko subscribe zaroor karein!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/channel_banner.jpg",
+      "video": "/tmp/tmpp3yhwi7y/2026-12-22_03_chatgpt_memory_feature_s3.mp4",
+      "rate": "+0%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/bg_music.mp3"
+}

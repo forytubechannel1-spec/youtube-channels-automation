@@ -1,0 +1,47 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "INTERVIEW KA DARR",
+      "caption": "Interview ki call se darr lagta hai?",
+      "narration": "Job ya freelance project ka pehla interview hamesha tension deta hai, lekin ab aap akelay practice nahi karenge.",
+      "image": "",
+      "video": "/tmp/tmpp3yhwi7y/2026-12-22_02_ai_interview_coach_s0.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "AI MOCK INTERVIEW",
+      "caption": "ChatGPT Voice se practice karein.",
+      "narration": "ChatGPT ke voice mode ya Google Interview Warmup ka istemal karein jo bilkul real interviewer ki tarah sawal poochte hain.",
+      "image": "",
+      "video": "/tmp/tmpp3yhwi7y/2026-12-22_02_ai_interview_coach_s1.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "REAL FEEDBACK",
+      "caption": "AI aapki mistakes durust karega.",
+      "narration": "AI na sirf aapke jawab check karta hai balkay aapko behtar alfaz istemal karne ka mashwara bhi deta hai.",
+      "image": "",
+      "video": "/tmp/tmpp3yhwi7y/2026-12-22_02_ai_interview_coach_s2.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "CONFIDENCE BOOSTER",
+      "caption": "Full confidence ke saath interview dein.",
+      "narration": "Is tarah practice karne se aapka darr khatam ho jayega aur confidence barh jayega. Kya aap tayyar hain? Video ko like, comment aur channel ko subscribe zaroor karein!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/channel_banner.jpg",
+      "video": "/tmp/tmpp3yhwi7y/2026-12-22_02_ai_interview_coach_s3.mp4",
+      "rate": "+0%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/bg_music.mp3"
+}

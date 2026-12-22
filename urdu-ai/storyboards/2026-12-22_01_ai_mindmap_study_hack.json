@@ -1,0 +1,47 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "YAAD KARNA MUSHKIL?",
+      "caption": "Pura chapter yaad nahi ho raha?",
+      "narration": "Kya aap bhi lambay chapters aur mushkil topics dekh kar pareshan ho jate hain? Ab ratta lagane ki zaroorat nahi padegi.",
+      "image": "",
+      "video": "/tmp/tmpp3yhwi7y/2026-12-22_01_ai_mindmap_study_hack_s0.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "AI VISUAL MAPS",
+      "caption": "AI aapke notes ka mindmap banayega.",
+      "narration": "Whimsical ya MyMap jaise AI tools use karein jo aapke PDF notes ko ek khoobsurat visual mindmap mein badal dete hain.",
+      "image": "",
+      "video": "/tmp/tmpp3yhwi7y/2026-12-22_01_ai_mindmap_study_hack_s1.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "FAST REVISION",
+      "caption": "Revision ab sirf 5 minute mein!",
+      "narration": "In maps ki madad se poora concept ek nazar mein samajh aa jata hai aur exam revision bohot asaan ho jati hai.",
+      "image": "",
+      "video": "/tmp/tmpp3yhwi7y/2026-12-22_01_ai_mindmap_study_hack_s2.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "TRY IT NOW",
+      "caption": "Aaj hi apna pehla mindmap banayein.",
+      "narration": "Kya aapne kabhi visual learning ka ye tareeqa istemal kiya hai? Video ko like, comment aur channel ko subscribe zaroor karein!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/channel_banner.jpg",
+      "video": "/tmp/tmpp3yhwi7y/2026-12-22_01_ai_mindmap_study_hack_s3.mp4",
+      "rate": "+0%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/bg_music.mp3"
+}

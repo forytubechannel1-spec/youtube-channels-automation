@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "THE VOLCANO DISAPPEARS",
+      "caption": "In 2018 half of a volcanic island simply vanished.",
+      "narration": "Anak Krakatoa was a growing volcanic island in Indonesia. In late 2018, a massive section of the volcano collapsed directly into the Sunda Strait during an eruption.",
+      "image": "",
+      "video": "/tmp/tmpdwr9e9qt/2026-12-22_03_anak_krakatoa_island_collapse_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "THE SILENT WAVE",
+      "caption": "The collapse triggered a tsunami without any warning earthquake.",
+      "narration": "Because there was no earthquake, there was no warning. The displaced water created a massive tsunami that raced toward the coast at terrifying speeds in the dark.",
+      "image": "",
+      "video": "/tmp/tmpdwr9e9qt/2026-12-22_03_anak_krakatoa_island_collapse_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "COASTAL DEVASTATION",
+      "caption": "The wave killed hundreds and injured over fourteen thousand people.",
+      "narration": "The wave struck coastal towns while people were sleeping. Over four hundred lives were lost and entire villages were wiped away by the sudden surge of water.",
+      "image": "",
+      "video": "/tmp/tmpdwr9e9qt/2026-12-22_03_anak_krakatoa_island_collapse_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "NATURES UNSTOPPABLE POWER",
+      "caption": "The island lost two thirds of its height instantly.",
+      "narration": "What was once a massive peak became a hollow crater overnight. This event proved that volcanoes can be just as deadly when they fall as when they erupt. Are you afraid of natural disasters? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpdwr9e9qt/2026-12-22_03_anak_krakatoa_island_collapse_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

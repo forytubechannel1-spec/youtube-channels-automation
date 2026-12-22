@@ -76,7 +76,8 @@
     "td4JZgOA_jQ",
     "M0zdOXVxb3s",
     "giYIZc4DoIg",
-    "xbdnJdgumes"
+    "xbdnJdgumes",
+    "PUKhEvuv5AI"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -88,7 +89,7 @@
     "2026-12-19": 2,
     "2026-12-20": 2,
     "2026-12-21": 2,
-    "2026-12-22": 1
+    "2026-12-22": 2
   },
   "channel_patterns": {
     "ScreenCrush": [
@@ -156,6 +157,11 @@
         "utc_hour": 22,
         "type": "long",
         "title": "What Does Avengers Doomsday's Ending Tell Us About Avengers "
+      },
+      {
+        "utc_hour": 19,
+        "type": "long",
+        "title": "Why Avengers: SECRET WARS will be Even BETTER than Doomsday"
       }
     ],
     "NewRockstars": [

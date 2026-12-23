@@ -82,7 +82,8 @@
     "7nvgbJi1cqE",
     "W4t8WDID5zs",
     "lawCYjT2zpA",
-    "sEtNGRIGYig"
+    "sEtNGRIGYig",
+    "fuf6Tu0rSs0"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -173,6 +174,11 @@
         "utc_hour": 20,
         "type": "long",
         "title": "We know when The Legend of Zelda movie takes place!"
+      },
+      {
+        "utc_hour": 20,
+        "type": "long",
+        "title": "Wait... Steve's Not Worthy Anymore?"
       }
     ],
     "NewRockstars": [

@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "THE RETURN",
+      "caption": "RDJ is back but not as Iron Man!",
+      "narration": "Robert Downey Jr. is back in the MCU as the ultimate threat! Forget Tony Stark because Doctor Doom is rewriting the entire multiverse.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpk35piv50/2026-12-23_1621_rdj_god_emperor_theory_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "GOD POWER",
+      "caption": "He steals the power of gods!",
+      "narration": "In the comics, Doom saves existence by stealing the power of the Beyonders. He becomes God Emperor Doom and creates Battleworld from the remains of dying realities.",
+      "image": "/tmp/tmpk35piv50/2026-12-23_1621_rdj_god_emperor_theory_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "STARK TWIST",
+      "caption": "A suit of armor around the world!",
+      "narration": "Is this version a Stark who finally succeeded in his mission? Imagine a world where Iron Man control went way too far!",
+      "image": "/tmp/tmpk35piv50/2026-12-23_1621_rdj_god_emperor_theory_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "FINAL SHOWDOWN",
+      "caption": "Can the Avengers stop a god?",
+      "narration": "This makes the stakes more personal than Thanos ever was! Do you think RDJ is playing a Stark variant from another Earth? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpk35piv50/2026-12-23_1621_rdj_god_emperor_theory_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

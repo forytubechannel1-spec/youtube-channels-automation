@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "TAB FATIGUE",
+      "caption": "Stop wasting time switching tabs for every hard word.",
+      "narration": "Stop wasting time switching tabs every single time you see a word or concept you do not know.",
+      "image": "",
+      "video": "/tmp/tmp56gd6dq1/2026-12-23_01_ai_context_explainer_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "SMART OVERLAY",
+      "caption": "This free AI lives inside your browser.",
+      "narration": "This free AI tool acts like a smart overlay that understands exactly what you are currently reading.",
+      "image": "",
+      "video": "/tmp/tmp56gd6dq1/2026-12-23_01_ai_context_explainer_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "GENIUS FRIEND",
+      "caption": "It is like a genius friend over your shoulder.",
+      "narration": "It is like having a genius friend looking over your shoulder to explain hard concepts instantly in plain English.",
+      "image": "",
+      "video": "/tmp/tmp56gd6dq1/2026-12-23_01_ai_context_explainer_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "HIGHLIGHT KNOWLEDGE",
+      "caption": "Get summaries without leaving your current page.",
+      "narration": "Just highlight the text to get a perfect summary without ever leaving your page! Would you use this to read faster? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmp56gd6dq1/2026-12-23_01_ai_context_explainer_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

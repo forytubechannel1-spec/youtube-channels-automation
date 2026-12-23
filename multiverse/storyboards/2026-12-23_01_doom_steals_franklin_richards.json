@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "THE TRUE TARGET",
+      "caption": "Doctor Doom is hunting the Fantastic Four for one specific child!",
+      "narration": "Doctor Doom is not targeting the Fantastic Four just for an old grudge! He knows Reed Richards holds the ultimate cosmic secret!",
+      "image": "",
+      "video": "/tmp/tmpxyau9ww2/2026-12-23_01_doom_steals_franklin_richards_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "FRANKLIN REALITY POWER",
+      "caption": "Franklin Richards can create entire pocket universes with his mind!",
+      "narration": "In Marvel Comics lore, Reed and Sue's son Franklin is an omega mutant who literally crafts pocket universes inside his toy box!",
+      "image": "/tmp/tmpxyau9ww2/2026-12-23_01_doom_steals_franklin_richards_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "BATTLEWORLD FUEL SOURCE",
+      "caption": "Doom needs Franklin's power to stitch the multiverse together!",
+      "narration": "When incursions shatter reality in Avengers Doomsday, magic alone cannot hold existence together. Doom needs raw cosmic creation power, and Franklin is the living spark!",
+      "image": "/tmp/tmpxyau9ww2/2026-12-23_01_doom_steals_franklin_richards_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "THE ULTIMATE STEAL",
+      "caption": "Will Franklin accept Doctor Doom as his new savior father?",
+      "narration": "Could Doom brainwash Franklin into viewing him as a benevolent god instead of Reed? Which hero will stand in Doom's way first? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpxyau9ww2/2026-12-23_01_doom_steals_franklin_richards_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

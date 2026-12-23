@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "GOD OF THUNDER",
+      "caption": "Doctor Doom does not just defeat Thor in Avengers Doomsday!",
+      "narration": "Doctor Doom does not just want to defeat Thor! He plans to turn every Thor variant into his private enforcers!",
+      "image": "",
+      "video": "/tmp/tmpxyau9ww2/2026-12-23_02_thor_corps_avengers_doomsday_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "THE THOR CORPS",
+      "caption": "Secret Wars introduced an entire police squad of alternate Thors!",
+      "narration": "In the famous Secret Wars comic lore, Doom establishes the Thor Corps as his elite army. From Jane Foster to Beta Ray Bill, they answer only to God Emperor Doom!",
+      "image": "/tmp/tmpxyau9ww2/2026-12-23_02_thor_corps_avengers_doomsday_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "DOOMSDAY COLLAPSE",
+      "caption": "Earth 616 Thor will face his own broken variants in battle!",
+      "narration": "When reality collapses into Battleworld, our Earth 616 Thor will not just fight regular villains! He will face whole squads of brainwashed Thors wielding mystical hammers!",
+      "image": "/tmp/tmpxyau9ww2/2026-12-23_02_thor_corps_avengers_doomsday_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "WORTHINESS TWIST",
+      "caption": "Can Thor break Doom's hold over the multiverse police force?",
+      "narration": "Can our Odinson convince his alternate variants that Doom is false divinity? Who is your favorite Thor variant in the multiverse? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpxyau9ww2/2026-12-23_02_thor_corps_avengers_doomsday_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "THE HALLUCINATION",
+      "caption": "AI can sound confident even when it is wrong.",
+      "narration": "Did you know that AI can sound perfectly confident even when it is telling a complete lie?",
+      "image": "",
+      "video": "/tmp/tmp56gd6dq1/2026-12-23_03_ai_lie_detector_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "THE DETECTOR",
+      "caption": "This tool is a lie detector for chatbots.",
+      "narration": "This new evaluation tool acts like a high tech lie detector for every response your chatbot gives.",
+      "image": "",
+      "video": "/tmp/tmp56gd6dq1/2026-12-23_03_ai_lie_detector_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "FACT CHECKER",
+      "caption": "A professional fact checker for your screen.",
+      "narration": "It is like having a professional fact checker reviewing every sentence before you have a chance to read it.",
+      "image": "",
+      "video": "/tmp/tmp56gd6dq1/2026-12-23_03_ai_lie_detector_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "TRUTH TEST",
+      "caption": "Compare answers against real data to stay safe.",
+      "narration": "It compares AI answers against real data to ensure you never fall for a hallucination again! Do you trust AI facts? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmp56gd6dq1/2026-12-23_03_ai_lie_detector_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

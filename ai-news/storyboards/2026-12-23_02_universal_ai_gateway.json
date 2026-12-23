@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "APP JUMPING",
+      "caption": "Stop jumping between five different AI websites.",
+      "narration": "Are you tired of jumping between five different AI websites just to get your work done?",
+      "image": "",
+      "video": "/tmp/tmp56gd6dq1/2026-12-23_02_universal_ai_gateway_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "THE GATEWAY",
+      "caption": "One bridge for every AI model you use.",
+      "narration": "This new open source gateway acts as a single central bridge for every AI model you use.",
+      "image": "",
+      "video": "/tmp/tmp56gd6dq1/2026-12-23_02_universal_ai_gateway_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "UNIVERSAL REMOTE",
+      "caption": "It works like a universal remote for AI.",
+      "narration": "Think of it like a universal remote that controls every single smart device in your house at once.",
+      "image": "",
+      "video": "/tmp/tmp56gd6dq1/2026-12-23_02_universal_ai_gateway_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "DATA SAFETY",
+      "caption": "Keep your private data safe while swapping models.",
+      "narration": "It keeps your private data safe while letting you swap between models with one click. Which AI model is your favorite? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmp56gd6dq1/2026-12-23_02_universal_ai_gateway_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

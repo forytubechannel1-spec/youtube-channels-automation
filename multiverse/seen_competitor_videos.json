@@ -83,7 +83,9 @@
     "W4t8WDID5zs",
     "lawCYjT2zpA",
     "sEtNGRIGYig",
-    "fuf6Tu0rSs0"
+    "fuf6Tu0rSs0",
+    "yh432D7CTc0",
+    "h9Wu-BdDNXU"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -179,6 +181,11 @@
         "utc_hour": 20,
         "type": "long",
         "title": "Wait... Steve's Not Worthy Anymore?"
+      },
+      {
+        "utc_hour": 21,
+        "type": "long",
+        "title": "What did you think of Percy Jackson: The Titan\u2019s Curse??"
       }
     ],
     "NewRockstars": [
@@ -251,6 +258,11 @@
         "utc_hour": 21,
         "type": "long",
         "title": "AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoC"
+      },
+      {
+        "utc_hour": 21,
+        "type": "long",
+        "title": "THE LEGEND OF ZELDA MOVIE TRAILER BREAKDOWN! | Easter Eggs &"
       }
     ],
     "heavyspoilers": [

@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "THE BOTTLED TRUTH",
+      "caption": "Brainiac is not just a collector, he is a librarian!",
+      "narration": "Brainiac is coming to the DCU, and he is not just a collector! He acts as a dark librarian who preserves dying worlds within his bottled cities!",
+      "image": "",
+      "video": "/tmp/tmpayh3836n/2026-12-24_03_brainiac_multiverse_cities_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "EARTH ZERO SECRETS",
+      "caption": "Kandor holds the secrets of the entire DC Multiverse!",
+      "narration": "In DC lore, the Bottled City of Kandor contains the last survivors of Krypton. But in the new DCU, these cities could hold the secrets of every destroyed universe!",
+      "image": "/tmp/tmpayh3836n/2026-12-24_03_brainiac_multiverse_cities_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "THE MULTIVERSE LINK",
+      "caption": "This is how James Gunn will explain different realities!",
+      "narration": "This is the perfect way for James Gunn to link Earth Zero to other realities! Brainiac might have saved pieces of the old DC movies without even knowing it!",
+      "image": "/tmp/tmpayh3836n/2026-12-24_03_brainiac_multiverse_cities_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "SUPERMAN'S CHALLENGE",
+      "caption": "Superman must choose between his past and his future!",
+      "narration": "Superman will have to decide if he should liberate these lost worlds or protect his new home! Will Brainiac be the best DCU villain? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpayh3836n/2026-12-24_03_brainiac_multiverse_cities_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

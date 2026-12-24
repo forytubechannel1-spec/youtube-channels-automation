@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "AI CODES ITSELF",
+      "caption": "What happens when an AI rebuilds its own brain?",
+      "narration": "What happens when an AI starts rewriting its own source code? Engineers just released a coding harness called Aura that actually dogfooded itself to build brand new features.",
+      "image": "",
+      "video": "/tmp/tmp5c3bwuje/2026-12-24_01_ai_upgrades_itself_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "REPLACING THE ENGINE",
+      "caption": "It is like a sports car rebuilding its engine while speeding.",
+      "narration": "Think of it like a sports car swapping out its own engine while speeding down the highway! Instead of waiting for a human programmer, the AI diagnoses bugs in its own system and writes the patch.",
+      "image": "",
+      "video": "/tmp/tmp5c3bwuje/2026-12-24_01_ai_upgrades_itself_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "CLOSED LOOP LEARNING",
+      "caption": "It tests each update in an isolated sandbox first.",
+      "narration": "The system runs every new upgrade inside a safe sandbox before accepting it. If the new code makes the model faster or smarter, it automatically adopts the upgrade permanently.",
+      "image": "",
+      "video": "/tmp/tmp5c3bwuje/2026-12-24_01_ai_upgrades_itself_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "FUTURE OF SOFTWARE",
+      "caption": "Software might soon never need human bug fixes again.",
+      "narration": "Would you trust self improving software running on your daily phone? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmp5c3bwuje/2026-12-24_01_ai_upgrades_itself_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

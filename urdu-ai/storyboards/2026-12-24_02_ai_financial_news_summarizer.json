@@ -1,0 +1,47 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "FINANCE HUA ASAAN",
+      "caption": "Mushkil financial reports ab asani se samjhein.",
+      "narration": "Stock market aur crypto ki lambi reports aur news parhna ab mushkil kaam nahi raha kyunke AI aapka dost ban gaya hai.",
+      "image": "",
+      "video": "/tmp/tmpthn65dpt/2026-12-24_02_ai_financial_news_summarizer_s0.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "AI NEWS ANALYZER",
+      "caption": "Sirf kaam ki baat bataye ga AI analyzer.",
+      "narration": "Naye AI tools ab poori news ko analyze karke aapko sirf kaam ki baat batatay hain takay aap sahi waqt par behtar faisla kar sakein.",
+      "image": "",
+      "video": "/tmp/tmpthn65dpt/2026-12-24_02_ai_financial_news_summarizer_s1.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "INVESTING MEIN ASANI",
+      "caption": "Paisa invest karne se pehle AI se mashwara lain.",
+      "narration": "Is se aap ko pata chal jaye ga ke market ka rukh kis taraf hai aur kab invest karna hai. Yeh tool aapka kafi waqt aur nuksan bacha sakta hai.",
+      "image": "",
+      "video": "/tmp/tmpthn65dpt/2026-12-24_02_ai_financial_news_summarizer_s2.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "AAJ HI SEEKHEIN",
+      "caption": "Kya aap rozana financial news parhte hain?",
+      "narration": "Kya aap financial news parh kar invest karte hain? Video ko like, comment aur channel ko subscribe zaroor karein!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/channel_banner.jpg",
+      "video": "/tmp/tmpthn65dpt/2026-12-24_02_ai_financial_news_summarizer_s3.mp4",
+      "rate": "+0%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/bg_music.mp3"
+}

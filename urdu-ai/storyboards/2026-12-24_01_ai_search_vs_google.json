@@ -1,0 +1,47 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "SEARCH KI DUNIYA BADAL GAYI",
+      "caption": "Google par hazaron links check karna band karain.",
+      "narration": "Kya aap abhi bhi Google par kisi sawal ka jawab dhoondne ke liye hazaron links check karte hain? Ab waqt badal gaya hai aur search karne ka tareeqa bhi.",
+      "image": "",
+      "video": "/tmp/tmpthn65dpt/2026-12-24_01_ai_search_vs_google_s0.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "PERPLEXITY AI KAMAAL HAI",
+      "caption": "Perplexity AI aapko direct aur sahi jawab deta hai.",
+      "narration": "Perplexity AI jaise tools aapko links ke bajaye direct jawab dete hain aur sath mein unka source bhi batate hain takay aap ko mehnat na karni paray.",
+      "image": "",
+      "video": "/tmp/tmpthn65dpt/2026-12-24_01_ai_search_vs_google_s1.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "STUDENTS KE LIYE BEST",
+      "caption": "Assignment aur research ke liye behtareen tool hai.",
+      "narration": "Chahe assignment ho ya koi mushkil topic, yeh AI aapko poori summary tayyar karke deta hai. Is se aapka ghanton ka kaam minton mein ho jayega.",
+      "image": "",
+      "video": "/tmp/tmpthn65dpt/2026-12-24_01_ai_search_vs_google_s2.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "TRY KARAIN AAJ HI",
+      "caption": "Kya aapne kabhi AI search try kiya hai?",
+      "narration": "Kya aapne abhi tak koi AI search engine istemal kiya hai? Video ko like, comment aur channel ko subscribe zaroor karein!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/channel_banner.jpg",
+      "video": "/tmp/tmpthn65dpt/2026-12-24_01_ai_search_vs_google_s3.mp4",
+      "rate": "+0%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/bg_music.mp3"
+}

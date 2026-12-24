@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "FRANKENSTEIN AI",
+      "caption": "What if you could merge two completely different AIs together?",
+      "narration": "What if you could take a math genius AI and merge it with a creative writing bot for zero dollars? Open source developers are doing exactly that right now using a technique called model merging.",
+      "image": "",
+      "video": "/tmp/tmp5c3bwuje/2026-12-24_03_fuse_two_ai_models_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "BLENDING THE WEIGHTS",
+      "caption": "It blends neural layers just like combining different coffee beans.",
+      "narration": "Think of it like blending two specialty coffee beans to create the ultimate brew! Instead of spending millions training a brand new model from scratch, developers literally average the mathematical weights of two different systems together.",
+      "image": "",
+      "video": "/tmp/tmp5c3bwuje/2026-12-24_03_fuse_two_ai_models_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "ZERO GPU COST",
+      "caption": "You do not need expensive supercomputers to build a supermodel.",
+      "narration": "Because you are just rearranging existing numbers, you can fuse top tier models on a basic laptop in a few minutes. The resulting hybrid often outperforms both original parents on public benchmarks.",
+      "image": "",
+      "video": "/tmp/tmp5c3bwuje/2026-12-24_03_fuse_two_ai_models_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "THE DIY REVOLUTION",
+      "caption": "Anyone can build custom AI supermodels in their bedroom now.",
+      "narration": "Which two AI skills would you fuse together first? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmp5c3bwuje/2026-12-24_03_fuse_two_ai_models_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

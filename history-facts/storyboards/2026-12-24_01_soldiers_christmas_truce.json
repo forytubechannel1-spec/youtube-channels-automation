@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "NO MANS LAND",
+      "caption": "British and German soldiers stopped fighting for a day.",
+      "narration": "In the middle of World War One, something impossible happened on the battlefield. British and German soldiers suddenly stopped shooting at each other.",
+      "image": "",
+      "video": "/tmp/tmp9hc_btri/2026-12-24_01_soldiers_christmas_truce_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "THE SILENT NIGHT",
+      "caption": "A simple carol turned into a temporary peace treaty.",
+      "narration": "It began with a German soldier singing a Christmas carol from his trench. Soon, enemies were walking into no man's land to shake hands.",
+      "image": "",
+      "video": "/tmp/tmp9hc_btri/2026-12-24_01_soldiers_christmas_truce_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "GIFTS AND GAMES",
+      "caption": "Enemies played soccer and shared food in the mud.",
+      "narration": "They swapped cigarettes, shared food, and even played a soccer match in the mud. For one day, the bloodiest war in history simply paused.",
+      "image": "",
+      "video": "/tmp/tmp9hc_btri/2026-12-24_01_soldiers_christmas_truce_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "A FORGOTTEN PEACE",
+      "caption": "Generals were furious and forced the men back to war.",
+      "narration": "Leaders were furious and ordered the men back to the fight the next day. Could we ever see a moment of peace like this today? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmp9hc_btri/2026-12-24_01_soldiers_christmas_truce_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

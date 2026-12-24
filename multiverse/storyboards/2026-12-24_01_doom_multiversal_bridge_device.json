@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "THE ULTIMATE TOOL",
+      "caption": "Doom is not just jumping universes, he is building the Bridge!",
+      "narration": "Doctor Doom is not just jumping between universes anymore. He is building the Bridge! This massive device allows the user to look into every single reality in the Multiverse simultaneously!",
+      "image": "",
+      "video": "/tmp/tmpayh3836n/2026-12-24_01_doom_multiversal_bridge_device_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "COMIC BOOK ROOTS",
+      "caption": "This tech originally belonged to Reed Richards in the comics!",
+      "narration": "In the original comics, this technology was actually created by Reed Richards. It was meant to help the Fantastic Four solve every problem in existence by watching other worlds!",
+      "image": "/tmp/tmpayh3836n/2026-12-24_01_doom_multiversal_bridge_device_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "DOOMSDAY IMPLICATIONS",
+      "caption": "Doom will use the Bridge to find Earth 616!",
+      "narration": "For Avengers Doomsday, Doom will likely use this tool to target Earth 616 specifically. He can watch our heroes lose a thousand times before he ever starts the fight!",
+      "image": "/tmp/tmpayh3836n/2026-12-24_01_doom_multiversal_bridge_device_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "THE FINAL STRIKE",
+      "caption": "Can the Avengers stop someone who knows their every move?",
+      "narration": "Can the Avengers stop a villain who has already seen their every move? This sets the stage for a total Multiverse takeover! Do you think the Bridge will appear in the movie? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpayh3836n/2026-12-24_01_doom_multiversal_bridge_device_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

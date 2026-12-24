@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "THE ULTIMATE POWER",
+      "caption": "The Phoenix is the only power Doom cannot control!",
+      "narration": "The Phoenix Force is not just an X Men legend! It is a primal force of life and destruction that exists across the entire Multiverse!",
+      "image": "",
+      "video": "/tmp/tmpayh3836n/2026-12-24_02_phoenix_force_vs_doom_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "COMIC LORE REVEAL",
+      "caption": "The Phoenix represents the spark of life for all realities!",
+      "narration": "In comic lore, the Phoenix represents the spark of life for all realities. It is the only thing that can truly push back against the decay of an Incursion!",
+      "image": "/tmp/tmpayh3836n/2026-12-24_02_phoenix_force_vs_doom_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "SECRET WARS TWIST",
+      "caption": "Doom needs to extinguish the Phoenix to rule Battleworld!",
+      "narration": "In Secret Wars, Doom will try to reshape reality in his own image. But he cannot control the Phoenix! This makes it the only weapon capable of breaking his hold over the Multiverse!",
+      "image": "/tmp/tmpayh3836n/2026-12-24_02_phoenix_force_vs_doom_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "THE MUTANT ARRIVAL",
+      "caption": "The X Men are the true saviors of the MCU!",
+      "narration": "This means the X Men are not just joining the MCU! They are coming to save it from the ultimate tyrant! Is Jean Grey the strongest hero? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpayh3836n/2026-12-24_02_phoenix_force_vs_doom_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

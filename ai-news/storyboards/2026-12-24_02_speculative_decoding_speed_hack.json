@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "SPEEDING UP AI",
+      "caption": "Large AI models are notoriously slow when generating long answers.",
+      "narration": "Have you ever waited forever for a massive AI model to spit out a long response? A clever trick called speculative decoding is quietly tripling generation speeds across the web.",
+      "image": "",
+      "video": "/tmp/tmp5c3bwuje/2026-12-24_02_speculative_decoding_speed_hack_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "THE STUDENT ASSISTANT",
+      "caption": "It pairs a tiny lightning fast model with a giant brain.",
+      "narration": "Imagine a fast student assistant drafting answers while a brilliant professor double checks the work! A tiny, lightweight model guesses the next five words in a fraction of a millisecond.",
+      "image": "",
+      "video": "/tmp/tmp5c3bwuje/2026-12-24_02_speculative_decoding_speed_hack_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "INSTANT VERIFICATION",
+      "caption": "The giant model approves correct guesses in one single pass.",
+      "narration": "Then the giant flagship model verifies all five words in one single calculation. If the guesses are right, it accepts them instantly, cutting wait times by more than half without losing any intelligence.",
+      "image": "",
+      "video": "/tmp/tmp5c3bwuje/2026-12-24_02_speculative_decoding_speed_hack_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "THE TURBO ERA",
+      "caption": "You get enterprise grade reasoning at lightning speed for free.",
+      "narration": "Have you noticed your favorite AI tools getting noticeably faster lately? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmp5c3bwuje/2026-12-24_02_speculative_decoding_speed_hack_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

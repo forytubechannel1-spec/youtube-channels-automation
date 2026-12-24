@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "UNBREAKABLE CODE",
+      "caption": "This six hundred year old book has never been decoded.",
+      "narration": "There is a six hundred year old book that has defeated every codebreaker in history. It is written in a language that does not exist anywhere else.",
+      "image": "",
+      "video": "/tmp/tmp9hc_btri/2026-12-24_03_voynich_manuscript_mystery_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "STRANGE DRAWINGS",
+      "caption": "It features plants and maps that do not exist.",
+      "narration": "The pages are filled with bizarre drawings of plants that are not found on Earth. It also features strange maps and naked figures bathing in green liquid.",
+      "image": "",
+      "video": "/tmp/tmp9hc_btri/2026-12-24_03_voynich_manuscript_mystery_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "ZERO ANSWERS",
+      "caption": "Even modern artificial intelligence cannot solve the riddle.",
+      "narration": "Even the worlds top artificial intelligence programs have failed to translate a single sentence. Some experts believe it might be a massive ancient prank.",
+      "image": "",
+      "video": "/tmp/tmp9hc_btri/2026-12-24_03_voynich_manuscript_mystery_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "ALIEN KNOWLEDGE",
+      "caption": "Is it a secret medical text or an alien message?",
+      "narration": "Others think it contains secrets of medicine or even messages from another world. Do you think this book is a hoax or a secret? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmp9hc_btri/2026-12-24_03_voynich_manuscript_mystery_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

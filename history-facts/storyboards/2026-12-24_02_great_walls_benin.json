@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "LOST GIANT",
+      "caption": "The Benin Walls were four times longer than China's.",
+      "narration": "Deep in the forests of Nigeria lies the largest earthwork ever built by humans. The Walls of Benin were four times longer than the Great Wall of China.",
+      "image": "",
+      "video": "/tmp/tmp9hc_btri/2026-12-24_02_great_walls_benin_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "ANCIENT PRECISION",
+      "caption": "It took hundreds of millions of hours to build.",
+      "narration": "This massive network of walls and moats protected a sophisticated kingdom for centuries. The engineering was so complex it required hundreds of millions of work hours.",
+      "image": "",
+      "video": "/tmp/tmp9hc_btri/2026-12-24_02_great_walls_benin_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "STOLEN TREASURES",
+      "caption": "The city was destroyed and its treasures were taken.",
+      "narration": "In eighteen ninety seven, British forces burned the city and looted its famous bronze artworks. Much of this incredible history was nearly wiped off the map.",
+      "image": "",
+      "video": "/tmp/tmp9hc_btri/2026-12-24_02_great_walls_benin_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "HIDDEN MARVEL",
+      "caption": "Modern buildings now hide these massive ancient ruins.",
+      "narration": "Today, most of the walls are buried under thick jungle growth and modern buildings. Do you think we will ever find more lost cities like this? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmp9hc_btri/2026-12-24_02_great_walls_benin_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

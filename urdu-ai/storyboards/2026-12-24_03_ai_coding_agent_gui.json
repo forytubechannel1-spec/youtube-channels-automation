@@ -1,0 +1,47 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "CODING KA NAYA ANDAZ",
+      "caption": "Coding nahi aati? Phir bhi app banayein AI se.",
+      "narration": "Agar aapko coding nahi aati to bilkul pareshan na hon kyunke ab AI agents aapke liye poori apps aur websites khud banayeinge.",
+      "image": "",
+      "video": "/tmp/tmpthn65dpt/2026-12-24_03_ai_coding_agent_gui_s0.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "AI AGENTS HAIN TAYYAR",
+      "caption": "Juggler jaise AI agents ab sab kuch kar sakte hain.",
+      "narration": "Juggler aur Neui jaise naye AI agents sirf aapki instruction sun kar code likhte hain aur live app chala kar dikhate hain.",
+      "image": "",
+      "video": "/tmp/tmpthn65dpt/2026-12-24_03_ai_coding_agent_gui_s1.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "VISUAL APP BUILDING",
+      "caption": "Bas bataein kya chahiye aur AI bana dega.",
+      "narration": "Aap bas AI ko batayein ke aapko kya feature chahiye aur AI agent khud uska design aur buttons bana kar tayyar kar dega.",
+      "image": "",
+      "video": "/tmp/tmpthn65dpt/2026-12-24_03_ai_coding_agent_gui_s2.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "TRY KARAIN ABHI",
+      "caption": "Aap konsi app banana chahte hain?",
+      "narration": "Agar aapko mauka mile to aap konsi app banayeinge? Video ko like, comment aur channel ko subscribe zaroor karein!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/channel_banner.jpg",
+      "video": "/tmp/tmpthn65dpt/2026-12-24_03_ai_coding_agent_gui_s3.mp4",
+      "rate": "+0%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/bg_music.mp3"
+}

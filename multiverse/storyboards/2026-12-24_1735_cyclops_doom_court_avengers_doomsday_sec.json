@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "DOOM COURT SECRETS",
+      "caption": "God Emperor Doom rules Battleworld with a terrifying mutant secret!",
+      "narration": "Everyone is buzzing about God Emperor Doom in Avengers Doomsday! Shocking rumors suggest Cyclops himself is standing inside Doom's imperial throne room!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmp7blmrqer/2026-12-24_1735_cyclops_doom_court_avengers_doomsday_sec_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "THE SECRET WARS",
+      "caption": "In comics, Battleworld is carved into separate feudal baronies!",
+      "narration": "In the legendary Secret Wars storyline, Doom carved the broken multiverse into fractured baronies. Mutants were trapped under harsh warlords while Doom watched from above!",
+      "image": "/tmp/tmp7blmrqer/2026-12-24_1735_cyclops_doom_court_avengers_doomsday_sec_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "THE PHOENIX WEAPON",
+      "caption": "Cyclops actually possessed the Phoenix Egg to assassinate Doom!",
+      "narration": "Scott Summers was never a loyal servant! In the comics, Cyclops smuggled the cosmic Phoenix Egg directly into the throne room to assassinate the Emperor!",
+      "image": "/tmp/tmp7blmrqer/2026-12-24_1735_cyclops_doom_court_avengers_doomsday_sec_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "REBELLION BEGINS",
+      "caption": "Will Scott Summers betray Doom on the big screen?",
+      "narration": "Could Cyclops secretly be plotting a mutant coup against Doom in the Marvel Cinematic Universe? Tell us your theories in the comments! Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmp7blmrqer/2026-12-24_1735_cyclops_doom_court_avengers_doomsday_sec_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "A CHRISTMAS TRAGEDY",
+      "caption": "A Beautiful Historic Cathedral Burned on Christmas",
+      "narration": "In 2009, a massive fire broke out inside St Mels Cathedral in Ireland. It happened in the early morning hours on Christmas Day while the town slept.",
+      "image": "",
+      "video": "/tmp/tmplus8y0q_/2026-12-25_02_st_mels_cathedral_fire_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "TOTAL DESTRUCTION",
+      "caption": "The flames were hotter than melting stone",
+      "narration": "The fire was so intense that it caused the roof to collapse entirely. Rare religious artifacts and historic stained glass windows were lost in the smoke and heat.",
+      "image": "",
+      "video": "/tmp/tmplus8y0q_/2026-12-25_02_st_mels_cathedral_fire_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "ANCIENT RUINS",
+      "caption": "Only the stone shell remained standing",
+      "narration": "Firefighters worked for hours, but the nineteenth century masterpiece was almost completely ruined. It was considered the flagship cathedral of the entire Irish midlands region.",
+      "image": "",
+      "video": "/tmp/tmplus8y0q_/2026-12-25_02_st_mels_cathedral_fire_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "THE REBIRTH",
+      "caption": "It took five years to rebuild",
+      "narration": "The community eventually raised millions of dollars to restore the building to its former glory. Do you believe some historic buildings should be left as ruins? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmplus8y0q_/2026-12-25_02_st_mels_cathedral_fire_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

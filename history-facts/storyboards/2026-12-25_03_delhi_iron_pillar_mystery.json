@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "THE RUSTLESS IRON",
+      "caption": "A 1600 Year Old Iron Pillar Never Rusts",
+      "narration": "In the city of Delhi stands a massive iron pillar that is over sixteen hundred years old. Despite the intense heat and rain, the metal remains perfectly smooth.",
+      "image": "",
+      "video": "/tmp/tmplus8y0q_/2026-12-25_03_delhi_iron_pillar_mystery_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "FORGOTTEN SCIENCE",
+      "caption": "Ancient engineers used a secret chemistry",
+      "narration": "Modern scientists discovered that the iron has a high phosphorus content. This created a protective layer that keeps the pillar from corroding like modern steel.",
+      "image": "",
+      "video": "/tmp/tmplus8y0q_/2026-12-25_03_delhi_iron_pillar_mystery_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "IMPOSSIBLE PURITY",
+      "caption": "It weighs over six tons of iron",
+      "narration": "The pillar was forged by hand during the Gupta Empire using advanced metallurgical skills. It is a mystery how they achieved such purity without modern industrial furnaces.",
+      "image": "",
+      "video": "/tmp/tmplus8y0q_/2026-12-25_03_delhi_iron_pillar_mystery_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "ANCIENT GENIUS",
+      "caption": "It is a masterpiece of engineering",
+      "narration": "This monument proves that ancient civilizations were much more advanced than we often think. What other ancient secrets are hidden in plain sight? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmplus8y0q_/2026-12-25_03_delhi_iron_pillar_mystery_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

@@ -1,0 +1,47 @@
+{
+  "channel_title": "Anjani Tareekh",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "-4%",
+  "pitch": "+0Hz",
+  "style": "mythic",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "MALKA KI WASIYAT",
+      "caption": "Malka Nur Jahan ki qabar ek khamosh dastan sunati hai.",
+      "narration": "\u0644\u0627\u06c1\u0648\u0631 \u0645\u06cc\u06ba \u0634\u0627\u06c1\u062f\u0631\u06c1 \u06a9\u06d2 \u0645\u0642\u0627\u0645 \u067e\u0631 \u0645\u0644\u06a9\u06c1 \u0646\u0648\u0631 \u062c\u06c1\u0627\u06ba \u06a9\u06cc \u0642\u0628\u0631 \u0627\u06cc\u06a9 \u062e\u0627\u0645\u0648\u0634 \u062f\u0627\u0633\u062a\u0627\u0646 \u0633\u0646\u0627\u062a\u06cc \u06c1\u06d2\u06d4",
+      "image": "",
+      "video": "/tmp/tmpni0gyyu4/2026-12-25_03_nur_jahan_tomb_mystery_s0.mp4",
+      "rate": "-4%"
+    },
+    {
+      "header": "SHAHEE SADGI",
+      "caption": "Unhon ne wasiyat ki thi ke unka maqbara bilkul sada ho.",
+      "narration": "\u0645\u063a\u0644 \u062f\u0648\u0631 \u06a9\u06cc \u0633\u0628 \u0633\u06d2 \u0637\u0627\u0642\u062a\u0648\u0631 \u0639\u0648\u0631\u062a \u0646\u06d2 \u0648\u0635\u06cc\u062a \u06a9\u06cc \u062a\u06be\u06cc \u06a9\u06c1 \u0627\u0646 \u06a9\u0627 \u0645\u0642\u0628\u0631\u06c1 \u0628\u0627\u0644\u06a9\u0644 \u0633\u0627\u062f\u06c1 \u06c1\u0648\u06d4",
+      "image": "",
+      "video": "/tmp/tmpni0gyyu4/2026-12-25_03_nur_jahan_tomb_mystery_s1.mp4",
+      "rate": "-4%"
+    },
+    {
+      "header": "BE-GUNBAD MAZAR",
+      "caption": "Wahan na koi gumbad hai aur na hi qeemti sajawat.",
+      "narration": "\u0648\u06c1\u0627\u06ba \u0646\u06c1 \u06a9\u0648\u0626\u06cc \u06af\u0646\u0628\u062f \u06c1\u06d2 \u0627\u0648\u0631 \u0646\u06c1 \u06c1\u06cc \u0642\u06cc\u0645\u062a\u06cc \u0633\u062c\u0627\u0648\u0679 \u062a\u0627\u06a9\u06c1 \u0628\u0627\u0631\u0634 \u06a9\u0627 \u067e\u0627\u0646\u06cc \u0628\u0631\u0627\u06c1 \u0631\u0627\u0633\u062a \u0642\u0628\u0631 \u067e\u0631 \u06af\u0631\u06d2\u06d4",
+      "image": "",
+      "video": "/tmp/tmpni0gyyu4/2026-12-25_03_nur_jahan_tomb_mystery_s2.mp4",
+      "rate": "-4%"
+    },
+    {
+      "header": "ASAL WAJAH",
+      "caption": "Kya ye sadgi unki darweshi thi ya koi pachtawa?",
+      "narration": "\u06a9\u06cc\u0627 \u06cc\u06c1 \u0633\u0627\u062f\u06af\u06cc \u0627\u0646 \u06a9\u06cc \u062f\u0631\u0648\u06cc\u0634\u06cc \u062a\u06be\u06cc \u06cc\u0627 \u06a9\u0648\u0626\u06cc \u0686\u06be\u067e\u0627 \u06c1\u0648\u0627 \u067e\u0686\u06be\u062a\u0627\u0648\u0627\u061f \u0622\u067e \u06a9\u0627 \u0627\u0633 \u0628\u0627\u0631\u06d2 \u0645\u06cc\u06ba \u06a9\u06cc\u0627 \u062e\u06cc\u0627\u0644 \u06c1\u06d2\u061f \u0648\u06cc\u0688\u06cc\u0648 \u06a9\u0648 \u0644\u0627\u0626\u06a9\u060c \u06a9\u0645\u0646\u0679 \u0627\u0648\u0631 \u0686\u06cc\u0646\u0644 \u06a9\u0648 \u0633\u0628\u0633\u06a9\u0631\u0627\u0626\u0628 \u0636\u0631\u0648\u0631 \u06a9\u0631\u06cc\u06ba!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-history/assets/channel_banner.jpg",
+      "video": "/tmp/tmpni0gyyu4/2026-12-25_03_nur_jahan_tomb_mystery_s3.mp4",
+      "rate": "-4%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-history/assets/bg_music.mp3"
+}

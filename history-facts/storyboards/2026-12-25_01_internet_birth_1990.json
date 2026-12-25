@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "THE INTERNET BIRTH",
+      "caption": "One Man Invented the Entire World Wide Web",
+      "narration": "On Christmas in 1990, a scientist named Tim Berners Lee launched the first web browser. He was working at a physics lab in Switzerland when he connected the world.",
+      "image": "",
+      "video": "/tmp/tmplus8y0q_/2026-12-25_01_internet_birth_1990_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "A SIMPLE BEGINNING",
+      "caption": "The first website was a basic text page",
+      "narration": "The very first website ever created was just a simple page of text. It was designed to help scientists share information more easily across different countries.",
+      "image": "",
+      "video": "/tmp/tmplus8y0q_/2026-12-25_01_internet_birth_1990_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "GLOBAL REVOLUTION",
+      "caption": "The invention was given away for free",
+      "narration": "Unlike many inventors, he decided to make the code public for everyone to use. This choice allowed the internet to grow into the massive network we use today.",
+      "image": "",
+      "video": "/tmp/tmplus8y0q_/2026-12-25_01_internet_birth_1990_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "DIGITAL FUTURE",
+      "caption": "The world changed in just thirty years",
+      "narration": "In just a few decades, his invention transformed how every human being lives and works. What would your life be like without the internet today? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmplus8y0q_/2026-12-25_01_internet_birth_1990_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

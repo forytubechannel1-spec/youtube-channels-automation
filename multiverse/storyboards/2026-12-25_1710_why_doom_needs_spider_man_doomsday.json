@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "DOOM TARGETS PETER",
+      "caption": "Doctor Doom needs Peter Parker for Battleworld!",
+      "narration": "Doctor Doom is hunting Peter Parker in Avengers Doomsday, and the reason is terrifying! In comic lore, Peter is the true anchor of the multiverse Web of Life!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpt5hk_7sh/2026-12-25_1710_why_doom_needs_spider_man_doomsday_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "THE STARK TRAP",
+      "caption": "Doom wears the face of Peter's fallen mentor!",
+      "narration": "Doom wearing the face of Tony Stark creates the ultimate psychological weapon against Peter Parker. Doom knows Earth 616 will fall if its most resilient hero breaks first!",
+      "image": "/tmp/tmpt5hk_7sh/2026-12-25_1710_why_doom_needs_spider_man_doomsday_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "TIMELINE ANOMALY",
+      "caption": "Peter Parker is an untraceable multiverse anomaly!",
+      "narration": "Since Doctor Strange wiped Peter from universal memory, Peter is an untraceable timeline anomaly. Doom needs multiversal anomalies to anchor his fragmented reality into Battleworld!",
+      "image": "/tmp/tmpt5hk_7sh/2026-12-25_1710_why_doom_needs_spider_man_doomsday_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "GOD EMPEROR BATTLE",
+      "caption": "Can Peter defeat God Emperor Doom?",
+      "narration": "Will Peter Parker break free and defeat God Emperor Doom? Tell us what you think in the comments! Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpt5hk_7sh/2026-12-25_1710_why_doom_needs_spider_man_doomsday_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

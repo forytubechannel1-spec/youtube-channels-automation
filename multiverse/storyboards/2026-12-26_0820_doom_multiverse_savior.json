@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "THE DOOMSDAY REVEAL",
+      "caption": "Doctor Doom is finally entering the MCU stage!",
+      "narration": "Forget everything you know about the multiverse because Doctor Doom is taking over! This is not just another villain reveal for the MCU.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmppjc2z65r/2026-12-26_0820_doom_multiverse_savior_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "SECRET WARS ORIGIN",
+      "caption": "The Secret Wars comic holds the key to everything!",
+      "narration": "In the original comics Doom becomes a god to save reality from total destruction. He uses the power of the Beyonders to create Battleworld from broken timelines.",
+      "image": "/tmp/tmppjc2z65r/2026-12-26_0820_doom_multiverse_savior_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "THE IRON CONNECTION",
+      "caption": "Could this variant be a dark reflection of Tony?",
+      "narration": "Fans are theorizing that this Doom is a variant who never became a hero. This shift changes the stakes for the entire Avengers team moving forward.",
+      "image": "/tmp/tmppjc2z65r/2026-12-26_0820_doom_multiverse_savior_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "MULTIVERSE COLLAPSE",
+      "caption": "Will Doom save the universe or just rule it?",
+      "narration": "Is Doctor Doom actually the secret hero we need to stop the incursions? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmppjc2z65r/2026-12-26_0820_doom_multiverse_savior_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

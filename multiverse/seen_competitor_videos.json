@@ -89,7 +89,8 @@
     "60uZCIptOSw",
     "LTPkuNsUjco",
     "YPn2eP3-on8",
-    "r-OsyqYkTxk"
+    "r-OsyqYkTxk",
+    "5ywMRKCffoI"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -104,7 +105,8 @@
     "2026-12-22": 2,
     "2026-12-23": 2,
     "2026-12-24": 1,
-    "2026-12-25": 1
+    "2026-12-25": 1,
+    "2026-12-26": 1
   },
   "channel_patterns": {
     "ScreenCrush": [
@@ -393,6 +395,11 @@
         "utc_hour": 15,
         "type": "long",
         "title": "Who is Nomad in Secret Wars? - Unworthy Captain America"
+      },
+      {
+        "utc_hour": 7,
+        "type": "long",
+        "title": "Harry Potter Episode 1 & 2 Breakdown"
       }
     ]
   }

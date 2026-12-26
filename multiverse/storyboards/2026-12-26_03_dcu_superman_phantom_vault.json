@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "THE CRYSTAL VAULT",
+      "caption": "James Gunn's Superman is hiding a piece of Krypton!",
+      "narration": "The new DCU Fortress of Solitude is more than just a home! It is a massive vault for the most dangerous artifacts in the galaxy. And one of them is already glowing!",
+      "image": "",
+      "video": "/tmp/tmpsax4ph0n/2026-12-26_03_dcu_superman_phantom_vault_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "PHANTOM ZONE GATE",
+      "caption": "The Fortress is a gateway to the terrifying Phantom Zone!",
+      "narration": "In the comics, Superman guards a projector that leads to a prison dimension! This version of Earth-0 might be keeping Kryptonian criminals locked away for a very specific reason.",
+      "image": "/tmp/tmpsax4ph0n/2026-12-26_03_dcu_superman_phantom_vault_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "PREPARING FOR WAR",
+      "caption": "Superman is preparing for a war that has not started yet!",
+      "narration": "This suggests Superman knows something we do not! He is building an arsenal to protect the DCU from a cosmic threat that could destroy everything. The stakes are already massive!",
+      "image": "/tmp/tmpsax4ph0n/2026-12-26_03_dcu_superman_phantom_vault_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "COSMIC LIBRARIAN",
+      "caption": "The DCU is building toward something massive and cosmic!",
+      "narration": "Superman is the guardian of the multiverse's darkest history! What else is he hiding in that ice? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpsax4ph0n/2026-12-26_03_dcu_superman_phantom_vault_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

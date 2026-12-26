@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "AUTO FIXING CODE",
+      "caption": "Software that fixes its own bugs.",
+      "narration": "We have all dealt with software bugs that take days of frustration to fix. But a new system called Aura is actually dogfooding itself to repair its own errors.",
+      "image": "",
+      "video": "/tmp/tmp47kr4u46/2026-12-26_03_aura_self_healing_ai_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "THE REPAIR ROBOT",
+      "caption": "It welds its own plates back together.",
+      "narration": "It is like a self healing robot that can weld its own metal plates back together during a fight. The AI identifies a logic flaw and writes a patch instantly.",
+      "image": "",
+      "video": "/tmp/tmp47kr4u46/2026-12-26_03_aura_self_healing_ai_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "CONSTANT EVOLUTION",
+      "caption": "Software that maintains itself forever.",
+      "narration": "This coding harness allows the model to test its own logic in a continuous loop until the problem is gone. We are entering an era where software maintains itself.",
+      "image": "",
+      "video": "/tmp/tmp47kr4u46/2026-12-26_03_aura_self_healing_ai_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "NO HUMAN NEEDED",
+      "caption": "Is this the end of manual debugging?",
+      "narration": "Are you ready for an AI that does not need a human to fix it? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmp47kr4u46/2026-12-26_03_aura_self_healing_ai_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

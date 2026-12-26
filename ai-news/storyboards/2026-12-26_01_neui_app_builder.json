@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "BUILD APPS INSTANTLY",
+      "caption": "Build entire web apps with zero code.",
+      "narration": "Have you ever wanted to build a web app but did not know where to start? Neui is a new tool that uses a built-in AI agent to create entire applications for you.",
+      "image": "",
+      "video": "/tmp/tmp47kr4u46/2026-12-26_01_neui_app_builder_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "THE PRIVATE ARCHITECT",
+      "caption": "It is like having a master builder.",
+      "narration": "It is like having a private architect who not only draws the plans but also builds the entire house while you watch. You just describe your vision and watch it appear.",
+      "image": "",
+      "video": "/tmp/tmp47kr4u46/2026-12-26_01_neui_app_builder_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "FAST AND EFFICIENT",
+      "caption": "Turn your ideas into reality fast.",
+      "narration": "This tool uses the Go programming language to keep everything incredibly fast. It is designed for creators who want to move from a simple idea to a working product in minutes.",
+      "image": "",
+      "video": "/tmp/tmp47kr4u46/2026-12-26_01_neui_app_builder_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "AI BUILT BUSINESS",
+      "caption": "Would you trust an AI builder?",
+      "narration": "Would you trust an AI to build your next big business idea? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmp47kr4u46/2026-12-26_01_neui_app_builder_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

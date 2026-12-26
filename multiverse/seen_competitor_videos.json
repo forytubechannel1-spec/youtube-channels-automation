@@ -91,7 +91,8 @@
     "YPn2eP3-on8",
     "r-OsyqYkTxk",
     "5ywMRKCffoI",
-    "--GD9U0DWwc"
+    "--GD9U0DWwc",
+    "R55JBrg8fK4"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -107,7 +108,7 @@
     "2026-12-23": 2,
     "2026-12-24": 1,
     "2026-12-25": 1,
-    "2026-12-26": 1
+    "2026-12-26": 2
   },
   "channel_patterns": {
     "ScreenCrush": [
@@ -287,6 +288,11 @@
         "utc_hour": 16,
         "type": "long",
         "title": "How Doctor Doom Got SPIDER-MAN in Avengers Doomsday Explaine"
+      },
+      {
+        "utc_hour": 16,
+        "type": "long",
+        "title": "We Need to Talk About LOKI in Avengers Doomsday"
       }
     ],
     "heavyspoilers": [

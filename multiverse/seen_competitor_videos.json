@@ -94,7 +94,8 @@
     "--GD9U0DWwc",
     "R55JBrg8fK4",
     "4fBNtHqBlJ4",
-    "WzaqVAn67Co"
+    "WzaqVAn67Co",
+    "4YPVtgiSeGI"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -373,6 +374,11 @@
         "utc_hour": 8,
         "type": "long",
         "title": "JAMES BOND Roger Moore Collection Ultimate Breakdown | Live "
+      },
+      {
+        "utc_hour": 16,
+        "type": "long",
+        "title": "HUNGER GAMES (2012) Breakdown | Ending Explained, Easter Egg"
       }
     ],
     "comicverseog": [

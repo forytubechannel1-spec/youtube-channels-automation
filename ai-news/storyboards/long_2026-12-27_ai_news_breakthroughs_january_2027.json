@@ -1,0 +1,112 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "thumbnail_title": "GOOGLE BANNED THIS",
+  "thumbnail_subtitle": "5 INSANE FREE AI TOOLS",
+  "thumbnail_bg": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+  "chapters": [
+    {
+      "chapter": "CHAPTER 1: THE APP BUILDER",
+      "headline": "Build Web Apps With Built In AI Agents",
+      "bullets": [
+        "Create full stack Go apps instantly",
+        "Integrated agent writes the code for you",
+        "Fast and lightweight open source framework"
+      ],
+      "narration": "Welcome back to Neural Brief. Today we are looking at some incredible breakthroughs that are flying under the radar. First up is Neui. This is a Go web app builder with a built-in AI agent. Imagine just describing what you want and watching the code write itself in real time. It uses a clean Go backend which makes it fast and reliable. What makes Neui special is how it integrates the agent directly into the development workflow. You are not just chatting with a bot. You are collaborating with a system that understands the full stack of your application. This is a huge win for developers who want to skip the boilerplate and get straight to the logic. I have talked about AI coding before, but Neui feels different because of its simplicity and speed. It is open source and ready for you to experiment with right now. Let us jump in and see what else is shaking up the AI world this week.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": ""
+    },
+    {
+      "chapter": "CHAPTER 2: FINANCIAL INTELLIGENCE",
+      "headline": "AI Powered Financial News Analyzer Is Here",
+      "bullets": [
+        "Sift through market data with ease",
+        "Sentiment analysis for smarter investing",
+        "Simple open source project for everyone"
+      ],
+      "narration": "Next we have an awesome project for the finance enthusiasts. This is a new AI powered financial news analyzer that helps you sift through the noise. We all know how overwhelming the markets can be with thousands of headlines every hour. This tool uses LLMs to perform sentiment analysis and extract the most relevant data points for your portfolio. It was built as a first project by a talented developer, showing just how accessible AI development has become. You can point it at news feeds and get a concise summary of what actually matters for your investments. No more manual searching or getting distracted by clickbait headlines. It is a great example of how a simple AI implementation can save you hours of work every single week. Whether you are a day trader or a long term investor, tools like this are becoming essential for staying ahead in the modern market.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmp1ajc0d0w/broll_1.mp4"
+    },
+    {
+      "chapter": "CHAPTER 3: THE RUST GATEWAY",
+      "headline": "Respan Is The Ultimate Open Source Gateway",
+      "bullets": [
+        "Built with Rust for maximum performance",
+        "Extensible plugin system for AI models",
+        "Scalable infrastructure for agentic workflows"
+      ],
+      "narration": "Moving on to something for the infrastructure nerds. Respan just launched and it is a game changer. This is an open source AI gateway built entirely in Rust. If you know anything about Rust, you know it is all about speed and safety. Respan acts as a central hub for all your AI models and agents. It uses a clever plugin system that allows you to swap out models and add new capabilities without rewriting your entire stack. This is huge for companies that are worried about vendor lock in with providers like OpenAI or Anthropic. By using a gateway like Respan, you gain full control over your AI traffic and costs. It is part of the Y Combinator Winter 2024 batch, so it has some serious momentum behind it. It represents a shift toward more professional and robust AI infrastructure that can handle the demands of real world applications at scale.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": ""
+    },
+    {
+      "chapter": "CHAPTER 4: THE GUI MASTER",
+      "headline": "Juggler Automates Your Entire Computer Interface",
+      "bullets": [
+        "Open source GUI coding agent",
+        "Created by the legend behind JUCE",
+        "Navigates complex software menus automatically"
+      ],
+      "narration": "Now let us talk about Juggler. This tool is absolutely fascinating. It is an open source GUI coding agent created by the person who gave us JUCE, which is a massive framework in the audio world. Juggler is designed to navigate and interact with graphical user interfaces just like a human would. Most AI agents struggle with visual elements, but Juggler is built to handle the complexity of modern software menus and buttons. It can actually look at a screen and figure out where to click to achieve a specific goal. This opens up a world of possibilities for automating tasks in legacy software that does not have an API. Imagine an AI that can manage your professional video editing or music production software for you. It is still in the early stages, but the pedigree of the creator makes this a project you definitely want to keep an eye on this month.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmp1ajc0d0w/broll_3.mp4"
+    },
+    {
+      "chapter": "CHAPTER 5: AGENT SECURITY",
+      "headline": "A Local Firewall For Coding Agents",
+      "bullets": [
+        "Stop AI from deleting your files",
+        "Monitor every action in real time",
+        "Essential safety for autonomous coding"
+      ],
+      "narration": "As we give more power to AI agents, we need to talk about security. Someone just released an open source local firewall specifically for AI coding agents. This is so important because agents like Devin or OpenDevin have the ability to run terminal commands and modify files. If they hallucinate or make a mistake, they could accidentally delete your entire project or compromise your system. This firewall sits between the AI and your operating system. It acts as a gatekeeper, asking for your permission before any sensitive command is executed. It gives you a detailed log of exactly what the agent is trying to do. This kind of safety layer is what will allow us to trust AI with more complex and high stakes tasks. It is a simple solution to a very scary problem, and it is a must install if you are playing with autonomous agents on your local machine.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": ""
+    },
+    {
+      "chapter": "CHAPTER 6: SELF CODING HARNESS",
+      "headline": "Aura Is The AI That Improved Itself",
+      "bullets": [
+        "LLM harness that dogfooded its code",
+        "Automated testing and iterative improvements",
+        "A glimpse into recursive AI development"
+      ],
+      "narration": "This next one is a bit meta. It is called Aura, and it is an LLM coding harness that actually dogfooded itself. For those who do not know, dogfooding means using your own product to improve it. The creators used Aura to write the code that makes Aura work. This is a major milestone in the quest for recursive AI improvement. Aura focuses on creating a tight loop between writing code, testing it, and fixing errors. By automating the testing and feedback cycle, it can produce much higher quality results than a standard chatbot. It shows that the future of coding is not just about generating snippets, but about building systems that can think through the entire development lifecycle. When the tools we use to build AI are themselves built by AI, the speed of innovation starts to move at an exponential pace. It is a wild look at where the industry is headed.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmp1ajc0d0w/broll_5.mp4"
+    },
+    {
+      "chapter": "CHAPTER 7: AGENT ANALYTICS",
+      "headline": "Voker Provides Analytics For AI Agents",
+      "bullets": [
+        "Track how your agents are performing",
+        "Debug complex multi agent workflows",
+        "Optimize latency and token usage"
+      ],
+      "narration": "As we move toward a world filled with AI agents, we need a way to measure them. That is where Voker comes in. Launched recently by the Y Combinator Summer 2024 batch, Voker provides analytics for AI agents. When you have multiple agents talking to each other and performing tasks, it can be very hard to see where things are going wrong. Voker gives you a dashboard to track performance, latency, and token usage across your entire agent fleet. It allows you to visualize the decision making process of your agents, which makes debugging so much easier. If an agent is taking too long to respond or getting stuck in a loop, you will see it immediately. This level of visibility is crucial for anyone trying to build a production grade AI application. It is the missing piece of the puzzle for developers who are moving past simple prototypes and into real products.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": ""
+    },
+    {
+      "chapter": "CHAPTER 8: THE BANNED ASSISTANT",
+      "headline": "The Android AI Agent Google Banned",
+      "bullets": [
+        "Operates your phone without a PC",
+        "Vision based navigation for any app",
+        "The future of mobile personal assistants"
+      ],
+      "narration": "Finally we have to talk about the Android AI agent that Google actually banned from the Play Store. This app was doing exactly what we all want Gemini to do. It could navigate your phone and interact with your apps without needing a PC or root access. It used vision to see what was on your screen and then performed actions just like a human would. Google claimed it violated policies, but many in the community feel it was just getting too close to their own future roadmap. The developer is still pushing forward, showing that the dream of a truly autonomous mobile assistant is alive. It is a wild reminder of the tension between big tech and independent innovators. This tool represents a massive leap in how we might use our devices in the very near future. If you want to keep up with these kinds of underground breakthroughs, stay tuned. Please like, comment your thoughts below, and subscribe for more deep dives!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmp1ajc0d0w/broll_7.mp4"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

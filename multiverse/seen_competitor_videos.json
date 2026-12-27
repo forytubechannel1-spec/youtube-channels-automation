@@ -93,7 +93,8 @@
     "5ywMRKCffoI",
     "--GD9U0DWwc",
     "R55JBrg8fK4",
-    "4fBNtHqBlJ4"
+    "4fBNtHqBlJ4",
+    "WzaqVAn67Co"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -110,7 +111,7 @@
     "2026-12-24": 1,
     "2026-12-25": 1,
     "2026-12-26": 2,
-    "2026-12-27": 1
+    "2026-12-27": 2
   },
   "channel_patterns": {
     "ScreenCrush": [
@@ -295,6 +296,11 @@
         "utc_hour": 16,
         "type": "long",
         "title": "We Need to Talk About LOKI in Avengers Doomsday"
+      },
+      {
+        "utc_hour": 16,
+        "type": "long",
+        "title": "Let\u2019s Talk About the STATE OF MARVEL After Doomsday | NR Pod"
       }
     ],
     "heavyspoilers": [

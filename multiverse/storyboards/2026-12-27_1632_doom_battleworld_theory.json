@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "THE DOOMSDAY COLLAPSE",
+      "caption": "Doomsday is the end of the Multiverse!",
+      "narration": "Marvel just confirmed the stakes for the next phase of the Multiverse Saga! Kevin Feige is teasing a world where everything we know about the MCU changes forever.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpk8gj_f0x/2026-12-27_1632_doom_battleworld_theory_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "BATTLEWORLD IS COMING",
+      "caption": "The timelines are finally crashing together!",
+      "narration": "In the comics, an Incursion destroys every single universe except for the scraps saved by Doctor Doom. If Doomsday ends with the collapse of reality, we are heading straight for Battleworld!",
+      "image": "/tmp/tmpk8gj_f0x/2026-12-27_1632_doom_battleworld_theory_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "GOD EMPEROR DOOM",
+      "caption": "Robert Downey Junior is rewriting history!",
+      "narration": "This means every hero from the legacy universes could finally exist in one single continuity. Doom will not just be a villain but the literal creator of a new reality!",
+      "image": "/tmp/tmpk8gj_f0x/2026-12-27_1632_doom_battleworld_theory_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "WHO SURVIVES DOOMSDAY",
+      "caption": "The Multiverse ends right here!",
+      "narration": "Which Marvel hero do you think will be the one to finally take down God Emperor Doom? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpk8gj_f0x/2026-12-27_1632_doom_battleworld_theory_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

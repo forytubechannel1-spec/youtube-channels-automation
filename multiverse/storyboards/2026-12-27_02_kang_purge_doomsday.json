@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "THE KANG PURGE",
+      "caption": "The Council of Kangs is Doom's first target!",
+      "narration": "The Council of Kangs thought they ruled the multiverse, but Doctor Doom is about to prove them wrong! Doom needs their time tech to secure his godhood.",
+      "image": "",
+      "video": "/tmp/tmpgm5d_k99/2026-12-27_02_kang_purge_doomsday_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "HISTORICAL RIVALRY",
+      "caption": "Doom and Kang share a ancient bloodline secret.",
+      "narration": "Comic lore suggests Doom might actually be an ancestor of Kang! By wiping them out, Doom is literally pruning his own messy legacy to become the One True King.",
+      "image": "/tmp/tmpgm5d_k99/2026-12-27_02_kang_purge_doomsday_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "DOOMSDAY PROTOCOL",
+      "caption": "Every timeline will feel Doom's ultimate wrath.",
+      "narration": "This purge is the catalyst for Avengers Doomsday, leaving the multiverse in chaos. With the Kangs gone, only Doom remains to claim the throne of Battleworld!",
+      "image": "/tmp/tmpgm5d_k99/2026-12-27_02_kang_purge_doomsday_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "THE LAST VILLAIN",
+      "caption": "Is Doom actually saving the world from Kang?",
+      "narration": "Does Doom killing the Kangs make him a hero or the ultimate monster? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpgm5d_k99/2026-12-27_02_kang_purge_doomsday_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

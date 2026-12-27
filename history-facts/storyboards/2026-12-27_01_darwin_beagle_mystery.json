@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "THE HISTORIC VOYAGE",
+      "caption": "In 1831 a small ship left for a five year trip.",
+      "narration": "On December 27, 1831, the HMS Beagle departed England with a young man named Charles Darwin on board. This voyage was supposed to map South America but it did something much bigger.",
+      "image": "",
+      "video": "/tmp/tmpeet6xd7n/2026-12-27_01_darwin_beagle_mystery_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "GIANT FOSSIL HUNTER",
+      "caption": "Darwin found giant bones of creatures long dead.",
+      "narration": "During the journey, Darwin discovered massive fossils of extinct ground sloths and unique tortoises that challenged everything he knew. These observations were the seeds of his theory of evolution.",
+      "image": "",
+      "video": "/tmp/tmpeet6xd7n/2026-12-27_01_darwin_beagle_mystery_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "A FLOATING LABORATORY",
+      "caption": "The boat became a floating lab for new ideas.",
+      "narration": "For five years, Darwin collected thousands of specimens while living in cramped quarters on the sea. His work would eventually bridge the gap between ancient history and modern biology.",
+      "image": "",
+      "video": "/tmp/tmpeet6xd7n/2026-12-27_01_darwin_beagle_mystery_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "SCIENCE CHANGED FOREVER",
+      "caption": "This single boat ride changed how we see ourselves.",
+      "narration": "Would you spend five years on a tiny boat to discover the secrets of life? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpeet6xd7n/2026-12-27_01_darwin_beagle_mystery_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

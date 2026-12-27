@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "STOP GUESSING NOW",
+      "caption": "Is your AI actually smart or just pretending?",
+      "narration": "Most people just trust whatever the AI says, but that is a massive mistake. You need a way to prove it works before you rely on it for anything important.",
+      "image": "",
+      "video": "/tmp/tmpcgbeywee/2026-12-27_01_ai_quality_tester_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "THE DIGITAL POLYGRAPH",
+      "caption": "Meet the free tool that stress tests your AI.",
+      "narration": "A new tool called Beval is like a digital polygraph for your software projects. It runs simple tests to see if your AI is hallucinating or actually following your orders.",
+      "image": "",
+      "video": "/tmp/tmpcgbeywee/2026-12-27_01_ai_quality_tester_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "NO CODING REQUIRED",
+      "caption": "You do not need to be a genius to use this.",
+      "narration": "It is like having a teacher grade your AI homework in real time. This ensures your tools are actually helpful instead of just sounding confident while being wrong.",
+      "image": "",
+      "video": "/tmp/tmpcgbeywee/2026-12-27_01_ai_quality_tester_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "START TESTING TODAY",
+      "caption": "Get better results by testing your prompts.",
+      "narration": "Why would you settle for random answers when you can guarantee quality? Do you trust your AI results right now? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmpcgbeywee/2026-12-27_01_ai_quality_tester_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

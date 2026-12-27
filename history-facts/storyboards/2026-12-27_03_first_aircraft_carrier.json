@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "NAVAL REVOLUTION",
+      "caption": "Japan launched a ship that changed the ocean forever.",
+      "narration": "In 1922, the Imperial Japanese Navy commissioned the Hosho. It was the first ship in history specifically designed and built to launch planes from its deck.",
+      "image": "",
+      "video": "/tmp/tmpeet6xd7n/2026-12-27_03_first_aircraft_carrier_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "A NEW ERA",
+      "caption": "Before this ship planes only flew from land.",
+      "narration": "Earlier carriers were just converted cargo ships or cruisers. The Hosho was a dedicated platform that proved air power could dominate the high seas.",
+      "image": "",
+      "video": "/tmp/tmpeet6xd7n/2026-12-27_03_first_aircraft_carrier_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "ENGINEERING FIRSTS",
+      "caption": "The design set the standard for every carrier today.",
+      "narration": "Its flight deck and island design became the blueprint for naval engineering for the next century. This single ship shifted the balance of power across the globe.",
+      "image": "",
+      "video": "/tmp/tmpeet6xd7n/2026-12-27_03_first_aircraft_carrier_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "WARFARE EVOLVED",
+      "caption": "A century later this design still rules the waves.",
+      "narration": "Did you know the first purpose built aircraft carrier is over one hundred years old? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpeet6xd7n/2026-12-27_03_first_aircraft_carrier_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

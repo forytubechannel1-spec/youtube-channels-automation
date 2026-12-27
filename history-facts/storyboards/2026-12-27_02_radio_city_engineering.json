@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "THE PALACE OPENS",
+      "caption": "In 1932 a massive underground miracle opened its doors.",
+      "narration": "Radio City Music Hall opened today in 1932 during the height of the Great Depression. It was built to be the largest and most advanced theater in the world.",
+      "image": "",
+      "video": "/tmp/tmpeet6xd7n/2026-12-27_02_radio_city_engineering_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "HYDRAULIC GIANT",
+      "caption": "Its stage uses massive elevators to move entire bands.",
+      "narration": "The theater features a complex hydraulic system so advanced that the military reportedly studied it for aircraft carriers. These elevators can lift massive orchestras and full sets in seconds.",
+      "image": "",
+      "video": "/tmp/tmpeet6xd7n/2026-12-27_02_radio_city_engineering_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "GOLDEN LUXURY",
+      "caption": "The ceiling is covered in actual gold leaf.",
+      "narration": "The designers used luxury materials to create a palace for the common person. The iconic sunburst ceiling and massive arches make it an engineering and artistic masterpiece.",
+      "image": "",
+      "video": "/tmp/tmpeet6xd7n/2026-12-27_02_radio_city_engineering_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "MODERN MARVEL",
+      "caption": "This theater remains a masterpiece of human engineering.",
+      "narration": "Do you think modern theaters can compete with this historic giant? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpeet6xd7n/2026-12-27_02_radio_city_engineering_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

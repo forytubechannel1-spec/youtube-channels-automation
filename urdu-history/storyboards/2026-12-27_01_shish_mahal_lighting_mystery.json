@@ -1,0 +1,47 @@
+{
+  "channel_title": "Anjani Tareekh",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "-4%",
+  "pitch": "+0Hz",
+  "style": "mythic",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "EK MOM BATTI",
+      "caption": "Kya ek mom batti pura qila roshan kar sakti hai?",
+      "narration": "\u06a9\u06cc\u0627 \u0622\u067e \u062c\u0627\u0646\u062a\u06d2 \u06c1\u06cc\u06ba \u06a9\u06c1 \u0634\u06cc\u0634 \u0645\u062d\u0644 \u0645\u06cc\u06ba \u0635\u0631\u0641 \u0627\u06cc\u06a9 \u0645\u0648\u0645 \u0628\u062a\u06cc \u062c\u0644\u0627\u0646\u06d2 \u0633\u06d2 \u067e\u0648\u0631\u0627 \u06a9\u0645\u0631\u06c1 \u0633\u062a\u0627\u0631\u0648\u06ba \u06a9\u06cc \u0637\u0631\u062d \u0686\u0645\u06a9\u0646\u06d2 \u0644\u06af\u062a\u0627 \u062a\u06be\u0627\u061f",
+      "image": "",
+      "video": "/tmp/tmpmqde5zmu/2026-12-27_01_shish_mahal_lighting_mystery_s0.mp4",
+      "rate": "-4%"
+    },
+    {
+      "header": "MUGHLYA FUNKARI",
+      "caption": "Deewaron par lagay lakhon chotay sheeshon ka kamal.",
+      "narration": "\u0645\u063a\u0644 \u062f\u0648\u0631 \u06a9\u06cc \u06cc\u06c1 \u0641\u0646\u06a9\u0627\u0631\u06cc \u0645\u062d\u0636 \u062e\u0648\u0628\u0635\u0648\u0631\u062a\u06cc \u0646\u06c1\u06cc\u06ba \u062a\u06be\u06cc\u06d4 \u062f\u06cc\u0648\u0627\u0631\u0648\u06ba \u067e\u0631 \u0644\u06af\u06d2 \u0644\u0627\u06a9\u06be\u0648\u06ba \u0628\u0627\u0631\u06cc\u06a9 \u0634\u06cc\u0634\u06d2 \u0627\u06cc\u06a9 \u062e\u0627\u0635 \u0632\u0627\u0648\u06cc\u06d2 \u067e\u0631 \u0646\u0635\u0628 \u06a9\u06cc\u06d2 \u06af\u0626\u06d2 \u062a\u06be\u06d2\u06d4",
+      "image": "",
+      "video": "/tmp/tmpmqde5zmu/2026-12-27_01_shish_mahal_lighting_mystery_s1.mp4",
+      "rate": "-4%"
+    },
+    {
+      "header": "SCIENTIFIC RAZ",
+      "caption": "Ye sheeshay roshni aur hararat ko munaqis kartay thay.",
+      "narration": "\u06cc\u06c1 \u0634\u06cc\u0634\u06d2 \u0631\u0648\u0634\u0646\u06cc \u06a9\u0648 \u0645\u0646\u0639\u06a9\u0633 \u06a9\u0631 \u06a9\u06d2 \u0646\u06c1 \u0635\u0631\u0641 \u06a9\u0645\u0631\u06c1 \u0631\u0648\u0634\u0646 \u06a9\u0631\u062a\u06d2 \u0628\u0644\u06a9\u06c1 \u0633\u0631\u062f\u06cc\u0648\u06ba \u0645\u06cc\u06ba \u062d\u0631\u0627\u0631\u062a \u0628\u06be\u06cc \u067e\u06cc\u062f\u0627 \u06a9\u0631\u062a\u06d2 \u062a\u06be\u06d2\u06d4 \u06cc\u06c1 \u0627\u0633 \u062f\u0648\u0631 \u06a9\u0627 \u0642\u062f\u0631\u062a\u06cc \u0644\u0627\u0626\u0679\u0646\u06af \u0633\u0633\u0679\u0645 \u062a\u06be\u0627\u06d4",
+      "image": "",
+      "video": "/tmp/tmpmqde5zmu/2026-12-27_01_shish_mahal_lighting_mystery_s2.mp4",
+      "rate": "-4%"
+    },
+    {
+      "header": "ANJANI TAREEKH",
+      "caption": "Kya aaj ka engineer aisa shahkar bana sakta hai?",
+      "narration": "\u06a9\u06cc\u0627 \u0622\u062c \u06a9\u06d2 \u062c\u062f\u06cc\u062f \u062f\u0648\u0631 \u0645\u06cc\u06ba \u06c1\u0645 \u0627\u06cc\u0633\u06cc \u0633\u0627\u062f\u06c1 \u0645\u06af\u0631 \u062d\u06cc\u0631\u062a \u0627\u0646\u06af\u06cc\u0632 \u0679\u06cc\u06a9\u0646\u0627\u0644\u0648\u062c\u06cc \u06a9\u0627 \u062a\u0635\u0648\u0631 \u06a9\u0631 \u0633\u06a9\u062a\u06d2 \u06c1\u06cc\u06ba\u061f \u0648\u06cc\u0688\u06cc\u0648 \u06a9\u0648 \u0644\u0627\u0626\u06a9\u060c \u06a9\u0645\u0646\u0679 \u0627\u0648\u0631 \u0686\u06cc\u0646\u0644 \u06a9\u0648 \u0633\u0628\u0633\u06a9\u0631\u0627\u0626\u0628 \u0636\u0631\u0648\u0631 \u06a9\u0631\u06cc\u06ba!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-history/assets/channel_banner.jpg",
+      "video": "/tmp/tmpmqde5zmu/2026-12-27_01_shish_mahal_lighting_mystery_s3.mp4",
+      "rate": "-4%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-history/assets/bg_music.mp3"
+}

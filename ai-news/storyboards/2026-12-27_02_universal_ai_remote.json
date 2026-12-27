@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "ONE PLUG FOR ALL",
+      "caption": "Stop switching between ten different AI websites.",
+      "narration": "Swapping between different AI models is a total headache and wastes your time. What if you could control every single one from one single place?",
+      "image": "",
+      "video": "/tmp/tmpcgbeywee/2026-12-27_02_universal_ai_remote_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "THE AI GATEWAY",
+      "caption": "Respan is the open source bridge for your tools.",
+      "narration": "This new tool called Respan acts like a universal remote for your brain. It lets you plug in any AI model and switch them out like Lego bricks whenever you want.",
+      "image": "",
+      "video": "/tmp/tmpcgbeywee/2026-12-27_02_universal_ai_remote_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "FAST AND FREE",
+      "caption": "It is built for extreme speed and security.",
+      "narration": "Because it is open source and built with high performance code, it is incredibly fast. You get professional level power without the massive price tag or the annoying complexity.",
+      "image": "",
+      "video": "/tmp/tmpcgbeywee/2026-12-27_02_universal_ai_remote_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "UNLOCK YOUR POWER",
+      "caption": "Build faster by using the best model for the job.",
+      "narration": "Which AI model do you think is actually the smartest right now? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmpcgbeywee/2026-12-27_02_universal_ai_remote_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

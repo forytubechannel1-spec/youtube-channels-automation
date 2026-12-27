@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "STOP SEARCHING WORDS",
+      "caption": "Forget opening a new tab every time you get stuck.",
+      "narration": "Reading complex articles or technical docs can feel like trying to solve a puzzle in another language. Stop wasting time Googling every weird word you see on the screen.",
+      "image": "",
+      "video": "/tmp/tmpcgbeywee/2026-12-27_03_ai_reading_assistant_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "THE INSTANT TUTOR",
+      "caption": "This AI tool explains context right on the page.",
+      "narration": "There is a new contextual explainer that acts like a Harvard professor reading over your shoulder. It gives you the deep meaning behind any phrase without you ever leaving the page.",
+      "image": "",
+      "video": "/tmp/tmpcgbeywee/2026-12-27_03_ai_reading_assistant_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "BETTER THAN DICTIONARIES",
+      "caption": "Static dictionaries are dead in the age of AI.",
+      "narration": "Traditional dictionary extensions only give you one boring definition. This AI understands the whole sentence and gives you the exact meaning for your specific situation.",
+      "image": "",
+      "video": "/tmp/tmpcgbeywee/2026-12-27_03_ai_reading_assistant_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "READ FASTER NOW",
+      "caption": "Level up your learning speed today.",
+      "narration": "How much time would you save if you never had to look up a word again? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmpcgbeywee/2026-12-27_03_ai_reading_assistant_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

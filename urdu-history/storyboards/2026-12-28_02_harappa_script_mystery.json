@@ -1,0 +1,47 @@
+{
+  "channel_title": "Anjani Tareekh",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "-4%",
+  "pitch": "+0Hz",
+  "style": "mythic",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "5000 SAAL PURANA RAAZ",
+      "caption": "Harappa ki khodayi mein hazaron anokhi mohrain mili hain.",
+      "narration": "Harappa ki khodayi mein hazaron mohrain mili hain. In par ajeeb o ghareeb janwar aur makhsoos nishanat bane hue hain jo sab ko hairan kar dete hain.",
+      "image": "",
+      "video": "/tmp/tmp93r_9qwx/2026-12-28_02_harappa_script_mystery_s0.mp4",
+      "rate": "-4%"
+    },
+    {
+      "header": "UNREADABLE SCRIPT",
+      "caption": "Dunya bhar ke mahireen is zaban ko samajh nahi sake.",
+      "narration": "Dunya bhar ke mahireen ne koshish ki magar koi bhi aaj tak is zaban ko samajh nahi saka. Yeh tehreer dunya ka sab se bara ansuljha raaz hai.",
+      "image": "",
+      "video": "/tmp/tmp93r_9qwx/2026-12-28_02_harappa_script_mystery_s1.mp4",
+      "rate": "-4%"
+    },
+    {
+      "header": "MISSING LINK",
+      "caption": "Kya yeh tijarati hisab tha ya koi muqaddas sabaq?",
+      "narration": "Kya yeh kisi tijarati hisab kitab ka hissa tha ya koi muqaddas sabaq? Baghair kisi bari wajah ke yeh azeem shehar achanak mitti mein mil gaya.",
+      "image": "",
+      "video": "/tmp/tmp93r_9qwx/2026-12-28_02_harappa_script_mystery_s2.mp4",
+      "rate": "-4%"
+    },
+    {
+      "header": "THE SEARCH CONTINUES",
+      "caption": "Kya hum kabhi in logon ka sach jaan payenge?",
+      "narration": "Aaj bhi mahireen in nishanat ko decode karne ki koshish kar rahe hain. Kya hum kabhi in logon ka sach jaan payenge? Video ko like, comment aur channel ko subscribe zaroor karein!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-history/assets/channel_banner.jpg",
+      "video": "/tmp/tmp93r_9qwx/2026-12-28_02_harappa_script_mystery_s3.mp4",
+      "rate": "-4%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-history/assets/bg_music.mp3"
+}

@@ -1,0 +1,47 @@
+{
+  "channel_title": "Anjani Tareekh",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "-4%",
+  "pitch": "+0Hz",
+  "style": "mythic",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "PUR-ASRAR QILA",
+      "caption": "Salt Range ki pahariyon par aik ajeeb qila khara hai.",
+      "narration": "Salt Range ki pahariyon par aik ajeeb qila khara hai. Is ka naam Malot Fort hai. Yeh jagah aaj bhi pur-asrar khamoshi mein doobi hui hai.",
+      "image": "",
+      "video": "/tmp/tmp93r_9qwx/2026-12-28_01_malot_fort_greek_mystery_s0.mp4",
+      "rate": "-4%"
+    },
+    {
+      "header": "GREEK ARCHITECTURE",
+      "caption": "Is ke sutoon purani Greek tarz ke bane hue hain.",
+      "narration": "Is qillay ke sutoon bilkul purani Greek tarz ke bane hue hain. Lekin Greece se hazaron meel door Punjab ke darmayan mein yeh design kahan se aye?",
+      "image": "",
+      "video": "/tmp/tmp93r_9qwx/2026-12-28_01_malot_fort_greek_mystery_s1.mp4",
+      "rate": "-4%"
+    },
+    {
+      "header": "KASHMIRI CONNECTION",
+      "caption": "Yeh Kashmiri aur Greek fann e tameer ka anokha milap hai.",
+      "narration": "Tareekh dan kehte hain ke yeh Kashmiri aur Greek fann e tameer ka anokha milap hai. Kya yeh kisi purani dushmani ya dosti ka nateeja tha?",
+      "image": "",
+      "video": "/tmp/tmp93r_9qwx/2026-12-28_01_malot_fort_greek_mystery_s2.mp4",
+      "rate": "-4%"
+    },
+    {
+      "header": "UNTOLD SECRET",
+      "caption": "Aap ke khayal mein yeh qila kis ne tameer kiya hoga?",
+      "narration": "Aaj bhi yeh khandar kayi raaz apne seenay mein chupaye hue hain. Aap ke khayal mein yeh qila kis ne tameer kiya hoga? Video ko like, comment aur channel ko subscribe zaroor karein!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-history/assets/channel_banner.jpg",
+      "video": "/tmp/tmp93r_9qwx/2026-12-28_01_malot_fort_greek_mystery_s3.mp4",
+      "rate": "-4%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-history/assets/bg_music.mp3"
+}

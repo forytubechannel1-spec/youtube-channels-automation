@@ -95,7 +95,8 @@
     "R55JBrg8fK4",
     "4fBNtHqBlJ4",
     "WzaqVAn67Co",
-    "4YPVtgiSeGI"
+    "4YPVtgiSeGI",
+    "E9kR0xqziWo"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -112,7 +113,8 @@
     "2026-12-24": 1,
     "2026-12-25": 1,
     "2026-12-26": 2,
-    "2026-12-27": 2
+    "2026-12-27": 2,
+    "2026-12-28": 1
   },
   "channel_patterns": {
     "ScreenCrush": [
@@ -431,6 +433,11 @@
         "utc_hour": 14,
         "type": "long",
         "title": "Iron Man 4 Confirmed? Secret Wars Cast Is MASSIVE - Roastver"
+      },
+      {
+        "utc_hour": 13,
+        "type": "long",
+        "title": "Doomsday Spider-man Scene Breakdown!"
       }
     ]
   }

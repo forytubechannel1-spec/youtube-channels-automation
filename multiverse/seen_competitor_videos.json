@@ -96,7 +96,8 @@
     "4fBNtHqBlJ4",
     "WzaqVAn67Co",
     "4YPVtgiSeGI",
-    "E9kR0xqziWo"
+    "E9kR0xqziWo",
+    "dHmXzeloEzk"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -114,7 +115,7 @@
     "2026-12-25": 1,
     "2026-12-26": 2,
     "2026-12-27": 2,
-    "2026-12-28": 1
+    "2026-12-28": 2
   },
   "channel_patterns": {
     "ScreenCrush": [
@@ -207,6 +208,11 @@
         "utc_hour": 14,
         "type": "long",
         "title": "For 50% off your first order, go to cookunity.yt.link/Y410Z8"
+      },
+      {
+        "utc_hour": 16,
+        "type": "long",
+        "title": "Every Deleted Scene From Avengers: Doomsday"
       }
     ],
     "NewRockstars": [

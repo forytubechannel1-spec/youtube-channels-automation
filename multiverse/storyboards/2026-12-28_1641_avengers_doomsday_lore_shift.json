@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "DOOM TAKES CONTROL",
+      "caption": "The Kang Dynasty is officially dead!",
+      "narration": "Marvel just wiped the slate clean to make room for Victor Von Doom! These deleted scenes suggest the Council of Kangs was systematically eliminated off screen.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmp84ep506y/2026-12-28_1641_avengers_doomsday_lore_shift_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "BATTLEWORLD IS COMING",
+      "caption": "Every cut scene hints at a new reality.",
+      "narration": "We are losing the multiverse saga and moving straight into Battleworld. Doom is not just a villain because he is the savior of a dying reality.",
+      "image": "/tmp/tmp84ep506y/2026-12-28_1641_avengers_doomsday_lore_shift_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "IRON MAN PARALLELS",
+      "caption": "RDJ is playing a dark mirror of Tony.",
+      "narration": "Rumors suggest the cut footage linked Doom directly to the Stark legacy through a multiversal twist. This changes everything we know about the Prime Universe.",
+      "image": "/tmp/tmp84ep506y/2026-12-28_1641_avengers_doomsday_lore_shift_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "THE FINAL VERDICT",
+      "caption": "Will Doomsday be better than Endgame?",
+      "narration": "Marvel is taking a massive risk by pivoting the entire story to one man! Is Doctor Doom a better villain for the Multiverse Saga than Kang was? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmp84ep506y/2026-12-28_1641_avengers_doomsday_lore_shift_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

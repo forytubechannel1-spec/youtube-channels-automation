@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "THE FROZEN VAULT",
+      "caption": "The Fortress is not just a home!",
+      "narration": "The new DCU Fortress of Solitude is not just a home for Clark Kent! It is a high security vault for something much bigger!",
+      "image": "",
+      "video": "/tmp/tmpau0x4j9a/2026-12-29_03_dcu_superman_vault_mystery_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "STAR KEY POWER",
+      "caption": "The key weighs half a million tons!",
+      "narration": "James Gunn is pulling from comics where the key is made of dense dwarf star matter! Only a god like being can even open the door!",
+      "image": "/tmp/tmpau0x4j9a/2026-12-29_03_dcu_superman_vault_mystery_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "MULTIVERSE REFUGE",
+      "caption": "A lifeboat for a dying multiverse!",
+      "narration": "This vault is actually a lifeboat for survivors of a dying DC multiverse! Superman is preserving entire worlds before they are erased!",
+      "image": "/tmp/tmpau0x4j9a/2026-12-29_03_dcu_superman_vault_mystery_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "DCU SECRET WARS",
+      "caption": "The DCU is preparing for war!",
+      "narration": "This means the DCU is preparing for its own version of a massive cosmic war! What secret do you think is hidden deep in the vault? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpau0x4j9a/2026-12-29_03_dcu_superman_vault_mystery_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

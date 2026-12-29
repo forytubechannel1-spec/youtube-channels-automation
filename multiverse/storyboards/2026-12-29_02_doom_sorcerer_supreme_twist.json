@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "THE ANCIENT BOOKS",
+      "caption": "Doom is more than just science!",
+      "narration": "Doom is not just a scientist! He is actually the Sorcerer Supreme of his own twisted reality!",
+      "image": "",
+      "video": "/tmp/tmpau0x4j9a/2026-12-29_02_doom_sorcerer_supreme_twist_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "DARK MAGIC LORE",
+      "caption": "He knows spells Strange fears!",
+      "narration": "In the comics, Doom learned dark spells that even Doctor Strange feared to use! He masters the mystic arts to control destiny itself!",
+      "image": "/tmp/tmpau0x4j9a/2026-12-29_02_doom_sorcerer_supreme_twist_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "BEYOND TECHNOLOGY",
+      "caption": "Magic is the only way!",
+      "narration": "Avengers Doomsday will show that magic is the only way to stop a total multiverse collapse! Technology alone will fail the heroes!",
+      "image": "/tmp/tmpau0x4j9a/2026-12-29_02_doom_sorcerer_supreme_twist_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "THE ULTIMATE SPELL",
+      "caption": "Doom binds the Earth together!",
+      "narration": "Doom will use a soul binding spell to hold a fragmented Earth together! Can the Avengers fight magic and science at the same time? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpau0x4j9a/2026-12-29_02_doom_sorcerer_supreme_twist_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

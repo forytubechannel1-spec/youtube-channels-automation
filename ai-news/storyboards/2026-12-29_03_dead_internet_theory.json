@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "THE GHOST INTERNET",
+      "caption": "The internet feels less human today.",
+      "narration": "Have you noticed that the internet feels a lot less human lately?",
+      "image": "",
+      "video": "/tmp/tmpr9pj13hi/2026-12-29_03_dead_internet_theory_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "ARTIFICIAL ECHOES",
+      "caption": "Bots are now talking to bots.",
+      "narration": "The Dead Internet Theory suggests that most web traffic is now just AI bots talking to other AI bots.",
+      "image": "",
+      "video": "/tmp/tmpr9pj13hi/2026-12-29_03_dead_internet_theory_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "DIGITAL HOLOGRAMS",
+      "caption": "Like a party filled with holograms.",
+      "narration": "It is like walking into a crowded party only to realize everyone there is actually a hologram.",
+      "image": "",
+      "video": "/tmp/tmpr9pj13hi/2026-12-29_03_dead_internet_theory_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "THE REAL TRUTH",
+      "caption": "Everything on the web might be fake.",
+      "narration": "We are reaching a point where seeing is no longer believing because everything can be faked. This shift is changing how we trust information and interact with the world. Do you think you can still spot the difference between a human and a bot? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmpr9pj13hi/2026-12-29_03_dead_internet_theory_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

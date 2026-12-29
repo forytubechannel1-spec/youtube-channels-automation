@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "BLACK FLOATING FORTRESS",
+      "caption": "In 1860 a single ship made every wooden fleet instantly obsolete.",
+      "narration": "In 1860, Britain launched HMS Warrior, the largest and fastest warship on earth. Wrapped in four inches of solid iron armor, she terrorized every rival power overnight.",
+      "image": "",
+      "video": "/tmp/tmpga4_efbn/2026-12-29_03_hms_warrior_ironclad_revolution_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "IMPENETRABLE BLACK HULL",
+      "caption": "Enemy cannonballs shattered into dust against her revolutionary metal hull.",
+      "narration": "Standard wooden warships possessed nothing that could pierce her thick armored skin. A single Warrior could have annihilated an entire enemy battle fleet alone.",
+      "image": "",
+      "video": "/tmp/tmpga4_efbn/2026-12-29_03_hms_warrior_ironclad_revolution_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "TOO DEADLY TO FIGHT",
+      "caption": "She was so terrifying that no nation ever dared to fight her.",
+      "narration": "Paradoxically, she never fired a single shot in anger. Her terrifying firepower was so overwhelming that rival nations simply refused to challenge her at sea.",
+      "image": "",
+      "video": "/tmp/tmpga4_efbn/2026-12-29_03_hms_warrior_ironclad_revolution_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "AGE OF IRON",
+      "caption": "She marked the permanent death of wooden naval warfare forever.",
+      "narration": "Was this unbeatable warship history's ultimate weapon of deterrence? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpga4_efbn/2026-12-29_03_hms_warrior_ironclad_revolution_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "SKY OF PURE FLAME",
+      "caption": "Over one hundred thousand firebombs rained on London in a single night.",
+      "narration": "On December 29, 1940, over one hundred thousand firebombs fell across London in just three hours. The inferno quickly surpassed the legendary Great Fire of 1666.",
+      "image": "",
+      "video": "/tmp/tmpga4_efbn/2026-12-29_02_second_great_fire_of_london_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "FIRESTORM CONSUMES STREETS",
+      "caption": "Melting tarmac and collapsing stone wiped historic city blocks off the map.",
+      "narration": "Temperatures soared past one thousand degrees, melting asphalt roads and toppling centuries of historic architecture. Entire city blocks turned to ash.",
+      "image": "",
+      "video": "/tmp/tmpga4_efbn/2026-12-29_02_second_great_fire_of_london_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "THE MIRACLE DOME",
+      "caption": "St Paul Cathedral somehow stood completely undamaged inside the blazing circle.",
+      "narration": "Yet right in the center of the blazing hellscape, St Paul Cathedral stood completely untouched. Volunteer firewatchers risked their lives kicking bombs directly off the wooden dome.",
+      "image": "",
+      "video": "/tmp/tmpga4_efbn/2026-12-29_02_second_great_fire_of_london_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "SURVIVING THE ASHES",
+      "caption": "The iconic photograph became an enduring global symbol of wartime survival.",
+      "narration": "Did luck or sheer human bravery keep the monument standing through the flames? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpga4_efbn/2026-12-29_02_second_great_fire_of_london_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

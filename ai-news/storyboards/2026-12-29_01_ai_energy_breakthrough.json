@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "THE ENERGY DRAIN",
+      "caption": "AI uses more power than whole countries.",
+      "narration": "Artificial Intelligence is currently eating more electricity than entire countries.",
+      "image": "",
+      "video": "/tmp/tmpr9pj13hi/2026-12-29_01_ai_energy_breakthrough_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "GREEN BRAIN TECH",
+      "caption": "New tech slashes AI power consumption.",
+      "narration": "But a new breakthrough called Energised is changing how models consume power.",
+      "image": "",
+      "video": "/tmp/tmpr9pj13hi/2026-12-29_01_ai_energy_breakthrough_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "THE SUPER CAR",
+      "caption": "Like a car with infinite fuel.",
+      "narration": "It is like a car that gets a thousand miles per gallon while still driving at top speed.",
+      "image": "",
+      "video": "/tmp/tmpr9pj13hi/2026-12-29_01_ai_energy_breakthrough_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "CLEAN AI FUTURE",
+      "caption": "Smarter tech without environmental damage.",
+      "narration": "This technology allows massive AI brains to run on tiny amounts of electricity. It means we can have smarter tech without destroying the environment. Do you think AI is worth the high energy cost? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmpr9pj13hi/2026-12-29_01_ai_energy_breakthrough_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

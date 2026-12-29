@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "UNBREAKABLE WOODEN HULL",
+      "caption": "Cannonballs literally bounced off this wooden warship in battle.",
+      "narration": "In 1812, British sailors watched in horror as their heavy iron cannonballs bounced harmlessly off an American warship. They were convinced the vessel was forged from magical metal.",
+      "image": "",
+      "video": "/tmp/tmpga4_efbn/2026-12-29_01_wooden_ship_bouncing_cannonballs_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "SECRET SOUTHERN TIMBER",
+      "caption": "The secret was southern live oak packed denser than standard timber.",
+      "narration": "The true secret was southern live oak. Its wood grain was so tightly twisted that it resisted cannon fire better than iron plates.",
+      "image": "",
+      "video": "/tmp/tmpga4_efbn/2026-12-29_01_wooden_ship_bouncing_cannonballs_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "OLD IRONSIDES LEGEND",
+      "caption": "The USS Constitution earned the legendary nickname Old Ironsides.",
+      "narration": "When the ship captured the British flagship HMS Java, stunned witnesses nicknamed her Old Ironsides. She remains the oldest commissioned naval vessel still afloat.",
+      "image": "",
+      "video": "/tmp/tmpga4_efbn/2026-12-29_01_wooden_ship_bouncing_cannonballs_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "FORGOTTEN WOOD TECHNOLOGY",
+      "caption": "Ancient shipbuilding techniques still baffle modern engineers today.",
+      "narration": "Could ancient timber engineering actually rival modern armor in pure toughness? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpga4_efbn/2026-12-29_01_wooden_ship_bouncing_cannonballs_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

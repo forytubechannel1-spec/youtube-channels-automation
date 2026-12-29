@@ -101,7 +101,8 @@
     "eXsKYcHl-tw",
     "khIF9cnSCeg",
     "4lRHQ-nHu_M",
-    "yT3M4xMh4eE"
+    "yT3M4xMh4eE",
+    "GRl7jm_N4ag"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -223,6 +224,11 @@
         "utc_hour": 17,
         "type": "long",
         "title": "What\u2019s next after Doomsday???"
+      },
+      {
+        "utc_hour": 17,
+        "type": "long",
+        "title": "How is RDJ\u2019s Iron Man back??"
       }
     ],
     "NewRockstars": [

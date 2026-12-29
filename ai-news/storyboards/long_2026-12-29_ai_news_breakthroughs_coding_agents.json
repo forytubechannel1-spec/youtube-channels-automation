@@ -1,0 +1,112 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "thumbnail_title": "AGENTS BUILD EVERYTHING",
+  "thumbnail_subtitle": "5 FREE TOOLS YOU NEED",
+  "thumbnail_bg": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+  "chapters": [
+    {
+      "chapter": "CHAPTER 1: THE AGENT REVOLUTION",
+      "headline": "AI Agents Are Changing Everything Fast",
+      "bullets": [
+        "Transitioning from chatbots to active agents",
+        "Open source breakthroughs are accelerating",
+        "I am feeling energized by today's news"
+      ],
+      "narration": "Welcome back to the channel. I am feeling incredibly energized today because the pace of AI development is starting to feel like a sci-fi movie. We are moving past the era where AI just writes text for us. We are entering the era of the agent. This week has been absolutely packed with new open source breakthroughs and tools that let AI actually do the work for you. From building full web apps in Go to managing your entire Android phone without you touching the screen, the landscape is shifting fast. If you follow the channel, you know I love tools that provide real utility. Today, we are diving deep into the most exciting projects from the developer community and some massive launches on Hacker News. We have everything from local firewalls for your coding agents to analytics for AI workflows. Buckle up because this is the future of computing happening right now.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": ""
+    },
+    {
+      "chapter": "CHAPTER 2: NEUI AND GO WEB APPS",
+      "headline": "Building Web Apps With Built-in Agents",
+      "bullets": [
+        "Neui integrates AI directly into Go",
+        "Agents collaborate inside the codebase",
+        "Faster development cycles for creators"
+      ],
+      "narration": "First up is a project that caught my eye called Neui. This is a Go web app framework that comes with a built-in AI agent. What makes this special is the integration. Most AI coding tools sit outside your codebase, but Neui lives inside the environment. It allows you to build web applications where the AI is not just a chatbot but an actual collaborator in the development process. Imagine wanting to add a new feature or modify a UI component and simply telling the built-in agent to handle the heavy lifting while you focus on the logic. It uses a very clean architecture that leverages the speed of Go with the intelligence of modern large language models. This is part of a growing trend where the developer experience is being redesigned from the ground up to be AI first. It is not just about writing code anymore. It is about orchestrating agents that write code.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmple3m37uq/broll_1.mp4"
+    },
+    {
+      "chapter": "CHAPTER 3: JUGGLER GUI AGENT",
+      "headline": "Meet The Open Source GUI Agent",
+      "bullets": [
+        "Created by the legend behind JUCE",
+        "Controls your computer's interface directly",
+        "Visual coding for the next generation"
+      ],
+      "narration": "Next on the list is Juggler. This is an open source GUI coding agent created by the person behind JUCE, which is a very well-known framework in the audio world. Juggler is fascinating because it focuses on the visual side of development. It can navigate graphical user interfaces to perform tasks that traditional terminal-based agents struggle with. The ability for an agent to see what is on the screen and interact with buttons and menus is a massive leap forward. We are seeing a move away from text-only prompts toward multimodal interactions where the AI understands the spatial layout of an application. Juggler represents a shift toward more intuitive and powerful developer tools that can handle the complexity of modern software design. If you have ever felt limited by LLMs only understanding code snippets, Juggler is the answer. It is a powerful tool for anyone looking to automate the more visual aspects of their workflow.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": ""
+    },
+    {
+      "chapter": "CHAPTER 4: ANDROID AI ASSISTANTS",
+      "headline": "AI Operating Your Android Phone",
+      "bullets": [
+        "No root or PC connection required",
+        "Operates apps just like a human",
+        "The ultimate personal mobile assistant"
+      ],
+      "narration": "This next one is wild. We have seen AI try to control computers before, but doing it on a mobile device has always been tricky. Usually, you need root access or a PC connection. However, a new Android AI agent-assistant has emerged that operates your apps directly without any of that hassle. It can navigate through your phone, open apps, and perform actions just like a human would. This is the definition of a personal assistant. Imagine telling your phone to book a table at a restaurant or find a specific email and draft a reply while you are driving. This technology uses advanced screen parsing to understand where it is and what it needs to do next. It is incredible to see this level of automation coming to the palm of your hand. It opens up a world of possibilities for accessibility and productivity. This is truly the next step in mobile computing where your phone works for you.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmple3m37uq/broll_3.mp4"
+    },
+    {
+      "chapter": "CHAPTER 5: RUST AI GATEWAY",
+      "headline": "Respan Is The Ultimate AI Gateway",
+      "bullets": [
+        "Open source and built with Rust",
+        "Plugin-based architecture for flexibility",
+        "Secure and fast AI infrastructure"
+      ],
+      "narration": "Let us talk about infrastructure for a moment. Respan is a new open source AI gateway built around plugins and it is written in Rust. For those who do not know, Rust is known for being incredibly fast and memory safe. This makes Respan a fantastic choice for developers who need to manage multiple AI models and API keys securely. The plugin-based architecture means you can easily swap out different models or add custom logic to how your AI requests are handled. It is part of the Y Combinator Winter 2024 batch, and it is solving a real problem. As we use more and more AI services, we need a central hub to manage the traffic and costs. Respan gives you that control without locking you into a single provider. It is fast, it is secure, and it is open source. This is the kind of boring but essential tech that makes the flashy AI applications possible in the real world.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": ""
+    },
+    {
+      "chapter": "CHAPTER 6: SELF HEALING AND FIREWALLS",
+      "headline": "Protecting Your Code With AI Firewalls",
+      "bullets": [
+        "Aura dogfoods itself to fix bugs",
+        "Local firewalls keep agents from breaking things",
+        "Security is the new AI frontier"
+      ],
+      "narration": "Security is becoming a massive topic as agents get more powerful. We have two very cool projects here. First is Aura, an LLM coding harness that actually dogfooded itself to improve. It uses AI to test and fix its own code, which is a meta concept that is becoming a reality. But when you have agents writing code, you need to make sure they do not do anything dangerous. That is where the local firewall for AI coding agents comes in. This is an open source tool that monitors what your AI agents are doing on your local machine. It prevents them from accessing files they should not or making unauthorized network requests. It is a necessary safety net for the era of autonomous coding. You want the productivity of an agent, but you do not want to worry about it accidentally deleting your entire database. These tools are working together to make agentic development both powerful and safe for everyone.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmple3m37uq/broll_5.mp4"
+    },
+    {
+      "chapter": "CHAPTER 7: ANALYTICS FOR AGENTS",
+      "headline": "Understanding How Your Agents Perform",
+      "bullets": [
+        "Voker provides deep insights for agents",
+        "Track latency and cost in real time",
+        "Optimize your AI workflows easily"
+      ],
+      "narration": "Once you have your agents running, how do you know if they are actually doing a good job? That is where Voker comes in. This is a Y Combinator Summer 2024 project that provides analytics specifically for AI agents. It allows you to track things like latency, cost, and success rates for every task your agent performs. This level of visibility is crucial if you are building an actual product. You can see where your agents are getting stuck or which models are providing the best value for your specific use case. Voker is part of the maturing AI ecosystem where we move from just experimenting with prompts to actually engineering reliable systems. By using analytics, you can iterate faster and build better experiences for your users. It is all about data-driven development. If you are serious about building agent-based applications, you need a tool like this to monitor your progress and ensure everything is running smoothly.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": ""
+    },
+    {
+      "chapter": "CHAPTER 8: THE FUTURE OF CONTEXT",
+      "headline": "AI Explained And Financial Analyzers",
+      "bullets": [
+        "Contextual explainer replaces old dictionaries",
+        "AI financial analyzers for better investing",
+        "The future of personalized information"
+      ],
+      "narration": "To wrap things up, I want to highlight two more projects that show how AI is becoming more personal. There is a new contextual explainer designed to replace traditional dictionary extensions. Instead of just giving you a definition, it explains concepts based on the context of what you are reading. It is like having a genius sitting next to you explaining the world. We also have an AI powered financial news analyzer that helps you make sense of the constant stream of market data. It summarizes complex reports and highlights what actually matters for your portfolio. These tools represent the democratization of information. They take massive amounts of data and turn it into actionable knowledge. It has been an incredible week for AI and I am so glad I could share these breakthroughs with you. There has never been a better time to be a builder. Please like, comment your thoughts below, and subscribe for more deep dives!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmple3m37uq/broll_7.mp4"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

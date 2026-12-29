@@ -100,7 +100,8 @@
     "dHmXzeloEzk",
     "eXsKYcHl-tw",
     "khIF9cnSCeg",
-    "4lRHQ-nHu_M"
+    "4lRHQ-nHu_M",
+    "yT3M4xMh4eE"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -463,6 +464,11 @@
         "utc_hour": 13,
         "type": "long",
         "title": "Doomsday Spider-man Scene Breakdown!"
+      },
+      {
+        "utc_hour": 15,
+        "type": "long",
+        "title": "Complete Story of Avengers Secret Wars - Part 1"
       }
     ]
   }

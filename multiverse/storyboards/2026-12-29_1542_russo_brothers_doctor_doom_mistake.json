@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "RUSSO BROTHERS BACKFIRE",
+      "caption": "The Russos might be repeating a massive villain mistake!",
+      "narration": "Joe Russo just hyped Avengers Doomsday, but fans are panicking over Doctor Doom! Are we really getting Victor Von Doom or just an evil Tony Stark variant?",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpey26xree/2026-12-29_1542_russo_brothers_doctor_doom_mistake_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "SACRIFICING TRUE DOOM",
+      "caption": "Comic purists fear Victor Von Doom is losing his magic!",
+      "narration": "In the comics, Doom is a sovereign monarch and master of ancient dark magic! Reducing him to multiverse tech completely ignores his terrifying rivalry with Reed Richards!",
+      "image": "/tmp/tmpey26xree/2026-12-29_1542_russo_brothers_doctor_doom_mistake_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "BATTLEWORLD IN DANGER",
+      "caption": "Secret Wars demands God Emperor Doom, not cheap nostalgia!",
+      "narration": "Secret Wars works only if Doom is an unstoppable god who bends reality to his will! If Doomsday treats him like an Iron Man detour, the stakes completely collapse!",
+      "image": "/tmp/tmpey26xree/2026-12-29_1542_russo_brothers_doctor_doom_mistake_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "THE FINAL VERDICT",
+      "caption": "Will this ruin the ultimate MCU showdown?",
+      "narration": "Do you want Robert Downey Jr to play a pure comic accurate Doom or a multiversal Stark variant? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpey26xree/2026-12-29_1542_russo_brothers_doctor_doom_mistake_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

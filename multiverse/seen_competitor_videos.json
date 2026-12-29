@@ -99,7 +99,8 @@
     "E9kR0xqziWo",
     "dHmXzeloEzk",
     "eXsKYcHl-tw",
-    "khIF9cnSCeg"
+    "khIF9cnSCeg",
+    "4lRHQ-nHu_M"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -118,7 +119,7 @@
     "2026-12-26": 2,
     "2026-12-27": 2,
     "2026-12-28": 2,
-    "2026-12-29": 1
+    "2026-12-29": 2
   },
   "channel_patterns": {
     "ScreenCrush": [
@@ -400,6 +401,11 @@
         "utc_hour": 16,
         "type": "long",
         "title": "HUNGER GAMES (2012) Breakdown | Ending Explained, Easter Egg"
+      },
+      {
+        "utc_hour": 15,
+        "type": "long",
+        "title": "Joe Russo is somehow making Avengers Doomsday Worse"
       }
     ],
     "comicverseog": [

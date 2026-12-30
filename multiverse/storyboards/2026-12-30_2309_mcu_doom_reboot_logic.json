@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "QUESTIONS EVERYWHERE",
+      "caption": "The MCU is drowning in unanswered plot holes!",
+      "narration": "Marvel is leaving us with a hundred questions before Secret Wars! Every movie adds more confusion to the Multiverse Saga!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpplfefbs6/2026-12-30_2309_mcu_doom_reboot_logic_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "REALITY COLLAPSING",
+      "caption": "Incursions are destroying entire timelines right now.",
+      "narration": "From the Council of Kangs to the Celestial in the ocean. These plot holes are actually symptoms of reality breaking apart!",
+      "image": "/tmp/tmpplfefbs6/2026-12-30_2309_mcu_doom_reboot_logic_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "DOOM IS COMING",
+      "caption": "Robert Downey Junior is the multiversal solution.",
+      "narration": "Enter Robert Downey Junior as Victor Von Doom! He will not just fight the Avengers. He will rewrite the entire history of Earth Six One Six!",
+      "image": "/tmp/tmpplfefbs6/2026-12-30_2309_mcu_doom_reboot_logic_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "NEW BEGINNING",
+      "caption": "Secret Wars will wipe the slate clean forever.",
+      "narration": "Is Doom the only one who can actually save the timeline from these mistakes? Tell us if you think Doom is a hero or a villain! Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpplfefbs6/2026-12-30_2309_mcu_doom_reboot_logic_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

@@ -105,7 +105,8 @@
     "GRl7jm_N4ag",
     "lUeShPBm_Ec",
     "6Ql8T6LgtjQ",
-    "7uMIUdJCmV0"
+    "7uMIUdJCmV0",
+    "OpkMu-6vJsQ"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -124,7 +125,8 @@
     "2026-12-26": 2,
     "2026-12-27": 2,
     "2026-12-28": 2,
-    "2026-12-29": 2
+    "2026-12-29": 2,
+    "2026-12-30": 1
   },
   "channel_patterns": {
     "ScreenCrush": [
@@ -344,6 +346,11 @@
         "utc_hour": 18,
         "type": "long",
         "title": "I Figured Out How Avengers Secret Wars Will Connect to Aveng"
+      },
+      {
+        "utc_hour": 22,
+        "type": "long",
+        "title": "101 UNANSWERED QUESTIONS that Marvel Needs to Answer in Secr"
       }
     ],
     "heavyspoilers": [

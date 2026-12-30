@@ -1,0 +1,47 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "READING MADE EASY",
+      "caption": "Mushkil English words ab masla nahi hain.",
+      "narration": "Kya aap ko bhi mushkil English articles parhte waqt bar bar dictionary dekhni parti hai? Yeh waqt ki barbadi ab band karein.",
+      "image": "",
+      "video": "/tmp/tmplnhsbzzv/2026-12-30_01_ai_dictionary_context_hack_s0.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "AI CONTEXT TOOL",
+      "caption": "Yeh AI tool context samajhta hai.",
+      "narration": "Aik naya AI tool aya hai jo aap ke browser mein mushkil alfaz ko un ke mauqay ke mutabiq asaan urdu mein samjhata hai.",
+      "image": "",
+      "video": "/tmp/tmplnhsbzzv/2026-12-30_01_ai_dictionary_context_hack_s1.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "HOW IT WORKS",
+      "caption": "Bas text select karein aur samjhein.",
+      "narration": "Bas kisi bhi mushkil paragraph ko select karein aur yeh AI aap ko foran bata dega ke us ka asal matlab kya hai.",
+      "image": "",
+      "video": "/tmp/tmplnhsbzzv/2026-12-30_01_ai_dictionary_context_hack_s2.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "TRY IT NOW",
+      "caption": "Aaj hi apni parhai asaan banayein.",
+      "narration": "Kya aap is tool ko apni parhai ke liye istemal karenge? Video ko like, comment aur channel ko subscribe zaroor karein!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/channel_banner.jpg",
+      "video": "/tmp/tmplnhsbzzv/2026-12-30_01_ai_dictionary_context_hack_s3.mp4",
+      "rate": "+0%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/bg_music.mp3"
+}

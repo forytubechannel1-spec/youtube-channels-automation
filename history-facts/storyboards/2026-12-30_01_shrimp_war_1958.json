@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "SHRIMP BOAT DISPUTE",
+      "caption": "A simple fishing trip triggered an international military crisis.",
+      "narration": "In late 1958, Mexican shrimp boats repeatedly crossed into Guatemalan territorial waters. The Guatemalan military warned them to stop, but the profitable catches kept the fishermen coming back.",
+      "image": "",
+      "video": "/tmp/tmpxmw6mjwr/2026-12-30_01_shrimp_war_1958_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "AIR FORCE STRIKES",
+      "caption": "Fighter jets opened fire on unarmed fishing vessels.",
+      "narration": "On December 31, the Guatemalan Air Force launched Mustang fighter planes to attack the illegal fishing fleet. Three Mexican fishermen were killed, and sixteen others were wounded.",
+      "image": "",
+      "video": "/tmp/tmpxmw6mjwr/2026-12-30_01_shrimp_war_1958_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "NATIONS ON BRINK",
+      "caption": "Both nations mobilized troops along their shared border.",
+      "narration": "Outraged by the attack, Mexico severed diplomatic ties and mobilized troops to the border. Citizens in both countries demanded open war over the valuable seafood trade.",
+      "image": "",
+      "video": "/tmp/tmpxmw6mjwr/2026-12-30_01_shrimp_war_1958_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "COOLER HEADS PREVAIL",
+      "caption": "Diplomacy saved South America from a full scale conflict.",
+      "narration": "Luckily, new leadership in both nations negotiated a peaceful resolution eight months later. Would you ever risk a war over your favorite meal? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpxmw6mjwr/2026-12-30_01_shrimp_war_1958_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

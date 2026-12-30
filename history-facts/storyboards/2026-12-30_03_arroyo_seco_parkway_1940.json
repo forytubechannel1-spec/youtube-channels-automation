@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "THE FIRST FREEWAY",
+      "caption": "Los Angeles opened the west coast's very first modern freeway.",
+      "narration": "On December 30, 1940, officials opened the Arroyo Seco Parkway in Los Angeles. It was designed to carry fast traffic between downtown and Pasadena.",
+      "image": "",
+      "video": "/tmp/tmpxmw6mjwr/2026-12-30_03_arroyo_seco_parkway_1940_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "DANGEROUS DESIGN",
+      "caption": "Tight curves and short ramps created immediate driving hazards.",
+      "narration": "Engineers built tight winding curves and stop signs at the end of on-ramps. Drivers had to accelerate from a complete stop directly into high speed traffic.",
+      "image": "",
+      "video": "/tmp/tmpxmw6mjwr/2026-12-30_03_arroyo_seco_parkway_1940_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "INFRASTRUCTURE REVOLUTION",
+      "caption": "This experimental road shaped how all American highways were built.",
+      "narration": "Despite its dangerous quirks, the parkway proved that dedicated roadways could move thousands of cars efficiently, inspiring the modern interstate highway system.",
+      "image": "",
+      "video": "/tmp/tmpxmw6mjwr/2026-12-30_03_arroyo_seco_parkway_1940_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "HISTORIC ROADWAY",
+      "caption": "The historic parkway is still driven by millions of people today.",
+      "narration": "Today, it remains active as Historic Route 110, preserving a wild chapter of early automotive history. Could you handle driving on a freeway built like a racetrack? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpxmw6mjwr/2026-12-30_03_arroyo_seco_parkway_1940_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

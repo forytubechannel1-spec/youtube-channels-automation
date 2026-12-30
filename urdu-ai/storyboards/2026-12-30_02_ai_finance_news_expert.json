@@ -1,0 +1,47 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "MARKET NEWS CONFUSION",
+      "caption": "Kaunsi news sahi hai aur kaunsi ghalat?",
+      "narration": "Rozana hazaron financial news aati hain magar samajh nahi aata ke kis par bharosa karein aur kahan invest karein.",
+      "image": "",
+      "video": "/tmp/tmplnhsbzzv/2026-12-30_02_ai_finance_news_expert_s0.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "AI SMART ANALYZER",
+      "caption": "AI ab news ko analyze karega.",
+      "narration": "Ab aik aisa AI tool aa gaya hai jo sari news ko analyze kar ke aap ko batata hai ke market kis taraf ja rahi hai.",
+      "image": "",
+      "video": "/tmp/tmplnhsbzzv/2026-12-30_02_ai_finance_news_expert_s1.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "SAVE YOUR MONEY",
+      "caption": "Nuksan se bachein aur munafa kamayein.",
+      "narration": "Yeh tool aap ko reports aur graph bana kar deta hai taake aap ka paisa ghalat jagah doobne se bach sakay.",
+      "image": "",
+      "video": "/tmp/tmplnhsbzzv/2026-12-30_02_ai_finance_news_expert_s2.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "FUTURE OF INVESTING",
+      "caption": "AI ke saath smart investor banein.",
+      "narration": "Kya aap investment ke liye AI par bharosa karte hain? Video ko like, comment aur channel ko subscribe zaroor karein!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/channel_banner.jpg",
+      "video": "/tmp/tmplnhsbzzv/2026-12-30_02_ai_finance_news_expert_s3.mp4",
+      "rate": "+0%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/bg_music.mp3"
+}

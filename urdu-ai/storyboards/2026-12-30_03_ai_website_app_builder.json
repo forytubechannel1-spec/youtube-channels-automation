@@ -1,0 +1,47 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "NO CODING NEEDED",
+      "caption": "Coding seekhne ki ab zaroorat nahi.",
+      "narration": "Freelancing mein web apps banane ke liye baray baray coding courses seekhna ab guzray waqt ki baat ho gayi hai.",
+      "image": "",
+      "video": "/tmp/tmplnhsbzzv/2026-12-30_03_ai_website_app_builder_s0.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "NEUI AI AGENT",
+      "caption": "Neui AI banayega aap ki apps.",
+      "narration": "Neui jaisa naya AI agent aap ke liye poori ki poori web app khud hi design aur develop kar deta hai.",
+      "image": "",
+      "video": "/tmp/tmplnhsbzzv/2026-12-30_03_ai_website_app_builder_s1.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "EASY FREELANCING",
+      "caption": "Client ko jaldi kaam deliver karein.",
+      "narration": "Bas apni requirements batayein aur AI aap ko aik chalti phirta software tayar kar ke de dega jo aap baich sakte hain.",
+      "image": "",
+      "video": "/tmp/tmplnhsbzzv/2026-12-30_03_ai_website_app_builder_s2.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "START BUILDING",
+      "caption": "Aaj hi apna pehla app banayein.",
+      "narration": "Kya aap apna pehla web app banana chahte hain? Video ko like, comment aur channel ko subscribe zaroor karein!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/channel_banner.jpg",
+      "video": "",
+      "rate": "+0%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/bg_music.mp3"
+}

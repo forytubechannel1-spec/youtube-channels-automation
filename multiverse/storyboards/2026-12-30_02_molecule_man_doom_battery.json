@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "THE SECRET BATTERY",
+      "caption": "Doctor Doom is literally siphoning the power of a human god!",
+      "narration": "Doctor Doom is not just a master of magic, he is literally siphoning power from a human battery! This is how he survives the end of everything.",
+      "image": "",
+      "video": "/tmp/tmp7f24r5ci/2026-12-30_02_molecule_man_doom_battery_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "OWEN REECE",
+      "caption": "Molecule Man is the multiversal constant that Victor uses as fuel!",
+      "narration": "Molecule Man is the secret multiversal constant that Victor uses to build Battleworld. Without Owen Reece, Doom has absolutely no power to stop the incursions!",
+      "image": "",
+      "video": "/tmp/tmp7f24r5ci/2026-12-30_02_molecule_man_doom_battery_s1.mp4",
+      "rate": "+6%"
+    },
+    {
+      "header": "BATTLEWORLD GENESIS",
+      "caption": "This hidden power source keeps the entire MCU from collapsing!",
+      "narration": "This explains why Doom needs a specific person to act as his anchor. If the Avengers find this battery, the empire of Doom falls instantly!",
+      "image": "/tmp/tmp7f24r5ci/2026-12-30_02_molecule_man_doom_battery_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "HIDDEN TRUTH",
+      "caption": "Is the MCU version of Molecule Man already hiding in plain sight?",
+      "narration": "Is Owen Reece already hidden somewhere in the current MCU timeline? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmp7f24r5ci/2026-12-30_02_molecule_man_doom_battery_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

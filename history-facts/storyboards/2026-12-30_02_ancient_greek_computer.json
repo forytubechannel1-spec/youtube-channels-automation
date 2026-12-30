@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "ANCIENT COMPUTER DISCOVERED",
+      "caption": "Divers found a complex mechanical device in an ancient shipwreck.",
+      "narration": "In 1901, divers exploring a Greek shipwreck pulled up a lump of corroded bronze. Inside lay the Antikythera Mechanism, a device far ahead of its time.",
+      "image": "",
+      "video": "/tmp/tmpxmw6mjwr/2026-12-30_02_ancient_greek_computer_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "GEARS OF BRONZE",
+      "caption": "Dozens of precision bronze gears predicted celestial events.",
+      "narration": "X-rays revealed dozens of intricate bronze gears working together like a mechanical clock. It accurately predicted eclipses, planetary movements, and the exact dates of the ancient Olympic Games.",
+      "image": "",
+      "video": "/tmp/tmpxmw6mjwr/2026-12-30_02_ancient_greek_computer_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "LOST TECHNOLOGY",
+      "caption": "Technology this advanced disappeared for over a thousand years.",
+      "narration": "Historians were stunned because gearwork of this complexity did not appear again in history until European astronomical clocks in the fourteenth century.",
+      "image": "",
+      "video": "/tmp/tmpxmw6mjwr/2026-12-30_02_ancient_greek_computer_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "UNSOLVED MASTERPIECE",
+      "caption": "Scholars still struggle to recreate its full mechanical design.",
+      "narration": "Scientists still do not fully know who designed this incredible machine or how many others were built. What other forgotten technology do you think is buried beneath the sea? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpxmw6mjwr/2026-12-30_02_ancient_greek_computer_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

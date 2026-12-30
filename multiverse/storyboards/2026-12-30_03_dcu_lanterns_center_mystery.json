@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "COSMIC HORROR",
+      "caption": "The new Lanterns show is a mystery about a sentient planet!",
+      "narration": "The new Lanterns show is not just a space cop drama! It is a terrifying mystery about a sentient planet that wants us dead.",
+      "image": "",
+      "video": "/tmp/tmp7f24r5ci/2026-12-30_03_dcu_lanterns_center_mystery_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "THE CENTER",
+      "caption": "The Center is a massive landmass that wants to purge humanity!",
+      "narration": "This entity is called The Center, a massive landmass that wants to purge humanity from Earth Zero. It has been waiting for millions of years!",
+      "image": "/tmp/tmp7f24r5ci/2026-12-30_03_dcu_lanterns_center_mystery_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "JUSTICE LEAGUE",
+      "caption": "This ancient evil forces the Justice League to finally unite!",
+      "narration": "This ancient evil could be the catalyst that forces the Justice League to finally unite in the new DCU. Superman cannot solve this one alone!",
+      "image": "/tmp/tmp7f24r5ci/2026-12-30_03_dcu_lanterns_center_mystery_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "THE AWAKENING",
+      "caption": "Are you ready for a terrifying twist on the Lantern mythos?",
+      "narration": "Are you ready for the DCU to embrace true cosmic horror? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmp7f24r5ci/2026-12-30_03_dcu_lanterns_center_mystery_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

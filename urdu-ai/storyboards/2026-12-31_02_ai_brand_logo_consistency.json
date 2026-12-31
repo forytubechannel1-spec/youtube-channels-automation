@@ -1,0 +1,47 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "PRO LOGO SECRETS",
+      "caption": "Expensive logo design ab bilkul muft!",
+      "narration": "Kya aap ko apni website ya business ke liye professional logo chahiye magar budget nahi hai? To ye trick dekhein!",
+      "image": "",
+      "video": "/tmp/tmp39pghxwn/2026-12-31_02_ai_brand_logo_consistency_s0.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "CONSISTENT BRANDING AI",
+      "caption": "AI se behtareen designs banayen.",
+      "narration": "Aura aur Midjourney jaise tools istemal kar ke aap high-end minimalist logos bana saktay hain jo dekhne mein mehngay lagte hain.",
+      "image": "",
+      "video": "/tmp/tmp39pghxwn/2026-12-31_02_ai_brand_logo_consistency_s1.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "THE SECRET PROMPT",
+      "caption": "Vector style prompts ka istemal karein.",
+      "narration": "Hamesha apne prompt mein Vector art aur flat design ke alfaaz istemal karein taake aap ka logo har jagah saaf nazar aaye.",
+      "image": "",
+      "video": "/tmp/tmp39pghxwn/2026-12-31_02_ai_brand_logo_consistency_s2.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "BUILD YOUR BRAND",
+      "caption": "Apna brand aaj hi shuru karein!",
+      "narration": "Aap ko kis tarah ka logo pasand hai, simple ya rang-berangi? Video ko like, comment aur channel ko subscribe zaroor karein!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/channel_banner.jpg",
+      "video": "/tmp/tmp39pghxwn/2026-12-31_02_ai_brand_logo_consistency_s3.mp4",
+      "rate": "+0%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/bg_music.mp3"
+}

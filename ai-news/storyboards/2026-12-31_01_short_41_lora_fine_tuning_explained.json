@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "THE MULTI MILLION MYTH",
+      "caption": "Training your own AI used to cost millions of dollars.",
+      "narration": "Training custom AI used to require supercomputers and millions of dollars. But smart engineers found a brilliant loophole that costs less than a cup of coffee.",
+      "image": "",
+      "video": "/tmp/tmpny4y3bq0/2026-12-31_01_short_41_lora_fine_tuning_explained_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "STICKY NOTE TRICK",
+      "caption": "Think of it like adding sticky notes to an encyclopedia.",
+      "narration": "It is called LoRA, or Low Rank Adaptation. Instead of reprinting an entire giant encyclopedia to add new knowledge, LoRA just slaps tiny sticky notes over the pages.",
+      "image": "",
+      "video": "/tmp/tmpny4y3bq0/2026-12-31_01_short_41_lora_fine_tuning_explained_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "UNLOCK HOMEMADE AI",
+      "caption": "Freeze the giant brain and train tiny adapter layers.",
+      "narration": "The massive base AI stays frozen in place, while you train a tiny adapter layer on an ordinary gaming laptop in minutes.",
+      "image": "",
+      "video": "/tmp/tmpny4y3bq0/2026-12-31_01_short_41_lora_fine_tuning_explained_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "FUTURE IN YOUR HANDS",
+      "caption": "Custom AI models are now completely democratized.",
+      "narration": "What custom AI skill would you teach your computer first? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmpny4y3bq0/2026-12-31_01_short_41_lora_fine_tuning_explained_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

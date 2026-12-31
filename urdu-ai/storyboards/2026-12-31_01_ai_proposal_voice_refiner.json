@@ -1,0 +1,47 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "VOICE PROPOSAL HACK",
+      "caption": "Voice note ko professional proposal mein badlein!",
+      "narration": "Freelancing mein client ko impress karna ab bohat asaan ho gaya hai! Agar aap ki English kamzoor hai to pareshan na hon.",
+      "image": "",
+      "video": "/tmp/tmp39pghxwn/2026-12-31_01_ai_proposal_voice_refiner_s0.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "CHATGPT MAGIC TOOL",
+      "caption": "ChatGPT ko apni voice note sunayen.",
+      "narration": "Aap sirf apni baat Urdu mein bol kar ChatGPT ko dein aur usay kahain ke isay professional Upwork proposal mein badal day.",
+      "image": "",
+      "video": "/tmp/tmp39pghxwn/2026-12-31_01_ai_proposal_voice_refiner_s1.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "CLIENT SUCCESS TRICK",
+      "caption": "Mushkil English ki ab fikar nahi!",
+      "narration": "Ye AI tool aap ke toote phootay alfaaz ko behtareen business language mein badal deta hai jis se order milne ke chances barh jatay hain.",
+      "image": "",
+      "video": "/tmp/tmp39pghxwn/2026-12-31_01_ai_proposal_voice_refiner_s2.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "START EARNING TODAY",
+      "caption": "Aaj hi ye hack try karein!",
+      "narration": "Kya aap ne kabhi client ke liye AI istemal kiya hai? Video ko like, comment aur channel ko subscribe zaroor karein!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/channel_banner.jpg",
+      "video": "/tmp/tmp39pghxwn/2026-12-31_01_ai_proposal_voice_refiner_s3.mp4",
+      "rate": "+0%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/bg_music.mp3"
+}

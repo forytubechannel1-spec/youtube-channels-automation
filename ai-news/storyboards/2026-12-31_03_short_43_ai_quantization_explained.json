@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "GIGANTIC BRAIN OVERLOAD",
+      "caption": "Massive AI models usually demand enterprise server farms.",
+      "narration": "Running frontier AI usually requires twenty thousand dollars worth of screaming server hardware. Yet thousands of enthusiasts are running these exact models on standard laptops.",
+      "image": "",
+      "video": "/tmp/tmpny4y3bq0/2026-12-31_03_short_43_ai_quantization_explained_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "VACUUM PACK MAGIC",
+      "caption": "Quantization is like vacuum sealing a winter coat.",
+      "narration": "Their secret is called quantization. It works just like vacuum sealing a puffy winter jacket into a tiny carry on suitcase.",
+      "image": "",
+      "video": "/tmp/tmpny4y3bq0/2026-12-31_03_short_43_ai_quantization_explained_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "ROUNDING THE MATH",
+      "caption": "Compressing sixteen bit numbers down to tiny four bit slices.",
+      "narration": "Instead of storing every calculation with ultra precise sixteen bit decimals, the computer rounds them down to four bits. The model shrinks by seventy percent while retaining almost all of its smarts.",
+      "image": "",
+      "video": "/tmp/tmpny4y3bq0/2026-12-31_03_short_43_ai_quantization_explained_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "LOCAL AI FREEDOM",
+      "caption": "Run private models offline without any subscriptions.",
+      "narration": "Are you running private AI models locally on your own machine yet? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmpny4y3bq0/2026-12-31_03_short_43_ai_quantization_explained_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

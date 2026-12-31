@@ -1,0 +1,47 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "AI LOGIC CHECK",
+      "caption": "AI par aankhen band kar ke bharosa na karein!",
+      "narration": "Hamesha yaad rakhein ke har AI sahi jawab nahi deta. Kabhi kabhi ye bohat yaqeen ke sath jhoot bolte hain.",
+      "image": "",
+      "video": "/tmp/tmp39pghxwn/2026-12-31_03_ai_smart_logic_test_s0.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "BEVAL EVALUATION TRICK",
+      "caption": "AI ko mushkil sawal se check karein.",
+      "narration": "Isay Beval technique kehte hain. AI se koi aisa logic sawal poochein jis ka jawab seedha na ho taake us ki asliyat pata chal sakay.",
+      "image": "",
+      "video": "/tmp/tmp39pghxwn/2026-12-31_03_ai_smart_logic_test_s1.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "SMARTER AI USAGE",
+      "caption": "Sahi model ka intekhab karein.",
+      "narration": "Agar AI logic mein fail ho jaye to samajh lain ke wo sirf agla lafz guess kar raha hai aur us ke paas asal aqal nahi hai.",
+      "image": "",
+      "video": "/tmp/tmp39pghxwn/2026-12-31_03_ai_smart_logic_test_s2.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "STAY SHARP ONLINE",
+      "caption": "AI ko chalaki se istemal karein!",
+      "narration": "Aap ka pasandida AI tool kon sa hai, ChatGPT ya Gemini? Video ko like, comment aur channel ko subscribe zaroor karein!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/channel_banner.jpg",
+      "video": "/tmp/tmp39pghxwn/2026-12-31_03_ai_smart_logic_test_s3.mp4",
+      "rate": "+0%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/bg_music.mp3"
+}

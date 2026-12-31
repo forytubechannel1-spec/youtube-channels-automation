@@ -304,5 +304,23 @@
     "format": "short",
     "topic": "This Scary Theory Explains Why The Internet Feels Fake #ai #shorts",
     "file": "2026-12-29_03_dead_internet_theory.mp4"
+  },
+  {
+    "date": "2026-12-31",
+    "format": "short",
+    "topic": "Train Your Own Custom AI for Under $5! #shorts",
+    "file": "2026-12-31_01_short_41_lora_fine_tuning_explained.mp4"
+  },
+  {
+    "date": "2026-12-31",
+    "format": "short",
+    "topic": "Why AI Finally Stopped Making Dumb Mistakes! #shorts",
+    "file": "2026-12-31_02_short_42_structured_outputs_explained.mp4"
+  },
+  {
+    "date": "2026-12-31",
+    "format": "short",
+    "topic": "Run Giant AI Models on Cheap Laptops With This Trick! #shorts",
+    "file": "2026-12-31_03_short_43_ai_quantization_explained.mp4"
   }
 ]

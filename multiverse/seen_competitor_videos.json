@@ -106,7 +106,9 @@
     "lUeShPBm_Ec",
     "6Ql8T6LgtjQ",
     "7uMIUdJCmV0",
-    "OpkMu-6vJsQ"
+    "OpkMu-6vJsQ",
+    "u5Yxb6ixpZY",
+    "HBLMGciRf-c"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -126,7 +128,8 @@
     "2026-12-27": 2,
     "2026-12-28": 2,
     "2026-12-29": 2,
-    "2026-12-30": 1
+    "2026-12-30": 1,
+    "2026-12-31": 2
   },
   "channel_patterns": {
     "ScreenCrush": [
@@ -351,6 +354,11 @@
         "utc_hour": 22,
         "type": "long",
         "title": "101 UNANSWERED QUESTIONS that Marvel Needs to Answer in Secr"
+      },
+      {
+        "utc_hour": 16,
+        "type": "long",
+        "title": "EVERYTHING WE GOT WRONG in 2026!"
       }
     ],
     "heavyspoilers": [
@@ -438,6 +446,11 @@
         "utc_hour": 18,
         "type": "long",
         "title": "#ResidentEvil 4k Steelbook"
+      },
+      {
+        "utc_hour": 16,
+        "type": "long",
+        "title": "AVENGERS THE KANG DYNASTY Breakdown | The Original Plan Expl"
       }
     ],
     "comicverseog": [

@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "THE FORGOTTEN SCRIPT",
+      "caption": "Kang was supposed to actually conquer Earth in Dynasty!",
+      "narration": "Avengers The Kang Dynasty was not just a multiverse battle! The original plan had Kang completely conquering planet Earth, just like the legendary two thousand one comic run!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmph4wewjz4/2026-12-31_1649_kang_dynasty_original_plan_explained_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "EARTH SURRENDERS FIRST",
+      "caption": "Earth signed an unconditional surrender to Kang in space.",
+      "narration": "In the source material, Kang strikes from space and forces the United Nations to surrender! Earth loses completely before Secret Wars even begins!",
+      "image": "/tmp/tmph4wewjz4/2026-12-31_1649_kang_dynasty_original_plan_explained_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "ENTER DOCTOR DOOM",
+      "caption": "Doctor Doom takes over Kang's entire multiversal throne.",
+      "narration": "Now with Robert Downey Junior as Doctor Doom, Marvel can let Victor Von Doom butcher the Council of Kangs! Doom steals the multiverse throne right out of Kang hands!",
+      "image": "/tmp/tmph4wewjz4/2026-12-31_1649_kang_dynasty_original_plan_explained_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "DOOMSDAY TAKEOVER",
+      "caption": "Is Doctor Doom an upgrade over Kang for the Avengers?",
+      "narration": "Was pivoting from Kang Dynasty to Doomsday the smartest move Marvel ever made? Tell us your thoughts! Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmph4wewjz4/2026-12-31_1649_kang_dynasty_original_plan_explained_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

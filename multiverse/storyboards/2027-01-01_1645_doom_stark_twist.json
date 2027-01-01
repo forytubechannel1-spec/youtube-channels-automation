@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "THE STARK FACE",
+      "caption": "Robert Downey Junior returns but with a dark twist!",
+      "narration": "Robert Downey Junior is back but not as our Tony Stark! Fans are losing it over the connection to Earth fourteen thirty eight.",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmplino7hqk/2027-01-01_1645_doom_stark_twist_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "IDENTITY THEFT",
+      "caption": "Doom might have stolen Tony Stark's entire life.",
+      "narration": "In some realities Victor Von Doom actually body swaps with Tony to steal his genius! This version could be a Stark who finally embraced his darkest ego.",
+      "image": "/tmp/tmplino7hqk/2027-01-01_1645_doom_stark_twist_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "SECRET WARS POWER",
+      "caption": "God Emperor Doom will rewrite the entire MCU.",
+      "narration": "If this is God Emperor Doom then reality itself is his personal playground! He will not just fight the Avengers because he wants to replace their entire legacy.",
+      "image": "/tmp/tmplino7hqk/2027-01-01_1645_doom_stark_twist_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "THE FINAL FATE",
+      "caption": "The multiverse will never be the same again.",
+      "narration": "Is this the most dangerous villain in MCU history? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmplino7hqk/2027-01-01_1645_doom_stark_twist_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

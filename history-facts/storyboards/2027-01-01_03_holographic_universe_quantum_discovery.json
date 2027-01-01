@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "THE IMPOSSIBLE PUZZLE",
+      "caption": "Einstein's gravity and quantum physics violently clash.",
+      "narration": "For decades, physics faced an insurmountable wall. Einstein's theory of general relativity and quantum mechanics simply could not agree on how gravity works.",
+      "image": "",
+      "video": "/tmp/tmpft8cue4e/2027-01-01_03_holographic_universe_quantum_discovery_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "THE HOLOGRAPHIC CLUE",
+      "caption": "A physicist proposed our three dimensions are illusions.",
+      "narration": "In late 1997, physicist Juan Maldacena published a paper that shocked the scientific world. He mathematically showed that our entire three dimensional universe could be a flat projection.",
+      "image": "",
+      "video": "/tmp/tmpft8cue4e/2027-01-01_03_holographic_universe_quantum_discovery_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "INSIDE THE BORDER",
+      "caption": "All physical reality might exist on a boundary.",
+      "narration": "Known as the AdS CFT correspondence, it demonstrated that complex gravitational physics inside a space can be calculated from simple quantum fields on its boundary. Just like a hologram creates three dimensions from a two dimensional film.",
+      "image": "",
+      "video": "/tmp/tmpft8cue4e/2027-01-01_03_holographic_universe_quantum_discovery_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "REWRITING REALITY",
+      "caption": "It became the most cited paper in physics.",
+      "narration": "This paper became the holy grail bridging string theory and quantum gravity. Do you believe our physical universe could actually be a hologram? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpft8cue4e/2027-01-01_03_holographic_universe_quantum_discovery_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

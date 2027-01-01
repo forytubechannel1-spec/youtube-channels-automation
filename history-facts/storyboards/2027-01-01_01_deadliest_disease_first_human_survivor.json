@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "A FATAL SENTENCE",
+      "caption": "Rabies was once considered a total death sentence.",
+      "narration": "For thousands of years, contracting symptomatic rabies meant a guaranteed death sentence. No human in medical history had ever survived without prior vaccination.",
+      "image": "",
+      "video": "/tmp/tmpft8cue4e/2027-01-01_01_deadliest_disease_first_human_survivor_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "A DESPERATE EXPERIMENT",
+      "caption": "Doctors tried an untested and radical procedure.",
+      "narration": "In late 2004, fifteen year old Jeanna Giese showed advanced symptoms after a bat bite. Doctors placed her into an experimental chemically induced coma to protect her brain.",
+      "image": "",
+      "video": "/tmp/tmpft8cue4e/2027-01-01_01_deadliest_disease_first_human_survivor_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "THE UNEXPECTED MIRACLE",
+      "caption": "Her immune system defeated the deadly infection.",
+      "narration": "While her brain slept, her immune system fought back and produced antibodies against the virus. Against impossible odds, she walked out of the hospital on New Year's Day in 2005.",
+      "image": "",
+      "video": "/tmp/tmpft8cue4e/2027-01-01_01_deadliest_disease_first_human_survivor_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "THE MILWAUKEE PROTOCOL",
+      "caption": "Her survival revolutionized modern emergency medicine.",
+      "narration": "This breakthrough became known worldwide as the Milwaukee Protocol. Did you know any human had ever beaten full blown rabies? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpft8cue4e/2027-01-01_01_deadliest_disease_first_human_survivor_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

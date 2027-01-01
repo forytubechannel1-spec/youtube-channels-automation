@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "MONITORING AI MINDS",
+      "caption": "Track your AI thoughts.",
+      "narration": "Most people just hope their AI agents are working correctly.",
+      "image": "",
+      "video": "/tmp/tmp4cs_bcv6/2027-01-01_01_ai_agent_voker_analytics_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "THE GLASS HOUSE",
+      "caption": "See every hidden decision.",
+      "narration": "But a new tool called Voker lets you see exactly what your AI is thinking in real time.",
+      "image": "",
+      "video": "/tmp/tmp4cs_bcv6/2027-01-01_01_ai_agent_voker_analytics_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "FITBIT FOR BOTS",
+      "caption": "A Fitbit for bots.",
+      "narration": "It is basically a Fitbit for your digital workers!",
+      "image": "",
+      "video": "/tmp/tmp4cs_bcv6/2027-01-01_01_ai_agent_voker_analytics_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "NO MORE SECRETS",
+      "caption": "Monitor your digital workers.",
+      "narration": "You can spot mistakes before they cost you money and track every single decision. How would you use a private monitor for your bots? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmp4cs_bcv6/2027-01-01_01_ai_agent_voker_analytics_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

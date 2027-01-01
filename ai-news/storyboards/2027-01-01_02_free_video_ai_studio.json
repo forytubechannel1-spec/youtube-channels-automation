@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "HOLLYWOOD FOR EVERYONE",
+      "caption": "Zero budget movie magic.",
+      "narration": "You no longer need a million dollar budget to make a cinematic masterpiece.",
+      "image": "",
+      "video": "/tmp/tmp4cs_bcv6/2027-01-01_02_free_video_ai_studio_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "TEXT TO VIDEO",
+      "caption": "Prompt to movie instantly.",
+      "narration": "New free AI tools are generating hyper realistic video from just a single sentence.",
+      "image": "",
+      "video": "/tmp/tmp4cs_bcv6/2027-01-01_02_free_video_ai_studio_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "DIGITAL MOVIE MAGIC",
+      "caption": "Photoshop for movies.",
+      "narration": "It is like having Photoshop for movies right on your laptop!",
+      "image": "",
+      "video": "/tmp/tmp4cs_bcv6/2027-01-01_02_free_video_ai_studio_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "YOUR PRIVATE STUDIO",
+      "caption": "Infinite scenes from home.",
+      "narration": "You can create entire scenes that look like high budget films in just a few seconds. What kind of movie would you make with this? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmp4cs_bcv6/2027-01-01_02_free_video_ai_studio_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

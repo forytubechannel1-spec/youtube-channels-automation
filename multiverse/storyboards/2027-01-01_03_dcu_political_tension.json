@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "HEROES NOT WANTED",
+      "caption": "Superman is facing a world that fears him!",
+      "narration": "Superman is facing a world that does not want him in the new DCU! James Gunn is pulling from Earth 0 lore where the public views meta humans as threats.",
+      "image": "",
+      "video": "/tmp/tmpg7o8d3oy/2027-01-01_03_dcu_political_tension_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "EARTH ZERO POLITICS",
+      "caption": "The government is tracking every super move.",
+      "narration": "This movie is not just about fighting villains anymore. It is a political battle for the soul of the planet!",
+      "image": "/tmp/tmpg7o8d3oy/2027-01-01_03_dcu_political_tension_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "LUTHOR PROPAGANDA",
+      "caption": "Lex Luthor will weaponize public fear.",
+      "narration": "Lex Luthor will use this fear to push his own agenda against the Man of Steel. He wants his own team to replace the heroes!",
+      "image": "/tmp/tmpg7o8d3oy/2027-01-01_03_dcu_political_tension_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "A NEW JUSTICE",
+      "caption": "Should the world trust a godlike alien?",
+      "narration": "Do you think the world should trust a hero with that much power? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpg7o8d3oy/2027-01-01_03_dcu_political_tension_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "EDGE OF THE SYSTEM",
+      "caption": "A spacecraft raced four billion miles from Earth.",
+      "narration": "On New Year's Day in 2019, NASA's New Horizons probe reached the farthest celestial object ever visited by mankind. It entered the pitch black expanse of the distant Kuiper Belt.",
+      "image": "",
+      "video": "/tmp/tmpft8cue4e/2027-01-01_02_farthest_object_ever_explored_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "A FROZEN SNOWMAN",
+      "caption": "The cosmic object looked like a flattened snowman.",
+      "narration": "The images sent back stunned planetary scientists. The world, named Arrokoth, was made of two giant red spheres gently fused together like a cosmic snowman.",
+      "image": "",
+      "video": "/tmp/tmpft8cue4e/2027-01-01_02_farthest_object_ever_explored_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "PRISTINE TIME CAPSULE",
+      "caption": "It remained undisturbed since the solar system formed.",
+      "narration": "Unlike chaotic asteroids, Arrokoth was perfectly preserved in deep freeze for over four billion years. It proved that planets formed through slow accretion rather than violent collisions.",
+      "image": "",
+      "video": "/tmp/tmpft8cue4e/2027-01-01_02_farthest_object_ever_explored_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "UNTOUCHED COSMIC RELIC",
+      "caption": "Humans touched the oldest remnant of planetary history.",
+      "narration": "It remains the most distant physical exploration ever accomplished by humanity. What secrets do you think still hide in the Kuiper Belt? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpft8cue4e/2027-01-01_02_farthest_object_ever_explored_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

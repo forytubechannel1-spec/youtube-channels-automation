@@ -1,0 +1,47 @@
+{
+  "channel_title": "Neural Brief",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "THE TOUCH REVOLUTION",
+      "caption": "Robots can finally feel.",
+      "narration": "Silicon Valley just solved one of the hardest problems in robotics.",
+      "image": "",
+      "video": "/tmp/tmp4cs_bcv6/2027-01-01_03_robot_tactile_breakthrough_s0.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "SENSITIVE ROBOT FINGERS",
+      "caption": "Sensitivity of a finger.",
+      "narration": "New AI powered sensors are giving robot hands a sense of touch that is as sensitive as a human finger.",
+      "image": "",
+      "video": "/tmp/tmp4cs_bcv6/2027-01-01_03_robot_tactile_breakthrough_s1.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "DIGITAL NERVOUS SYSTEM",
+      "caption": "A robotic nervous system.",
+      "narration": "It is like giving a cold machine its very own digital nervous system!",
+      "image": "",
+      "video": "/tmp/tmp4cs_bcv6/2027-01-01_03_robot_tactile_breakthrough_s2.mp4",
+      "rate": "+10%"
+    },
+    {
+      "header": "GENTLE ROBOT HANDS",
+      "caption": "Handle eggs with care.",
+      "narration": "This allows robots to pick up a strawberry or a wine glass without crushing them. Would you trust a robot to fold your laundry? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/channel_banner.jpg",
+      "video": "/tmp/tmp4cs_bcv6/2027-01-01_03_robot_tactile_breakthrough_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/ai-news/assets/bg_music.mp3"
+}

@@ -1,0 +1,47 @@
+{
+  "channel_title": "E0 to 616 & Beyond",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "style": "comic",
+  "accent_rgb": [
+    244,
+    63,
+    94
+  ],
+  "segments": [
+    {
+      "header": "SUPERIOR GENIUS REVEALED",
+      "caption": "Doom actually corrected Reed Richards math first!",
+      "narration": "Did you know Victor von Doom actually fixed the designs of Reed Richards before they even became heroes? In the Ultimate comics Doom proved he was the superior genius by correcting Reeds complicated math!",
+      "image": "",
+      "video": "/tmp/tmpg7o8d3oy/2027-01-01_01_ultimate_doom_betrayal_s0.mp4",
+      "rate": "+14%"
+    },
+    {
+      "header": "ULTIMATE COMIC LORE",
+      "caption": "Their rivalry started with a simple mistake.",
+      "narration": "Victor believed Reeds errors would lead to disaster. This petty rivalry is the secret heart of the story in Avengers Doomsday!",
+      "image": "/tmp/tmpg7o8d3oy/2027-01-01_01_ultimate_doom_betrayal_comic_1.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "DOOMSDAY WORLD ORDER",
+      "caption": "Doom will rule Earth 616 for our own good.",
+      "narration": "Doom will likely claim he is only taking over Earth 616 because the Avengers are too incompetent to save it themselves. He thinks his vision is the only way to survive!",
+      "image": "/tmp/tmpg7o8d3oy/2027-01-01_01_ultimate_doom_betrayal_comic_2.jpg",
+      "video": "",
+      "rate": "+6%"
+    },
+    {
+      "header": "THE ULTIMATE TEST",
+      "caption": "Can the Avengers stop an arrogant god?",
+      "narration": "Can you imagine Robert Downey Junior playing a version of Doom this arrogant? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/channel_banner.jpg",
+      "video": "/tmp/tmpg7o8d3oy/2027-01-01_01_ultimate_doom_betrayal_s3.mp4",
+      "rate": "+10%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/multiverse/assets/bg_music.mp3"
+}

@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "INDESTRUCTIBLE CONCRETE",
+      "caption": "Ancient Romans built concrete structures that heal their own cracks.",
+      "narration": "Ancient Romans built concrete structures that actually heal their own cracks. While modern concrete crumbles in decades, Roman sea walls and temples have survived two thousand years.",
+      "image": "",
+      "video": "/tmp/tmpvjj2nwes/2027-01-02_02_self_healing_roman_concrete_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "HIDDEN INGREDIENT",
+      "caption": "Tiny white mineral pockets were not an accident.",
+      "narration": "Scientists long thought white mineral chunks in the concrete were from sloppy mixing. In reality, Romans used quicklime at high temperatures to create reactive lime clasts intentionally.",
+      "image": "",
+      "video": "/tmp/tmpvjj2nwes/2027-01-02_02_self_healing_roman_concrete_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "ACTIVE HEALING",
+      "caption": "Water seeping into cracks triggers a stone repairing reaction.",
+      "narration": "When rainwater seeps into cracks, it reacts with the lime to produce calcium carbonate. The concrete literally seals fractures before they can spread.",
+      "image": "",
+      "video": "/tmp/tmpvjj2nwes/2027-01-02_02_self_healing_roman_concrete_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "MODERN LESSONS",
+      "caption": "Could Roman engineering transform modern construction today?",
+      "narration": "Could Roman engineering revolutionize our modern world today? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpvjj2nwes/2027-01-02_02_self_healing_roman_concrete_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

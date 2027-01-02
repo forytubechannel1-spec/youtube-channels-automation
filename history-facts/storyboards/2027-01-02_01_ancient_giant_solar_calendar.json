@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "DESERT MYSTERY",
+      "caption": "Ancient Peruvians built a giant solar calendar in the desert.",
+      "narration": "Ancient Peruvians built a giant solar calendar in the desert over two thousand years ago. Thirteen stone towers crown a barren ridge at the ancient site of Chankillo.",
+      "image": "",
+      "video": "/tmp/tmpvjj2nwes/2027-01-02_01_ancient_giant_solar_calendar_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "PERFECT ALIGNMENT",
+      "caption": "The rising sun framed exact dates across the horizon.",
+      "narration": "By standing at precise observation points, observers watched the sun rise and set over the towers. Each gap marked the exact progress of the solar year with stunning precision.",
+      "image": "",
+      "video": "/tmp/tmpvjj2nwes/2027-01-02_01_ancient_giant_solar_calendar_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "LOST CIVILIZATION",
+      "caption": "We still do not know who designed this incredible structure.",
+      "narration": "The builders left no written records behind. Yet, their astronomical engineering rivaled any civilization on Earth at the time.",
+      "image": "",
+      "video": "/tmp/tmpvjj2nwes/2027-01-02_01_ancient_giant_solar_calendar_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "SOLAR GENIUS",
+      "caption": "Did ancient astronomers possess secrets lost to time?",
+      "narration": "Did ancient astronomers possess astronomical secrets lost to time? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpvjj2nwes/2027-01-02_01_ancient_giant_solar_calendar_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

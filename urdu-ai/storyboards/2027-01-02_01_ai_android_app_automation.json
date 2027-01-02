@@ -1,0 +1,47 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "SMART AI AGENT",
+      "caption": "Ab AI aapka mobile khud chalayega!",
+      "narration": "\u06a9\u06cc\u0627 \u0622\u067e \u062c\u0627\u0646\u062a\u06d2 \u06c1\u06cc\u06ba \u06a9\u06c1 \u0627\u0628 \u0627\u06cc\u06a9 \u0627\u06cc\u0633\u0627 AI \u0622 \u06af\u06cc\u0627 \u06c1\u06d2 \u062c\u0648 \u0622\u067e \u06a9\u06d2 \u0641\u0648\u0646 \u06a9\u06cc \u0627\u06cc\u067e\u0633 \u06a9\u0648 \u0628\u0627\u0644\u06a9\u0644 \u0627\u06cc\u06a9 \u0627\u0646\u0633\u0627\u0646 \u06a9\u06cc \u0637\u0631\u062d \u0686\u0644\u0627 \u0633\u06a9\u062a\u0627 \u06c1\u06d2\u061f",
+      "image": "",
+      "video": "/tmp/tmpjg3xvwul/2027-01-02_01_ai_android_app_automation_s0.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "NO CODING NEEDED",
+      "caption": "Bina hath lagaye apps control karein.",
+      "narration": "\u0627\u0633 \u06a9\u06d2 \u0644\u06cc\u06d2 \u0622\u067e \u06a9\u0648 \u06a9\u0633\u06cc \u06a9\u0645\u067e\u06cc\u0648\u0679\u0631 \u06cc\u0627 \u0631\u0648\u0679 \u06a9\u06cc \u0636\u0631\u0648\u0631\u062a \u0646\u06c1\u06cc\u06ba\u060c \u0628\u0633 \u0627\u0633\u06d2 \u0628\u062a\u0627\u0626\u06cc\u06ba \u06a9\u06c1 \u06a9\u0648\u0646 \u0633\u06cc \u0627\u06cc\u067e \u067e\u0631 \u06a9\u06cc\u0627 \u06a9\u0627\u0645 \u06a9\u0631\u0646\u0627 \u06c1\u06d2\u06d4",
+      "image": "",
+      "video": "/tmp/tmpjg3xvwul/2027-01-02_01_ai_android_app_automation_s1.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "MUNDANE TASKS DONE",
+      "caption": "Data entry aur messages ab auto honge.",
+      "narration": "\u06cc\u06c1 \u062e\u0648\u062f \u0628\u062e\u0648\u062f \u0627\u06cc\u067e\u0633 \u0627\u0648\u067e\u0646 \u06a9\u0631 \u06a9\u06d2 \u0688\u06cc\u0679\u0627 \u0627\u0646\u0679\u0631\u06cc \u06a9\u0631 \u0633\u06a9\u062a\u0627 \u06c1\u06d2 \u0627\u0648\u0631 \u0622\u067e \u06a9\u06d2 \u0636\u0631\u0648\u0631\u06cc \u0645\u06cc\u0633\u062c\u0632 \u06a9\u0627 \u062c\u0648\u0627\u0628 \u0628\u06be\u06cc \u062f\u06d2 \u0633\u06a9\u062a\u0627 \u06c1\u06d2\u06d4",
+      "image": "",
+      "video": "/tmp/tmpjg3xvwul/2027-01-02_01_ai_android_app_automation_s2.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "FUTURE OF MOBILE",
+      "caption": "Kya aap AI ko apna phone denge?",
+      "narration": "\u06a9\u06cc\u0627 \u0622\u067e \u0627\u067e\u0646\u06d2 \u0631\u0648\u0632\u0645\u0631\u06c1 \u06a9\u06d2 \u06a9\u0627\u0645 \u0627\u0633 AI \u0627\u06cc\u062c\u0646\u0679 \u06a9\u06d2 \u062d\u0648\u0627\u0644\u06d2 \u06a9\u0631\u0646\u0627 \u067e\u0633\u0646\u062f \u06a9\u0631\u06cc\u06ba \u06af\u06d2\u061f \u0648\u06cc\u0688\u06cc\u0648 \u06a9\u0648 \u0644\u0627\u0626\u06a9\u060c \u06a9\u0645\u0646\u0679 \u0627\u0648\u0631 \u0686\u06cc\u0646\u0644 \u06a9\u0648 \u0633\u0628\u0633\u06a9\u0631\u0627\u0626\u0628 \u0636\u0631\u0648\u0631 \u06a9\u0631\u06cc\u06ba!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/channel_banner.jpg",
+      "video": "/tmp/tmpjg3xvwul/2027-01-02_01_ai_android_app_automation_s3.mp4",
+      "rate": "+0%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/bg_music.mp3"
+}

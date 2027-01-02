@@ -1,0 +1,47 @@
+{
+  "channel_title": "The Fact Ledger",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    212,
+    175,
+    55
+  ],
+  "segments": [
+    {
+      "header": "DESERT REFRIGERATORS",
+      "caption": "Ancient Persians stored ice in the middle of scorching deserts.",
+      "narration": "Ancient Persians stored ice in the middle of scorching deserts without any modern electricity. Over two thousand years ago, engineers designed massive domed structures called yakhchals.",
+      "image": "",
+      "video": "/tmp/tmpvjj2nwes/2027-01-02_03_persians_stored_desert_ice_s0.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "WIND CATCHERS",
+      "caption": "Wind towers channeled freezing air deep underground.",
+      "narration": "These structures featured subterranean chambers insulated by walls up to two meters thick. Massive wind catchers pulled cool air down, while hot air escaped through the top.",
+      "image": "",
+      "video": "/tmp/tmpvjj2nwes/2027-01-02_03_persians_stored_desert_ice_s1.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "SUB ZERO MAGIC",
+      "caption": "Water froze overnight even during the warmest seasons.",
+      "narration": "Water channeled from mountain aqueducts froze in shallow channels during clear desert nights. Persians stored this ice through blistering summer months to preserve food and make frozen desserts.",
+      "image": "",
+      "video": "/tmp/tmpvjj2nwes/2027-01-02_03_persians_stored_desert_ice_s2.mp4",
+      "rate": "+8%"
+    },
+    {
+      "header": "ANCIENT MASTERY",
+      "caption": "How many other ancient technologies have we forgotten?",
+      "narration": "How many other ancient engineering marvels have been forgotten by history? Please like, comment, and subscribe to get more info like this, and support the channel!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/channel_banner.jpg",
+      "video": "/tmp/tmpvjj2nwes/2027-01-02_03_persians_stored_desert_ice_s3.mp4",
+      "rate": "+8%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/history-facts/assets/bg_music.mp3"
+}

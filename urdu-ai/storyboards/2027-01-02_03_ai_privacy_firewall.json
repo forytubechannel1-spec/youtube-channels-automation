@@ -1,0 +1,47 @@
+{
+  "channel_title": "AI Urdu Brief",
+  "voice": "ur-PK-AsadNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "style": "default",
+  "accent_rgb": [
+    0,
+    212,
+    255
+  ],
+  "segments": [
+    {
+      "header": "AI PRIVACY RISK",
+      "caption": "AI agents aapka personal data dekh sakte hain.",
+      "narration": "\u062c\u0628 \u0622\u067e AI \u0627\u06cc\u062c\u0646\u0679\u0633 \u0627\u0633\u062a\u0639\u0645\u0627\u0644 \u06a9\u0631\u062a\u06d2 \u06c1\u06cc\u06ba \u062a\u0648 \u0622\u067e \u06a9\u0627 \u067e\u0631\u0633\u0646\u0644 \u0688\u06cc\u0679\u0627 \u062e\u0637\u0631\u06d2 \u0645\u06cc\u06ba \u067e\u0691 \u0633\u06a9\u062a\u0627 \u06c1\u06d2 \u06a9\u06cc\u0648\u0646\u06a9\u06c1 \u0648\u06c1 \u0622\u067e \u06a9\u06d2 \u067e\u0648\u0631\u06d2 \u0633\u0633\u0679\u0645 \u062a\u06a9 \u0631\u0633\u0627\u0626\u06cc \u0631\u06a9\u06be\u062a\u06d2 \u06c1\u06cc\u06ba\u06d4",
+      "image": "",
+      "video": "/tmp/tmpjg3xvwul/2027-01-02_03_ai_privacy_firewall_s0.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "LOCAL FIREWALL",
+      "caption": "Naya local firewall aapki privacy bachayega.",
+      "narration": "\u0627\u0628 \u0627\u06cc\u06a9 \u0627\u06cc\u0633\u0627 \u0627\u0648\u067e\u0646 \u0633\u0648\u0631\u0633 \u0641\u0627\u0626\u0631 \u0648\u0627\u0644 \u0622 \u06af\u06cc\u0627 \u06c1\u06d2 \u062c\u0648 AI \u06a9\u0648 \u0622\u067e \u06a9\u06cc \u0627\u062c\u0627\u0632\u062a \u06a9\u06d2 \u0628\u063a\u06cc\u0631 \u0688\u06cc\u0679\u0627 \u0628\u06be\u06cc\u062c\u0646\u06d2 \u0633\u06d2 \u0631\u0648\u06a9\u062a\u0627 \u06c1\u06d2\u06d4",
+      "image": "",
+      "video": "/tmp/tmpjg3xvwul/2027-01-02_03_ai_privacy_firewall_s1.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "TOTAL CONTROL",
+      "caption": "Apni marzi ka data share karein.",
+      "narration": "\u06cc\u06c1 \u0679\u0648\u0644 \u0622\u067e \u06a9\u06d2 \u06a9\u0645\u067e\u06cc\u0648\u0679\u0631 \u067e\u0631 \u0644\u0648\u06a9\u0644 \u0633\u0637\u062d \u067e\u0631 \u06a9\u0627\u0645 \u06a9\u0631\u062a\u0627 \u06c1\u06d2 \u062a\u0627\u06a9\u06c1 \u0622\u067e \u06a9\u0627 \u062d\u0633\u0627\u0633 \u0688\u06cc\u0679\u0627 \u0627\u0646\u0679\u0631\u0646\u06cc\u0679 \u067e\u0631 \u0644\u06cc\u06a9 \u0646\u06c1 \u06c1\u0648 \u0633\u06a9\u06d2\u06d4",
+      "image": "",
+      "video": "/tmp/tmpjg3xvwul/2027-01-02_03_ai_privacy_firewall_s2.mp4",
+      "rate": "+0%"
+    },
+    {
+      "header": "SAFE AI USAGE",
+      "caption": "Privacy ya Performance? Aap kya chunenge?",
+      "narration": "\u06a9\u06cc\u0627 \u0622\u067e \u0627\u067e\u0646\u06cc \u067e\u0631\u0627\u0626\u06cc\u0648\u06cc\u0633\u06cc \u06a9\u06d2 \u0644\u06cc\u06d2 \u0627\u06cc\u0633\u06d2 \u0633\u06cc\u06a9\u06cc\u0648\u0631\u0679\u06cc \u0679\u0648\u0644\u0632 \u0627\u0633\u062a\u0639\u0645\u0627\u0644 \u06a9\u0631\u0646\u0627 \u0686\u0627\u06c1\u06cc\u06ba \u06af\u06d2\u061f \u0648\u06cc\u0688\u06cc\u0648 \u06a9\u0648 \u0644\u0627\u0626\u06a9\u060c \u06a9\u0645\u0646\u0679 \u0627\u0648\u0631 \u0686\u06cc\u0646\u0644 \u06a9\u0648 \u0633\u0628\u0633\u06a9\u0631\u0627\u0626\u0628 \u0636\u0631\u0648\u0631 \u06a9\u0631\u06cc\u06ba!",
+      "image": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/channel_banner.jpg",
+      "video": "/tmp/tmpjg3xvwul/2027-01-02_03_ai_privacy_firewall_s3.mp4",
+      "rate": "+0%"
+    }
+  ],
+  "bg_music": "/home/runner/work/youtube-channels-automation/youtube-channels-automation/urdu-ai/assets/bg_music.mp3"
+}

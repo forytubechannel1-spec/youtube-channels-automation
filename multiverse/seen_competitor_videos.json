@@ -110,7 +110,9 @@
     "u5Yxb6ixpZY",
     "HBLMGciRf-c",
     "33C2f_iLeb4",
-    "z7W2XEoo-Q4"
+    "z7W2XEoo-Q4",
+    "dVMaoSRynpA",
+    "kZT-CjpTcd4"
   ],
   "daily_counts": {
     "2026-12-13": 2,
@@ -132,7 +134,8 @@
     "2026-12-29": 2,
     "2026-12-30": 1,
     "2026-12-31": 2,
-    "2027-01-01": 1
+    "2027-01-01": 1,
+    "2027-01-02": 2
   },
   "channel_patterns": {
     "ScreenCrush": [
@@ -464,6 +467,11 @@
         "utc_hour": 9,
         "type": "long",
         "title": "Omega Planet Ocean from #Skyfall in the snow #jamesbond #wat"
+      },
+      {
+        "utc_hour": 13,
+        "type": "long",
+        "title": "two drunk losers complaining about Avengers Doomsday again"
       }
     ],
     "comicverseog": [
@@ -526,6 +534,11 @@
         "utc_hour": 15,
         "type": "long",
         "title": "Complete Story of Avengers Secret Wars - Part 1"
+      },
+      {
+        "utc_hour": 14,
+        "type": "long",
+        "title": "Complete Story of Avengers Secret Wars - Part 2"
       }
     ]
   }
